@@ -1,6 +1,113 @@
 {
-  "updatedAt": "2026-11-28T20:00:57.811Z",
+  "updatedAt": "2026-11-29T07:26:00.213Z",
   "articles": [
+    {
+      "id": "4075e0e238f882d1",
+      "title": "M!LK山中柔太朗が新衣装を纏った5人の『ベストアーティスト』舞台裏ショット公開！5人の集合ショットや“わちゃわちゃ”コメント動画なども話題",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000928071/",
+      "publishedAt": "2026-11-29T04:50:13.000Z",
+      "summary": "M!LKの山中柔太朗が自身のInstagramを更新。11月28日に放送された日本テレビ系『ベストアーテ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "0932339eb02fdcb0",
+      "title": "M!LKの“もぐもぐ”ショットがメロすぎる！ピザやハンバーガーに豪快にかぶりつく姿からスイーツを頬張るキュートな表情まで",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000924822/",
+      "publishedAt": "2026-11-29T02:00:10.000Z",
+      "summary": "M!LKのメンバーが、食事を楽しむ姿をSNSで公開している。おいしそうに頬張る姿や、ふとした瞬...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "c83b95dca7850eff",
+      "title": "超特急のメンバー愛溢れる絆ショットを厳選！「せぶいれ」「おさなな」などの2ショットから周年を祝う集合写真まで",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000924770/",
+      "publishedAt": "2026-11-29T00:00:21.000Z",
+      "summary": "メンバー同士の仲の良さも魅力のひとつである超特急。高校時代からの同級生であるカイとタクヤ...",
+      "groups": [
+        "超特急"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "カイ",
+          "group": "超特急",
+          "status": "active"
+        },
+        {
+          "name": "タクヤ",
+          "group": "超特急",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "b778c5bcce7bd53f",
+      "title": "阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫画がショートドラマに",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/web/684419.html",
+      "publishedAt": "2026-11-28T21:00:11.000Z",
+      "summary": "阪口珠美と、ダンスボーカルグループ「原因は自分にある。」の武藤潤が、ショートドラマ『結婚しましょう、恋する前に』でW主演を務める。累計発行部数100万部を突破した宮園いづみの同名漫画が原作で、2027年1月に配信開始予定。全37話を予定している。阪口が演じる水無瀬夏来は ... The post 阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫",
+      "groups": [
+        "原因は自分にある。"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "武藤潤",
+          "group": "原因は自分にある。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "97fa6bf2169fc56b",
+      "title": "山中柔太朗（M!LK）新ドラマ『週刊連載Fの大罪』で初単独主演！「これまで演じてきた中でもすごく難しい役。自分にとって大きなチャレンジ」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000927700/",
+      "publishedAt": "2026-11-28T20:00:32.000Z",
+      "summary": "山中柔太朗が、2027年1月からカンテレ・フジテレビ系「水ドラ★イレブン」枠で放送されるドラマ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "50d787c615b8c1b0",
       "title": "M!LK 山中柔太朗、ドラマ初単独主演 『週刊連載Fの大罪』で漫画家の死を隠ぺいする編集者に",
@@ -88,34 +195,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "760d2dcc4be0e24d",
-      "title": "M!LKが5色の華やか袴姿でガッツポーズ！お正月先取りショットに「メンカラ袴かっこいい」「今からおめでたい」「年明けが楽しみ」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000927764/",
-      "publishedAt": "2026-11-28T07:01:58.000Z",
-      "summary": "日本テレビ『ザッツM!LK』公式SNSにて、2027年の年始に新春90分スペシャルが放送されることが...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "999f4d930b831e4a",
-      "title": "『ベストアーティスト2026』Mrs. GREEN APPLE、M!LK、HANA……記録を更新し続ける、今年を象徴するアーティスト",
-      "sourceName": "リアルサウンド 音楽",
-      "sourceUrl": "https://realsound.jp/music/feed",
-      "articleUrl": "https://realsound.jp/2026/11/post-2598145.html",
-      "publishedAt": "2026-11-28T07:00:19.000Z",
-      "summary": "Mrs. GREEN APPLE、M!LK、HANAら『ベストアーティスト2026』出演者の活躍を紹介する。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "f94f7286f68b42f0",

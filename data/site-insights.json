@@ -1,35 +1,51 @@
 {
-  "updatedAt": "2026-11-28T20:00:57.814Z",
+  "updatedAt": "2026-11-29T07:26:00.216Z",
   "totals": {
-    "all": 130,
-    "today": 2,
-    "week": 23
+    "all": 133,
+    "today": 7,
+    "week": 25
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 13
+      "count": 14
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 9
+      "count": 8
     },
     {
       "name": "原因は自分にある。",
+      "count": 2
+    },
+    {
+      "name": "超特急",
       "count": 1
     }
   ],
   "memberRanking": [
     {
+      "name": "山中柔太朗",
+      "count": 4
+    },
+    {
       "name": "吉田仁人",
       "count": 2
     },
     {
-      "name": "山中柔太朗",
+      "name": "武藤潤",
       "count": 2
     },
     {
+      "name": "カイ",
+      "count": 1
+    },
+    {
       "name": "ジャン海渡",
+      "count": 1
+    },
+    {
+      "name": "タクヤ",
       "count": 1
     },
     {
@@ -39,27 +55,23 @@
     {
       "name": "佐野勇斗",
       "count": 1
-    },
-    {
-      "name": "田中洸希",
-      "count": 1
-    },
-    {
-      "name": "武藤潤",
-      "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 9
+      "count": 8
+    },
+    {
+      "name": "THE FIRST TIMES",
+      "count": 5
     },
     {
       "name": "マイナビニュース 芸能",
       "count": 5
     },
     {
-      "name": "THE FIRST TIMES",
+      "name": "WWSチャンネル",
       "count": 2
     },
     {
@@ -71,21 +83,71 @@
       "count": 2
     },
     {
-      "name": "WWSチャンネル",
-      "count": 1
-    },
-    {
       "name": "リアルサウンド 映画部",
-      "count": 1
-    },
-    {
-      "name": "リアルサウンド 音楽",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "4075e0e238f882d1",
+        "title": "M!LK山中柔太朗が新衣装を纏った5人の『ベストアーティスト』舞台裏ショット公開！5人の集合ショットや“わちゃわちゃ”コメント動画なども話題",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000928071/",
+        "publishedAt": "2026-11-29T04:50:13.000Z",
+        "summary": "M!LKの山中柔太朗が自身のInstagramを更新。11月28日に放送された日本テレビ系『ベストアーテ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "0932339eb02fdcb0",
+        "title": "M!LKの“もぐもぐ”ショットがメロすぎる！ピザやハンバーガーに豪快にかぶりつく姿からスイーツを頬張るキュートな表情まで",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000924822/",
+        "publishedAt": "2026-11-29T02:00:10.000Z",
+        "summary": "M!LKのメンバーが、食事を楽しむ姿をSNSで公開している。おいしそうに頬張る姿や、ふとした瞬...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "97fa6bf2169fc56b",
+        "title": "山中柔太朗（M!LK）新ドラマ『週刊連載Fの大罪』で初単独主演！「これまで演じてきた中でもすごく難しい役。自分にとって大きなチャレンジ」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000927700/",
+        "publishedAt": "2026-11-28T20:00:32.000Z",
+        "summary": "山中柔太朗が、2027年1月からカンテレ・フジテレビ系「水ドラ★イレブン」枠で放送されるドラマ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "50d787c615b8c1b0",
         "title": "M!LK 山中柔太朗、ドラマ初単独主演 『週刊連載Fの大罪』で漫画家の死を隠ぺいする編集者に",
@@ -129,64 +191,153 @@
             "status": "active"
           }
         ]
-      },
+      }
+    ],
+    "超特急": [
       {
-        "id": "232766992066427a",
-        "title": "ふと独身の妹の待ち受け画面を見ると“知らない家族写真”で…リスナーから届いた強烈なエピソードにM!LK吉田仁人も驚がく「なかなかなのが来た」「僕は笑えているんでしょうか…」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261128-5397650/",
-        "publishedAt": "2026-11-28T10:00:00.000Z",
-        "summary": "「妹の携帯の画面が見えたとき……」アイドルグループ・M!LKの吉田仁人が19日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。リスナーの“笑える怖い話”におののいた。",
+        "id": "c83b95dca7850eff",
+        "title": "超特急のメンバー愛溢れる絆ショットを厳選！「せぶいれ」「おさなな」などの2ショットから周年を祝う集合写真まで",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000924770/",
+        "publishedAt": "2026-11-29T00:00:21.000Z",
+        "summary": "メンバー同士の仲の良さも魅力のひとつである超特急。高校時代からの同級生であるカイとタクヤ...",
         "groups": [
-          "M!LK"
+          "超特急"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "吉田仁人",
-            "group": "M!LK",
+            "name": "カイ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "タクヤ",
+            "group": "超特急",
             "status": "active"
           }
         ]
       },
       {
-        "id": "6d0b0a4f8d5da2d1",
-        "title": "180cm佐野勇斗と160cm當真あみの兄妹ツーショットに「こんなお兄ちゃんほしい」「体格差メロすぎ」「ふたりともビジュよくて作画似てるかも」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000927908/",
-        "publishedAt": "2026-11-28T09:36:59.000Z",
-        "summary": "2027年からスタートするドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』公式SNSにて、...",
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
         "groups": [
-          "M!LK"
+          "超特急"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "佐野勇斗",
-            "group": "M!LK",
+            "name": "タクヤ",
+            "group": "超特急",
             "status": "active"
           }
         ]
       },
       {
-        "id": "760d2dcc4be0e24d",
-        "title": "M!LKが5色の華やか袴姿でガッツポーズ！お正月先取りショットに「メンカラ袴かっこいい」「今からおめでたい」「年明けが楽しみ」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000927764/",
-        "publishedAt": "2026-11-28T07:01:58.000Z",
-        "summary": "日本テレビ『ザッツM!LK』公式SNSにて、2027年の年始に新春90分スペシャルが放送されることが...",
+        "id": "b10e6e13c2be4a04",
+        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/11/95036/",
+        "publishedAt": "2026-11-15T03:00:00.000Z",
+        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
         "groups": [
-          "M!LK"
+          "超特急"
         ],
         "statuses": [],
         "memberMatches": []
+      },
+      {
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "c9f5c5a6ee0ff870",
+        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/10/94062/",
+        "publishedAt": "2026-10-26T03:00:00.000Z",
+        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "アロハ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "原因は自分にある。": [
+      {
+        "id": "b778c5bcce7bd53f",
+        "title": "阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫画がショートドラマに",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/web/684419.html",
+        "publishedAt": "2026-11-28T21:00:11.000Z",
+        "summary": "阪口珠美と、ダンスボーカルグループ「原因は自分にある。」の武藤潤が、ショートドラマ『結婚しましょう、恋する前に』でW主演を務める。累計発行部数100万部を突破した宮園いづみの同名漫画が原作で、2027年1月に配信開始予定。全37話を予定している。阪口が演じる水無瀬夏来は ... The post 阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫",
+        "groups": [
+          "原因は自分にある。"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "武藤潤",
+            "group": "原因は自分にある。",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "1c63b597682cbb65",
+        "title": "「好きじゃないけど…」勤め先のエース弁護士から突然のプロポーズ――阪口珠美、ショートドラマ『結婚しましょう、恋する前に』で“げんじぶ”武藤潤とW主演",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261125-5407100/",
+        "publishedAt": "2026-11-25T11:00:00.000Z",
+        "summary": "元乃木坂46の阪口珠美とダンスボーカルグループ・原因は自分にある。の武藤潤が、2027年1月配信開始予定のショートドラマ『結婚しましょう、恋する前に』(全37話)でW主演を務めることが決定した。",
+        "groups": [
+          "原因は自分にある。"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "武藤潤",
+            "group": "原因は自分にある。",
+            "status": "active"
+          }
+        ]
       }
     ],
     "SUPER★DRAGON": [
@@ -269,30 +420,6 @@
         "memberMatches": []
       }
     ],
-    "原因は自分にある。": [
-      {
-        "id": "1c63b597682cbb65",
-        "title": "「好きじゃないけど…」勤め先のエース弁護士から突然のプロポーズ――阪口珠美、ショートドラマ『結婚しましょう、恋する前に』で“げんじぶ”武藤潤とW主演",
-        "sourceName": "マイナビニュース 芸能",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-        "articleUrl": "https://news.mynavi.jp/article/20261125-5407100/",
-        "publishedAt": "2026-11-25T11:00:00.000Z",
-        "summary": "元乃木坂46の阪口珠美とダンスボーカルグループ・原因は自分にある。の武藤潤が、2027年1月配信開始予定のショートドラマ『結婚しましょう、恋する前に』(全37話)でW主演を務めることが決定した。",
-        "groups": [
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "武藤潤",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      }
-    ],
     "EBiDAN": [
       {
         "id": "f9365d74947e21b2",
@@ -365,94 +492,6 @@
         "groups": [
           "EBiDAN",
           "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "超特急": [
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "c9f5c5a6ee0ff870",
-        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/94062/",
-        "publishedAt": "2026-10-26T03:00:00.000Z",
-        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "アロハ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "6865cd3cb597efa2",
-        "title": "危うく強い鈴木伸之に柏木悠が宿す意思とは、映画『羊の皮を着たケモノ』緊張感漂う場面写真解禁",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/93934/",
-        "publishedAt": "2026-10-23T03:00:00.000Z",
-        "summary": "鈴木伸之と柏木悠（超特急）がW主演を務め、12月11日(金)に公開される映画『羊の皮を着たケモノ』の場面写真5点が解禁された。 本作は、九號（きゅうごう）による同名BL漫画を実写化した、骨太で新感覚のボーイズ・ラブ。原作は「BLアワード2022 ディープ部門」で第13位、「BLアワード2024 ディープ部門」で第3位を獲得した人気作で、物語は前半の明るく甘い",
-        "groups": [
-          "超特急"
         ],
         "statuses": [],
         "memberMatches": []
