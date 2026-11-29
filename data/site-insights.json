@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-29T07:26:00.216Z",
+  "updatedAt": "2026-11-29T20:30:08.831Z",
   "totals": {
     "all": 133,
-    "today": 7,
+    "today": 0,
     "week": 25
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 14
+      "count": 13
     },
     {
       "name": "SUPER★DRAGON",
@@ -19,17 +19,25 @@
       "count": 2
     },
     {
+      "name": "EBiDAN",
+      "count": 1
+    },
+    {
+      "name": "ICEx",
+      "count": 1
+    },
+    {
       "name": "超特急",
       "count": 1
     }
   ],
   "memberRanking": [
     {
-      "name": "山中柔太朗",
-      "count": 4
+      "name": "佐野勇斗",
+      "count": 2
     },
     {
-      "name": "吉田仁人",
+      "name": "山中柔太朗",
       "count": 2
     },
     {
@@ -53,7 +61,11 @@
       "count": 1
     },
     {
-      "name": "佐野勇斗",
+      "name": "吉田仁人",
+      "count": 1
+    },
+    {
+      "name": "曽野舜太",
       "count": 1
     }
   ],
@@ -63,19 +75,19 @@
       "count": 8
     },
     {
-      "name": "THE FIRST TIMES",
-      "count": 5
-    },
-    {
       "name": "マイナビニュース 芸能",
       "count": 5
     },
     {
-      "name": "WWSチャンネル",
-      "count": 2
+      "name": "THE FIRST TIMES",
+      "count": 4
     },
     {
       "name": "マイナビニュース エンタメ",
+      "count": 3
+    },
+    {
+      "name": "WWSチャンネル",
       "count": 2
     },
     {
@@ -90,6 +102,72 @@
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "66c1a52d74cb44a2",
+        "title": "佐野勇斗がカーネーションの花束を手に立つ 『ディアマミー』謎が深まるティザー映像公開",
+        "sourceName": "リアルサウンド 映画部",
+        "sourceUrl": "https://realsound.jp/movie/feed",
+        "articleUrl": "https://realsound.jp/movie/2026/11/post-2597462.html",
+        "publishedAt": "2026-11-29T14:25:43.000Z",
+        "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』のティザー映像が公開された。 本作は、日本テレビの連続ドラマ『大病院占拠』『新空港占拠』『放送局占拠』を手",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "ecd901da2056711a",
+        "title": "佐野勇斗主演『ディアマミー 俺たちの母ちゃんは、殺された。』ティザー映像解禁！ カーネーションの花束を手に立つ佐野が白から黒の世界へ",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000928092/",
+        "publishedAt": "2026-11-29T14:25:41.000Z",
+        "summary": "佐野勇斗が主演を務める、日本テレビ系 2027年1月期日曜ドラマ『ディアマミー 俺たちの母ちゃ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "679ada4cb2e17e6f",
+        "title": "「神対応激メロ」「なぜか涙出てきた…」M!LK曽野舜太、涙を流して喜ぶファンの女の子&ポケモン好きな男の子との交流にファン感動",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261129-5405402/",
+        "publishedAt": "2026-11-29T10:00:00.000Z",
+        "summary": "M!LKの曽野舜太が23日、自身のYouTubeチャンネル『I'm 曽野舜太』を更新。北海道・円山動物園を訪れ、偶然出会った子どもたちと交流するなかで、改めて仕事への思いを語った。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "4075e0e238f882d1",
         "title": "M!LK山中柔太朗が新衣装を纏った5人の『ベストアーティスト』舞台裏ショット公開！5人の集合ショットや“わちゃわちゃ”コメント動画なども話題",
@@ -125,69 +203,126 @@
         ],
         "statuses": [],
         "memberMatches": []
+      }
+    ],
+    "EBiDAN": [
+      {
+        "id": "c7924312a9cf910a",
+        "title": "ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに100人招待、縦型ドラマも公開",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/fashion2/684657.html",
+        "publishedAt": "2026-11-29T14:00:25.000Z",
+        "summary": "EBiDAN発の8人組ダンス＆ボーカルグループ・ICExが、ヘアケアブランド「Kaminii（カミニー）」とコラボレーション。11月27日にキャンペーンが始まり、選抜メンバーが登壇するトークショーや、直筆サイン入りソロチェキが当たる企画を展開している。応募期間は2027 ... The post ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに",
+        "groups": [
+          "EBiDAN",
+          "ICEx"
+        ],
+        "statuses": [],
+        "memberMatches": []
       },
       {
-        "id": "97fa6bf2169fc56b",
-        "title": "山中柔太朗（M!LK）新ドラマ『週刊連載Fの大罪』で初単独主演！「これまで演じてきた中でもすごく難しい役。自分にとって大きなチャレンジ」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000927700/",
-        "publishedAt": "2026-11-28T20:00:32.000Z",
-        "summary": "山中柔太朗が、2027年1月からカンテレ・フジテレビ系「水ドラ★イレブン」枠で放送されるドラマ...",
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
         "groups": [
-          "M!LK"
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-11-14T11:00:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8c1bb579c42e7230",
+        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11974/",
+        "publishedAt": "2026-11-12T07:00:06.000Z",
+        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "db4ee1640310da06",
+        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11961/",
+        "publishedAt": "2026-11-09T01:00:20.000Z",
+        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "ICEx": [
+      {
+        "id": "c7924312a9cf910a",
+        "title": "ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに100人招待、縦型ドラマも公開",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/fashion2/684657.html",
+        "publishedAt": "2026-11-29T14:00:25.000Z",
+        "summary": "EBiDAN発の8人組ダンス＆ボーカルグループ・ICExが、ヘアケアブランド「Kaminii（カミニー）」とコラボレーション。11月27日にキャンペーンが始まり、選抜メンバーが登壇するトークショーや、直筆サイン入りソロチェキが当たる企画を展開している。応募期間は2027 ... The post ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに",
+        "groups": [
+          "EBiDAN",
+          "ICEx"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "72d88a3410706483",
+        "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11722/",
+        "publishedAt": "2026-10-02T07:00:30.000Z",
+        "summary": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！ また、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。 チケットをお持 […] The post 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報 first app",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON",
+          "ICEx"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "山中柔太朗",
-            "group": "M!LK",
+            "name": "志賀李玖",
+            "group": "ICEx",
             "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "50d787c615b8c1b0",
-        "title": "M!LK 山中柔太朗、ドラマ初単独主演 『週刊連載Fの大罪』で漫画家の死を隠ぺいする編集者に",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/11/post-2598295.html",
-        "publishedAt": "2026-11-28T20:00:19.000Z",
-        "summary": "M!LKの山中柔太朗が主演を務める連続ドラマ『週刊連載Fの大罪』が、2027年1月期のカンテレ・フジテレビ系「水ドラ★イレブン」枠で放送されることが決定した。 本作は、漫画家になる夢を諦めた編集者が、担当していた国民",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
+          },
           {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "9ec313f6fe732421",
-        "title": "M!LK・山中柔太朗、初単独主演ドラマ決定! ウソと罪を重ねる漫画編集者役に「自分にとって大きなチャレンジ」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261129-5422843/",
-        "publishedAt": "2026-11-28T20:00:00.000Z",
-        "summary": "M!LKの山中柔太朗が、2027年1月スタートのカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(毎週水曜23:00～)で、初単独主演を務めることが明らかになった。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
+            "name": "阿久根温世",
+            "group": "ICEx",
             "status": "active"
           }
         ]
@@ -418,114 +553,6 @@
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "EBiDAN": [
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-11-14T11:00:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "8c1bb579c42e7230",
-        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11974/",
-        "publishedAt": "2026-11-12T07:00:06.000Z",
-        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "db4ee1640310da06",
-        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11961/",
-        "publishedAt": "2026-11-09T01:00:20.000Z",
-        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2d9e4e423771c6b6",
-        "title": "EBiDAN オンラインくじ vol.2発売決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11856/",
-        "publishedAt": "2026-10-23T07:00:16.000Z",
-        "summary": "「EBiDAN museum 2026」の大盛況を記念し、10月26日(月)13:00より「EBiDAN オンラインくじ vol.2」の販売が決定しました！ グループ別のくじとなり、それぞれ全5等級のいずれかの景品が必ず […] The post EBiDAN オンラインくじ vol.2発売決定！ first appeared on SUPER★DRAGON",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "ICEx": [
-      {
-        "id": "72d88a3410706483",
-        "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11722/",
-        "publishedAt": "2026-10-02T07:00:30.000Z",
-        "summary": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！ また、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。 チケットをお持 […] The post 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報 first app",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON",
-          "ICEx"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "志賀李玖",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "阿久根温世",
-            "group": "ICEx",
-            "status": "active"
-          }
-        ]
       }
     ],
     "Sakurashimeji": [
