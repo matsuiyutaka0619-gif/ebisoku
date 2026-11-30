@@ -1,37 +1,41 @@
 {
-  "updatedAt": "2026-11-29T20:30:08.831Z",
+  "updatedAt": "2026-11-30T08:20:22.785Z",
   "totals": {
-    "all": 133,
-    "today": 0,
-    "week": 25
+    "all": 130,
+    "today": 6,
+    "week": 23
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 13
+      "count": 10
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 8
-    },
-    {
-      "name": "原因は自分にある。",
-      "count": 2
+      "count": 9
     },
     {
       "name": "EBiDAN",
-      "count": 1
+      "count": 3
     },
     {
       "name": "ICEx",
       "count": 1
     },
     {
-      "name": "超特急",
+      "name": "原因は自分にある。",
       "count": 1
     }
   ],
   "memberRanking": [
+    {
+      "name": "曽野舜太",
+      "count": 3
+    },
+    {
+      "name": "塩﨑太智",
+      "count": 2
+    },
     {
       "name": "佐野勇斗",
       "count": 2
@@ -41,23 +45,7 @@
       "count": 2
     },
     {
-      "name": "武藤潤",
-      "count": 2
-    },
-    {
-      "name": "カイ",
-      "count": 1
-    },
-    {
       "name": "ジャン海渡",
-      "count": 1
-    },
-    {
-      "name": "タクヤ",
-      "count": 1
-    },
-    {
-      "name": "塩﨑太智",
       "count": 1
     },
     {
@@ -65,14 +53,14 @@
       "count": 1
     },
     {
-      "name": "曽野舜太",
+      "name": "武藤潤",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 8
+      "count": 9
     },
     {
       "name": "マイナビニュース 芸能",
@@ -80,14 +68,10 @@
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 4
-    },
-    {
-      "name": "マイナビニュース エンタメ",
       "count": 3
     },
     {
-      "name": "WWSチャンネル",
+      "name": "マイナビニュース エンタメ",
       "count": 2
     },
     {
@@ -95,7 +79,11 @@
       "count": 2
     },
     {
-      "name": "リアルサウンド 映画部",
+      "name": "ENCOUNT",
+      "count": 1
+    },
+    {
+      "name": "WWSチャンネル",
       "count": 1
     }
   ],
@@ -103,13 +91,35 @@
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "66c1a52d74cb44a2",
-        "title": "佐野勇斗がカーネーションの花束を手に立つ 『ディアマミー』謎が深まるティザー映像公開",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/11/post-2597462.html",
-        "publishedAt": "2026-11-29T14:25:43.000Z",
-        "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』のティザー映像が公開された。 本作は、日本テレビの連続ドラマ『大病院占拠』『新空港占拠』『放送局占拠』を手",
+        "id": "cb53262b40b0cff0",
+        "title": "M!LK曽野舜太、リムレスメガネ×黒スーツで色気漂うスタイリングを披露！写真集新規カット2点公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000928700/",
+        "publishedAt": "2026-11-30T08:00:16.000Z",
+        "summary": "M!LK・曽野舜太の1st写真集『曽野まんま』（12月18日発売）より、本編の新規カット2点が解禁。...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "d01f9b16cd9a1f91",
+        "title": "M!LK塩﨑太智、来年の目標は「5人で富士山に登りたい」 佐野勇斗が決めゼリフで痛恨の“スベり”「お見苦しいところを…」",
+        "sourceName": "ENCOUNT",
+        "sourceUrl": "https://encount.press/feed/",
+        "articleUrl": "https://encount.press/archives/1107306/",
+        "publishedAt": "2026-11-30T07:08:26.000Z",
+        "summary": "5人組ダンスボーカルグループ・M!LKの佐野勇斗、吉田仁人、塩﨑太智、山中柔太朗、曽野舜太が30日、その年に圧倒的な活躍をみせた人に贈る『GQ MEN OF THE YEAR 2026』ブレイクスルー・ポップ・アイコン賞 […]",
         "groups": [
           "M!LK"
         ],
@@ -121,17 +131,37 @@
             "name": "佐野勇斗",
             "group": "M!LK",
             "status": "active"
+          },
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
           }
         ]
       },
       {
-        "id": "ecd901da2056711a",
-        "title": "佐野勇斗主演『ディアマミー 俺たちの母ちゃんは、殺された。』ティザー映像解禁！ カーネーションの花束を手に立つ佐野が白から黒の世界へ",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000928092/",
-        "publishedAt": "2026-11-29T14:25:41.000Z",
-        "summary": "佐野勇斗が主演を務める、日本テレビ系 2027年1月期日曜ドラマ『ディアマミー 俺たちの母ちゃ...",
+        "id": "7a2be060bfb37afe",
+        "title": "佐野勇斗＆當真あみ、制服姿で新ドラマ撮影スタート「ここまで来るのに3時間40分かかりました(笑)」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261130-5440469/",
+        "publishedAt": "2026-11-29T21:00:00.000Z",
+        "summary": "「ここまで来るのに3時間40分かかりました(笑)」「久しぶりに制服を着て、ちょっと別の緊張もある」――日本テレビ系ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』(2027年1月スタート、毎週日曜22:30～)で兄妹役を演じる佐野勇斗と當真あみが、制服姿でクランクインを迎えた。",
         "groups": [
           "M!LK"
         ],
@@ -169,13 +199,13 @@
         ]
       },
       {
-        "id": "4075e0e238f882d1",
-        "title": "M!LK山中柔太朗が新衣装を纏った5人の『ベストアーティスト』舞台裏ショット公開！5人の集合ショットや“わちゃわちゃ”コメント動画なども話題",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000928071/",
-        "publishedAt": "2026-11-29T04:50:13.000Z",
-        "summary": "M!LKの山中柔太朗が自身のInstagramを更新。11月28日に放送された日本テレビ系『ベストアーテ...",
+        "id": "9ec313f6fe732421",
+        "title": "M!LK・山中柔太朗、初単独主演ドラマ決定! ウソと罪を重ねる漫画編集者役に「自分にとって大きなチャレンジ」",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261129-5422843/",
+        "publishedAt": "2026-11-28T20:00:00.000Z",
+        "summary": "M!LKの山中柔太朗が、2027年1月スタートのカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(毎週水曜23:00～)で、初単独主演を務めることが明らかになった。",
         "groups": [
           "M!LK"
         ],
@@ -189,23 +219,37 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "0932339eb02fdcb0",
-        "title": "M!LKの“もぐもぐ”ショットがメロすぎる！ピザやハンバーガーに豪快にかぶりつく姿からスイーツを頬張るキュートな表情まで",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000924822/",
-        "publishedAt": "2026-11-29T02:00:10.000Z",
-        "summary": "M!LKのメンバーが、食事を楽しむ姿をSNSで公開している。おいしそうに頬張る姿や、ふとした瞬...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "EBiDAN": [
+      {
+        "id": "b7fb06fb8287e332",
+        "title": "EBiDANが『JC・JK流行語大賞 2026』を席巻！コトバ部門に「スタダ顔」もランクイン",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000928659/",
+        "publishedAt": "2026-11-30T05:10:51.000Z",
+        "summary": "『JC・JK流行語大賞 2026』が発表。流行が生まれる現場を知る「JCJK調査隊」が選んだ、2026年...",
+        "groups": [
+          "EBiDAN"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "43c22a728fe42b23",
+        "title": "【今夜放送『CDTVライブ！ライブ！』出演者＆歌唱曲】「EBiDANフェス」開催！BE:FIRST「マンスリーライブ！」はラスト週",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000928449/",
+        "publishedAt": "2026-11-30T02:28:34.000Z",
+        "summary": "11月30日19時から2時間にわたって生放送されるTBS『CDTVライブ！ライブ！』の出演アーティスト...",
+        "groups": [
+          "EBiDAN"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "c7924312a9cf910a",
         "title": "ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに100人招待、縦型ドラマも公開",
@@ -250,32 +294,82 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
+      }
+    ],
+    "SUPER★DRAGON": [
       {
-        "id": "8c1bb579c42e7230",
-        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
+        "id": "30ff2833322a493c",
+        "title": "12/06(日)開催リリースイベント＠イオンレイクタウンkaze（埼玉）参加方法・特典会内容についてのご案内",
         "sourceName": "SUPER★DRAGON 公式NEWS",
         "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11974/",
-        "publishedAt": "2026-11-12T07:00:06.000Z",
-        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
+        "articleUrl": "https://super-dragon.jp/news/news12100/",
+        "publishedAt": "2026-11-30T03:11:28.000Z",
+        "summary": "12月6日(日)にイオンレイクタウンkaze １階 E駐車場特設会場（屋外）にて開催するリリースイベントの詳細をご案内致します。 必ず最後まで全てお読み頂き、会場にいらした皆様がイベントを楽しめるよう、ファンの皆様同士で […] The post 12/06(日)開催リリースイベント＠イオンレイクタウンkaze（埼玉）参加方法・特典会内容についてのご案内 f",
         "groups": [
-          "EBiDAN",
           "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "db4ee1640310da06",
-        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
+        "id": "151a2eccb762d28a",
+        "title": "SUPER★DRAGON ジャン海渡 リリースイベント、番組欠席のお知らせ",
         "sourceName": "SUPER★DRAGON 公式NEWS",
         "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11961/",
-        "publishedAt": "2026-11-09T01:00:20.000Z",
-        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
+        "articleUrl": "https://super-dragon.jp/news/news12087/",
+        "publishedAt": "2026-11-27T13:30:14.000Z",
+        "summary": "いつもSUPER★DRAGONを応援いただき、誠にありがとうございます。 メンバーのジャンですが、リハーサル中に腰を負傷しました。 ジャンの回復を最優先に考え、メンバー、スタッフとも協議を重ねた結果、下記のリリースイベン […] The post SUPER★DRAGON ジャン海渡 リリースイベント、番組欠席のお知らせ first appeared on ",
         "groups": [
-          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "ジャン海渡",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "6890e15b3f0064cc",
+        "title": "「SUPER★DRAGON November SCRATCH 2026」開催のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12063/",
+        "publishedAt": "2026-11-27T12:00:50.000Z",
+        "summary": "11/28(土)21:00より「SUPER★DRAGON November SCRATCH 2026」の開催が決定しました！ +KIRARI完全撮り下ろしのビジュアルです！ ▼SUPER★DRAGON メンバーコミュニテ […] The post 「SUPER★DRAGON November SCRATCH 2026」開催のお知らせ first appear",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "3650590437c99f37",
+        "title": "Major 2nd Album「STAR」12月05日(土)開催リリースイベント＠エミテラス所沢（埼玉）にて開催リリースイベントLINEアプリを使用した『CD購入整理券』『優先観覧エリア入場整理券』についてのご案内",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12075/",
+        "publishedAt": "2026-11-27T11:00:41.000Z",
+        "summary": "▼ＣＤ購入整理券について 12月05日(土)埼玉・エミテラス所沢にて開催するリリースイベントの会場でのＣＤ販売は、会場の混雑緩和のため、LINEアプリを使用した事前応募制の『ＣＤ購入整理券』を導入致します。 ＣＤ購入をご […] The post Major 2nd Album「STAR」12月05日(土)開催リリースイベント＠エミテラス所沢（埼玉）にて開催",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "99d490e91ec1ee25",
+        "title": "12/05(土)開催リリースイベント＠エミテラス所沢（埼玉）参加方法・特典会内容についてのご案内",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12057/",
+        "publishedAt": "2026-11-27T11:00:34.000Z",
+        "summary": "12月5日(土)にエミテラス所沢にて開催するリリースイベントの詳細をご案内致します。 必ず最後まで全てお読み頂き、会場にいらした皆様がイベントを楽しめるよう、ファンの皆様同士でルールとマナーの厳守をお願い致します。 リリ […] The post 12/05(土)開催リリースイベント＠エミテラス所沢（埼玉）参加方法・特典会内容についてのご案内 first a",
+        "groups": [
           "SUPER★DRAGON"
         ],
         "statuses": [],
@@ -328,34 +422,31 @@
         ]
       }
     ],
-    "超特急": [
+    "原因は自分にある。": [
       {
-        "id": "c83b95dca7850eff",
-        "title": "超特急のメンバー愛溢れる絆ショットを厳選！「せぶいれ」「おさなな」などの2ショットから周年を祝う集合写真まで",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000924770/",
-        "publishedAt": "2026-11-29T00:00:21.000Z",
-        "summary": "メンバー同士の仲の良さも魅力のひとつである超特急。高校時代からの同級生であるカイとタクヤ...",
+        "id": "1c63b597682cbb65",
+        "title": "「好きじゃないけど…」勤め先のエース弁護士から突然のプロポーズ――阪口珠美、ショートドラマ『結婚しましょう、恋する前に』で“げんじぶ”武藤潤とW主演",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261125-5407100/",
+        "publishedAt": "2026-11-25T11:00:00.000Z",
+        "summary": "元乃木坂46の阪口珠美とダンスボーカルグループ・原因は自分にある。の武藤潤が、2027年1月配信開始予定のショートドラマ『結婚しましょう、恋する前に』(全37話)でW主演を務めることが決定した。",
         "groups": [
-          "超特急"
+          "原因は自分にある。"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "カイ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "タクヤ",
-            "group": "超特急",
+            "name": "武藤潤",
+            "group": "原因は自分にある。",
             "status": "active"
           }
         ]
-      },
+      }
+    ],
+    "超特急": [
       {
         "id": "eca139ad46d2dd81",
         "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
@@ -427,129 +518,17 @@
             "status": "active"
           }
         ]
-      }
-    ],
-    "原因は自分にある。": [
-      {
-        "id": "b778c5bcce7bd53f",
-        "title": "阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫画がショートドラマに",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/web/684419.html",
-        "publishedAt": "2026-11-28T21:00:11.000Z",
-        "summary": "阪口珠美と、ダンスボーカルグループ「原因は自分にある。」の武藤潤が、ショートドラマ『結婚しましょう、恋する前に』でW主演を務める。累計発行部数100万部を突破した宮園いづみの同名漫画が原作で、2027年1月に配信開始予定。全37話を予定している。阪口が演じる水無瀬夏来は ... The post 阪口珠美×武藤潤がW主演！「恋する前に結婚」累計100万部の漫",
-        "groups": [
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "武藤潤",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
       },
       {
-        "id": "1c63b597682cbb65",
-        "title": "「好きじゃないけど…」勤め先のエース弁護士から突然のプロポーズ――阪口珠美、ショートドラマ『結婚しましょう、恋する前に』で“げんじぶ”武藤潤とW主演",
-        "sourceName": "マイナビニュース 芸能",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-        "articleUrl": "https://news.mynavi.jp/article/20261125-5407100/",
-        "publishedAt": "2026-11-25T11:00:00.000Z",
-        "summary": "元乃木坂46の阪口珠美とダンスボーカルグループ・原因は自分にある。の武藤潤が、2027年1月配信開始予定のショートドラマ『結婚しましょう、恋する前に』(全37話)でW主演を務めることが決定した。",
+        "id": "6865cd3cb597efa2",
+        "title": "危うく強い鈴木伸之に柏木悠が宿す意思とは、映画『羊の皮を着たケモノ』緊張感漂う場面写真解禁",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/10/93934/",
+        "publishedAt": "2026-10-23T03:00:00.000Z",
+        "summary": "鈴木伸之と柏木悠（超特急）がW主演を務め、12月11日(金)に公開される映画『羊の皮を着たケモノ』の場面写真5点が解禁された。 本作は、九號（きゅうごう）による同名BL漫画を実写化した、骨太で新感覚のボーイズ・ラブ。原作は「BLアワード2022 ディープ部門」で第13位、「BLアワード2024 ディープ部門」で第3位を獲得した人気作で、物語は前半の明るく甘い",
         "groups": [
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "武藤潤",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "SUPER★DRAGON": [
-      {
-        "id": "151a2eccb762d28a",
-        "title": "SUPER★DRAGON ジャン海渡 リリースイベント、番組欠席のお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12087/",
-        "publishedAt": "2026-11-27T13:30:14.000Z",
-        "summary": "いつもSUPER★DRAGONを応援いただき、誠にありがとうございます。 メンバーのジャンですが、リハーサル中に腰を負傷しました。 ジャンの回復を最優先に考え、メンバー、スタッフとも協議を重ねた結果、下記のリリースイベン […] The post SUPER★DRAGON ジャン海渡 リリースイベント、番組欠席のお知らせ first appeared on ",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "ジャン海渡",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "6890e15b3f0064cc",
-        "title": "「SUPER★DRAGON November SCRATCH 2026」開催のお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12063/",
-        "publishedAt": "2026-11-27T12:00:50.000Z",
-        "summary": "11/28(土)21:00より「SUPER★DRAGON November SCRATCH 2026」の開催が決定しました！ +KIRARI完全撮り下ろしのビジュアルです！ ▼SUPER★DRAGON メンバーコミュニテ […] The post 「SUPER★DRAGON November SCRATCH 2026」開催のお知らせ first appear",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "3650590437c99f37",
-        "title": "Major 2nd Album「STAR」12月05日(土)開催リリースイベント＠エミテラス所沢（埼玉）にて開催リリースイベントLINEアプリを使用した『CD購入整理券』『優先観覧エリア入場整理券』についてのご案内",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12075/",
-        "publishedAt": "2026-11-27T11:00:41.000Z",
-        "summary": "▼ＣＤ購入整理券について 12月05日(土)埼玉・エミテラス所沢にて開催するリリースイベントの会場でのＣＤ販売は、会場の混雑緩和のため、LINEアプリを使用した事前応募制の『ＣＤ購入整理券』を導入致します。 ＣＤ購入をご […] The post Major 2nd Album「STAR」12月05日(土)開催リリースイベント＠エミテラス所沢（埼玉）にて開催",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "99d490e91ec1ee25",
-        "title": "12/05(土)開催リリースイベント＠エミテラス所沢（埼玉）参加方法・特典会内容についてのご案内",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12057/",
-        "publishedAt": "2026-11-27T11:00:34.000Z",
-        "summary": "12月5日(土)にエミテラス所沢にて開催するリリースイベントの詳細をご案内致します。 必ず最後まで全てお読み頂き、会場にいらした皆様がイベントを楽しめるよう、ファンの皆様同士でルールとマナーの厳守をお願い致します。 リリ […] The post 12/05(土)開催リリースイベント＠エミテラス所沢（埼玉）参加方法・特典会内容についてのご案内 first a",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1b5701880becd1a7",
-        "title": "Major 2nd Album「STAR」12月06日(日)開催リリースイベント＠イオンレイクタウンkaze １階 E駐車場特設会場（屋外）（埼玉）にて開催リリースイベントLINEアプリを使用した『CD購入整理券』『優先観覧エリア入場整理券』についてのご案内",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12071/",
-        "publishedAt": "2026-11-27T11:00:04.000Z",
-        "summary": "▼ＣＤ購入整理券について 12月06日(日)埼玉・イオンレイクタウンkaze １階 E駐車場特設会場（屋外）にて開催するリリースイベントの会場でのＣＤ販売は、会場の混雑緩和のため、LINEアプリを使用した事前応募制の『Ｃ […] The post Major 2nd Album「STAR」12月06日(日)開催リリースイベント＠イオンレイクタウンkaze １",
-        "groups": [
-          "SUPER★DRAGON"
+          "超特急"
         ],
         "statuses": [],
         "memberMatches": []
