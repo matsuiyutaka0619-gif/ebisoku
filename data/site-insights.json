@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-30T08:20:22.785Z",
+  "updatedAt": "2026-12-01T02:00:09.812Z",
   "totals": {
-    "all": 130,
-    "today": 6,
-    "week": 23
+    "all": 129,
+    "today": 1,
+    "week": 22
   },
   "groupRanking": [
     {
@@ -15,21 +15,21 @@
       "count": 9
     },
     {
-      "name": "EBiDAN",
-      "count": 3
-    },
-    {
-      "name": "ICEx",
-      "count": 1
-    },
-    {
       "name": "原因は自分にある。",
+      "count": 2
+    },
+    {
+      "name": "BUDDiiS",
       "count": 1
     }
   ],
   "memberRanking": [
     {
-      "name": "曽野舜太",
+      "name": "吉田仁人",
+      "count": 3
+    },
+    {
+      "name": "佐野勇斗",
       "count": 3
     },
     {
@@ -37,19 +37,15 @@
       "count": 2
     },
     {
-      "name": "佐野勇斗",
-      "count": 2
-    },
-    {
       "name": "山中柔太朗",
       "count": 2
     },
     {
-      "name": "ジャン海渡",
-      "count": 1
+      "name": "曽野舜太",
+      "count": 2
     },
     {
-      "name": "吉田仁人",
+      "name": "ジャン海渡",
       "count": 1
     },
     {
@@ -68,22 +64,18 @@
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 3
-    },
-    {
-      "name": "マイナビニュース エンタメ",
-      "count": 2
+      "count": 4
     },
     {
       "name": "マイナビニュース テレビ",
       "count": 2
     },
     {
-      "name": "ENCOUNT",
+      "name": "Edge Line",
       "count": 1
     },
     {
-      "name": "WWSチャンネル",
+      "name": "マイナビニュース エンタメ",
       "count": 1
     }
   ],
@@ -91,13 +83,13 @@
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "cb53262b40b0cff0",
-        "title": "M!LK曽野舜太、リムレスメガネ×黒スーツで色気漂うスタイリングを披露！写真集新規カット2点公開",
+        "id": "ca9ae82aaad562ef",
+        "title": "草彅剛とM!LK佐野勇斗＆吉田仁人が一緒にダンス！「夢にも見なかったコラボ」「つよぽん違和感ない」「大喜び仁人さんかわいい」と大反響！ぴょんぴょん跳ねて笑顔でハイタッチも",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000928700/",
-        "publishedAt": "2026-11-30T08:00:16.000Z",
-        "summary": "M!LK・曽野舜太の1st写真集『曽野まんま』（12月18日発売）より、本編の新規カット2点が解禁。...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000929228/",
+        "publishedAt": "2026-12-01T01:48:13.000Z",
+        "summary": "M!LKの公式TikTokが更新され、草なぎ剛（「なぎ」は、弓へんに旧字体の前＋刀が正式表記）とM!...",
         "groups": [
           "M!LK"
         ],
@@ -106,20 +98,25 @@
         ],
         "memberMatches": [
           {
-            "name": "曽野舜太",
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
             "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "d01f9b16cd9a1f91",
-        "title": "M!LK塩﨑太智、来年の目標は「5人で富士山に登りたい」 佐野勇斗が決めゼリフで痛恨の“スベり”「お見苦しいところを…」",
-        "sourceName": "ENCOUNT",
-        "sourceUrl": "https://encount.press/feed/",
-        "articleUrl": "https://encount.press/archives/1107306/",
-        "publishedAt": "2026-11-30T07:08:26.000Z",
-        "summary": "5人組ダンスボーカルグループ・M!LKの佐野勇斗、吉田仁人、塩﨑太智、山中柔太朗、曽野舜太が30日、その年に圧倒的な活躍をみせた人に贈る『GQ MEN OF THE YEAR 2026』ブレイクスルー・ポップ・アイコン賞 […]",
+        "id": "a8e10ffac14c797e",
+        "title": "M!LK吉田仁人へ佐野勇斗、塩﨑太智、曽野舜太メンバー愛溢れるフォロー！マイクスタンドに始まり終わる",
+        "sourceName": "Edge Line",
+        "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+        "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209401",
+        "publishedAt": "2026-11-30T11:41:28.000Z",
+        "summary": "アイドルグループ『M!LK』佐野勇斗、吉田仁人、塩﨑太智、山中柔太朗、曽野舜太が11月30日に都内で『GQ MEN OF THE YEAR 2026』フォトコールに登壇した。 ライフスタイル誌『GQ JAPAN』（コ...",
         "groups": [
           "M!LK"
         ],
@@ -155,10 +152,54 @@
         ]
       },
       {
-        "id": "7a2be060bfb37afe",
-        "title": "佐野勇斗＆當真あみ、制服姿で新ドラマ撮影スタート「ここまで来るのに3時間40分かかりました(笑)」",
+        "id": "f10e3692f28d617f",
+        "title": "「何がダメだったんだよ!」――M!LK吉田仁人、「ずっと怒られていた」結成3年目までを回顧 ライブ終わりの裏側も明かす「太智は年々…」「僕以外、みんな…」",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261130-5446607/",
+        "publishedAt": "2026-11-30T10:00:00.000Z",
+        "summary": "「時間なかったら2人で、“入ろうぜ～! ”みたいな」――。アイドルグループ・M!LKの吉田仁人が26日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。ライブ後の楽屋の様子を明かした。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "cb53262b40b0cff0",
+        "title": "M!LK曽野舜太、リムレスメガネ×黒スーツで色気漂うスタイリングを披露！写真集新規カット2点公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000928700/",
+        "publishedAt": "2026-11-30T08:00:16.000Z",
+        "summary": "M!LK・曽野舜太の1st写真集『曽野まんま』（12月18日発売）より、本編の新規カット2点が解禁。...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "7a2be060bfb37afe",
+        "title": "佐野勇斗＆當真あみ、制服姿で新ドラマ撮影スタート「ここまで来るのに3時間40分かかりました(笑)」",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261130-5440469/",
         "publishedAt": "2026-11-29T21:00:00.000Z",
         "summary": "「ここまで来るのに3時間40分かかりました(笑)」「久しぶりに制服を着て、ちょっと別の緊張もある」――日本テレビ系ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』(2027年1月スタート、毎週日曜22:30～)で兄妹役を演じる佐野勇斗と當真あみが、制服姿でクランクインを迎えた。",
@@ -175,125 +216,60 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "679ada4cb2e17e6f",
-        "title": "「神対応激メロ」「なぜか涙出てきた…」M!LK曽野舜太、涙を流して喜ぶファンの女の子&ポケモン好きな男の子との交流にファン感動",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261129-5405402/",
-        "publishedAt": "2026-11-29T10:00:00.000Z",
-        "summary": "M!LKの曽野舜太が23日、自身のYouTubeチャンネル『I'm 曽野舜太』を更新。北海道・円山動物園を訪れ、偶然出会った子どもたちと交流するなかで、改めて仕事への思いを語った。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "9ec313f6fe732421",
-        "title": "M!LK・山中柔太朗、初単独主演ドラマ決定! ウソと罪を重ねる漫画編集者役に「自分にとって大きなチャレンジ」",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261129-5422843/",
-        "publishedAt": "2026-11-28T20:00:00.000Z",
-        "summary": "M!LKの山中柔太朗が、2027年1月スタートのカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(毎週水曜23:00～)で、初単独主演を務めることが明らかになった。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
       }
     ],
-    "EBiDAN": [
+    "BUDDiiS": [
       {
-        "id": "b7fb06fb8287e332",
-        "title": "EBiDANが『JC・JK流行語大賞 2026』を席巻！コトバ部門に「スタダ顔」もランクイン",
+        "id": "59ba65c552a18dac",
+        "title": "BUDDiiS、メジャー2ndシングル「無限大LOVE!!!」のダンスプラクティス映像公開！振り付けはパワーパフボーイズ",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000928659/",
-        "publishedAt": "2026-11-30T05:10:51.000Z",
-        "summary": "『JC・JK流行語大賞 2026』が発表。流行が生まれる現場を知る「JCJK調査隊」が選んだ、2026年...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000929054/",
+        "publishedAt": "2026-11-30T12:47:36.000Z",
+        "summary": "BUDDiiSが、メジャー2ndシングル「無限大LOVE!!!」（11月18日発売）のダンスプラクティス映像...",
         "groups": [
-          "EBiDAN"
+          "BUDDiiS"
         ],
         "statuses": [],
         "memberMatches": []
-      },
+      }
+    ],
+    "原因は自分にある。": [
       {
-        "id": "43c22a728fe42b23",
-        "title": "【今夜放送『CDTVライブ！ライブ！』出演者＆歌唱曲】「EBiDANフェス」開催！BE:FIRST「マンスリーライブ！」はラスト週",
+        "id": "4985feaa995e3c18",
+        "title": "原因は自分にある。配信者と視聴者の間で芽生えた偏狭的な愛、共依存の関係性を描いた「ラブリーズン」アニメMV公開",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000928449/",
-        "publishedAt": "2026-11-30T02:28:34.000Z",
-        "summary": "11月30日19時から2時間にわたって生放送されるTBS『CDTVライブ！ライブ！』の出演アーティスト...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000928905/",
+        "publishedAt": "2026-11-30T09:00:31.000Z",
+        "summary": "原因は自分にある。（通称：ゲンジブ）が、最新シングル「ラブリーズン」のアニメーションMVを...",
         "groups": [
-          "EBiDAN"
+          "原因は自分にある。"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "c7924312a9cf910a",
-        "title": "ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに100人招待、縦型ドラマも公開",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/fashion2/684657.html",
-        "publishedAt": "2026-11-29T14:00:25.000Z",
-        "summary": "EBiDAN発の8人組ダンス＆ボーカルグループ・ICExが、ヘアケアブランド「Kaminii（カミニー）」とコラボレーション。11月27日にキャンペーンが始まり、選抜メンバーが登壇するトークショーや、直筆サイン入りソロチェキが当たる企画を展開している。応募期間は2027 ... The post ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに",
+        "id": "1c63b597682cbb65",
+        "title": "「好きじゃないけど…」勤め先のエース弁護士から突然のプロポーズ――阪口珠美、ショートドラマ『結婚しましょう、恋する前に』で“げんじぶ”武藤潤とW主演",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261125-5407100/",
+        "publishedAt": "2026-11-25T11:00:00.000Z",
+        "summary": "元乃木坂46の阪口珠美とダンスボーカルグループ・原因は自分にある。の武藤潤が、2027年1月配信開始予定のショートドラマ『結婚しましょう、恋する前に』(全37話)でW主演を務めることが決定した。",
         "groups": [
-          "EBiDAN",
-          "ICEx"
+          "原因は自分にある。"
         ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
+        "statuses": [
+          "active"
         ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-11-14T11:00:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
+        "memberMatches": [
+          {
+            "name": "武藤潤",
+            "group": "原因は自分にある。",
+            "status": "active"
+          }
+        ]
       }
     ],
     "SUPER★DRAGON": [
@@ -376,74 +352,81 @@
         "memberMatches": []
       }
     ],
-    "ICEx": [
+    "EBiDAN": [
       {
-        "id": "c7924312a9cf910a",
-        "title": "ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに100人招待、縦型ドラマも公開",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/fashion2/684657.html",
-        "publishedAt": "2026-11-29T14:00:25.000Z",
-        "summary": "EBiDAN発の8人組ダンス＆ボーカルグループ・ICExが、ヘアケアブランド「Kaminii（カミニー）」とコラボレーション。11月27日にキャンペーンが始まり、選抜メンバーが登壇するトークショーや、直筆サイン入りソロチェキが当たる企画を展開している。応募期間は2027 ... The post ICEx、Kaminiiとコラボ！選抜メンバーのトークショーに",
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
         "groups": [
           "EBiDAN",
-          "ICEx"
+          "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "72d88a3410706483",
-        "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
         "sourceName": "SUPER★DRAGON 公式NEWS",
         "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11722/",
-        "publishedAt": "2026-10-02T07:00:30.000Z",
-        "summary": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！ また、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。 チケットをお持 […] The post 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報 first app",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-11-14T11:00:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
         "groups": [
           "EBiDAN",
-          "SUPER★DRAGON",
-          "ICEx"
+          "SUPER★DRAGON"
         ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "志賀李玖",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "阿久根温世",
-            "group": "ICEx",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "原因は自分にある。": [
+        "statuses": [],
+        "memberMatches": []
+      },
       {
-        "id": "1c63b597682cbb65",
-        "title": "「好きじゃないけど…」勤め先のエース弁護士から突然のプロポーズ――阪口珠美、ショートドラマ『結婚しましょう、恋する前に』で“げんじぶ”武藤潤とW主演",
-        "sourceName": "マイナビニュース 芸能",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-        "articleUrl": "https://news.mynavi.jp/article/20261125-5407100/",
-        "publishedAt": "2026-11-25T11:00:00.000Z",
-        "summary": "元乃木坂46の阪口珠美とダンスボーカルグループ・原因は自分にある。の武藤潤が、2027年1月配信開始予定のショートドラマ『結婚しましょう、恋する前に』(全37話)でW主演を務めることが決定した。",
+        "id": "8c1bb579c42e7230",
+        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11974/",
+        "publishedAt": "2026-11-12T07:00:06.000Z",
+        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
         "groups": [
-          "原因は自分にある。"
+          "EBiDAN",
+          "SUPER★DRAGON"
         ],
-        "statuses": [
-          "active"
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "db4ee1640310da06",
+        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11961/",
+        "publishedAt": "2026-11-09T01:00:20.000Z",
+        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
         ],
-        "memberMatches": [
-          {
-            "name": "武藤潤",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "2d9e4e423771c6b6",
+        "title": "EBiDAN オンラインくじ vol.2発売決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11856/",
+        "publishedAt": "2026-10-23T07:00:16.000Z",
+        "summary": "「EBiDAN museum 2026」の大盛況を記念し、10月26日(月)13:00より「EBiDAN オンラインくじ vol.2」の販売が決定しました！ グループ別のくじとなり、それぞれ全5等級のいずれかの景品が必ず […] The post EBiDAN オンラインくじ vol.2発売決定！ first appeared on SUPER★DRAGON",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "超特急": [
@@ -532,6 +515,37 @@
         ],
         "statuses": [],
         "memberMatches": []
+      }
+    ],
+    "ICEx": [
+      {
+        "id": "72d88a3410706483",
+        "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11722/",
+        "publishedAt": "2026-10-02T07:00:30.000Z",
+        "summary": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！ また、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。 チケットをお持 […] The post 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報 first app",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON",
+          "ICEx"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "志賀李玖",
+            "group": "ICEx",
+            "status": "active"
+          },
+          {
+            "name": "阿久根温世",
+            "group": "ICEx",
+            "status": "active"
+          }
+        ]
       }
     ],
     "Sakurashimeji": [
