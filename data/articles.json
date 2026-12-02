@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T02:00:09.810Z",
+  "updatedAt": "2026-12-02T02:25:37.468Z",
   "articles": [
     {
-      "id": "ca9ae82aaad562ef",
-      "title": "草彅剛とM!LK佐野勇斗＆吉田仁人が一緒にダンス！「夢にも見なかったコラボ」「つよぽん違和感ない」「大喜び仁人さんかわいい」と大反響！ぴょんぴょん跳ねて笑顔でハイタッチも",
+      "id": "360f7fdea88e4dd4",
+      "title": "向井康二＆山中柔太朗がジムで筋トレ！ダンベルを手にお揃いポーズ、ノースリーブからのぞく二の腕にも注目。「やっぱり着痩せするタイプだった」「無自覚な天才骨格とスタイル」「仲良し」の声",
       "sourceName": "THE FIRST TIMES",
       "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000929228/",
-      "publishedAt": "2026-12-01T01:48:13.000Z",
-      "summary": "M!LKの公式TikTokが更新され、草なぎ剛（「なぎ」は、弓へんに旧字体の前＋刀が正式表記）とM!...",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000929888/",
+      "publishedAt": "2026-12-02T01:22:15.000Z",
+      "summary": "Snow Manの向井康二が自身のInstagramのストーリーズを更新し、ドラマ『いろはの恋は時代をか...",
       "groups": [
         "M!LK"
       ],
@@ -17,7 +17,182 @@
       ],
       "memberMatches": [
         {
-          "name": "佐野勇斗",
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "25da6d89c7bc0b37",
+      "title": "M!LK吉田仁人、磯山さやか演じる39歳シングルマザーへの想いをまっすぐに貫く新入社員役 ドラマ『いま「余生」って言いました?』",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261202-5454928/",
+      "publishedAt": "2026-12-01T23:00:00.000Z",
+      "summary": "M!LKの吉田仁人が、東海テレビ・フジテレビ系ドラマ『いま「余生」って言いました?』(2027年1月9日スタート 毎週土曜23:40〜)に出演することが発表された。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "9fbdbdb3a8548342",
+      "title": "【レポート】M!LK「GQ MEN OF THE YEAR」授賞式で飛躍の1年を振り返る「爆裂！夢が叶いました！」（山中柔太朗）",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/report/0000929745/",
+      "publishedAt": "2026-12-01T11:44:56.000Z",
+      "summary": "M!LK、CORTIS、吉井和哉らがその年に圧倒的な活躍を見せた人々を讃えるアワード「GQ MEN OF TH...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "1569949934da98e5",
+      "title": "SUPER★DRAGON 年忘れオンライン特典会2026年12月20日(日) AREA SD会員限定で開催！",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12104/",
+      "publishedAt": "2026-12-01T11:00:29.000Z",
+      "summary": "SUPER★DRAGON OFFICIAL FANCLUB「AREA SD」会員様を対象に、ポニーキャニオンショッピングクラブにてキャンペーン期間内に2026年12月9日発売のMajor 2nd Album「STAR」対 […] The post SUPER★DRAGON 年忘れオンライン特典会2026年12月20日(日) AREA SD会員限定で開催！ f",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "df39922db06e4d69",
+      "title": "超特急×DISH//、15周年コラボシングル「MECHA KUCHA」配信リリース コラボビジュアルも公開",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2600972.html",
+      "publishedAt": "2026-12-01T10:48:40.000Z",
+      "summary": "超特急とDISH//によるコラボシングル「MECHA KUCHA」が、12月25日に配信リリースされる。また、あわせてジャケット写真および配信ジャケット写真も公開となった。 超特急とDISH//は2011年12月25",
+      "groups": [
+        "超特急"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "60581891106ca5b9",
+      "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
+      "publishedAt": "2026-12-01T10:17:37.000Z",
+      "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
+      "groups": [
+        "EBiDAN",
+        "超特急",
+        "M!LK",
+        "SUPER★DRAGON",
+        "Sakurashimeji",
+        "ONE N' ONLY",
+        "原因は自分にある。",
+        "BUDDiiS",
+        "ICEx",
+        "Lienel"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "c4e6a55a3482c6f0",
+      "title": "超特急×DISH//がコラボ！結成15周年記念シングル「MECHA KUCHA」配信決定",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000929692/",
+      "publishedAt": "2026-12-01T10:00:28.000Z",
+      "summary": "超特急とDISH//によるコラボ配信シングル「MECHA KUCHA」（読み方：メチャクチャ）が、12月25...",
+      "groups": [
+        "超特急"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "6a3f9d48dac04831",
+      "title": "SUPER★DRAGON ジャン海渡 KT Zepp Yokohamaスペシャルライブ欠席のお知らせ",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12110/",
+      "publishedAt": "2026-12-01T10:00:23.000Z",
+      "summary": "いつもSUPER★DRAGONを応援いただき、誠にありがとうございます。 重ねてのお知らせとなりますが、メンバーのジャンが11月27日のリハーサル中に腰を負傷いたしました。 本人の回復を最優先に考え、メンバーおよびスタッ […] The post SUPER★DRAGON ジャン海渡 KT Zepp Yokohamaスペシャルライブ欠席のお知らせ first",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "ジャン海渡",
+          "group": "SUPER★DRAGON",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "2d7fe90c0dc11a9c",
+      "title": "「すみません。吉田さんの…」M!LK結成12周年に吉田仁人がスタッフから謝られた理由とは",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261201-5446737/",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "summary": "「メンバーみんな思ってることは、やっぱりすごくハッピーに迎えられた周年だなって」――。アイドルグループ・M!LKの吉田仁人が11月26日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。結成12周年を迎えた胸中を明かした。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "91056189ba687577",
+      "title": "「褒めてあげたい」曽野舜太が贈るM!LKの“○○オブ・ザ・イヤー”とは リーダー・吉田仁人が語った“幸”「なかなかない」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261201-5454216/",
+      "publishedAt": "2026-12-01T09:00:00.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKが11月30日、都内で行われた「GQ MEN OF THE YEAR 2026」フォトコールに登場。今年の漢字を発表した。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
           "group": "M!LK",
           "status": "active"
         },
@@ -29,15 +204,37 @@
       ]
     },
     {
-      "id": "59ba65c552a18dac",
-      "title": "BUDDiiS、メジャー2ndシングル「無限大LOVE!!!」のダンスプラクティス映像公開！振り付けはパワーパフボーイズ",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000929054/",
-      "publishedAt": "2026-11-30T12:47:36.000Z",
-      "summary": "BUDDiiSが、メジャー2ndシングル「無限大LOVE!!!」（11月18日発売）のダンスプラクティス映像...",
+      "id": "4d74169a063386d2",
+      "title": "「未熟なところも」「僕らって…」佐野勇斗が語った“M!LKらしさ” メンバーのコメントからにじみ出る“み! るきーず”への思い",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261201-5453806/",
+      "publishedAt": "2026-12-01T08:30:00.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKが11月30日、都内で行われた「GQ MEN OF THE YEAR 2026」フォトコールに登場した。",
       "groups": [
-        "BUDDiiS"
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "799519a3e3d019b2",
+      "title": "M!LK、流行語大賞表彰式を「スケジュールが忙しすぎて滅」で欠席!? 『ちいかわ』原作・ナガノ氏も欠席",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261201-5454686/",
+      "publishedAt": "2026-12-01T06:05:13.000Z",
+      "summary": "「本日はスケジュールが忙しすぎて滅ということで、あいにくご欠席でございます」――1日に行われた「2026 T＆D保険グループ新語・流行語大賞」の表彰式を、「好きすぎて滅!」でトップ10に選ばれたM!LKが欠席。「ちいかわ(現象)」の受賞者であるナガノ氏も欠席し、司会の宮本隆治アナからそれぞれの理由が説明された。",
+      "groups": [
+        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
@@ -79,64 +276,6 @@
         },
         {
           "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "f10e3692f28d617f",
-      "title": "「何がダメだったんだよ!」――M!LK吉田仁人、「ずっと怒られていた」結成3年目までを回顧 ライブ終わりの裏側も明かす「太智は年々…」「僕以外、みんな…」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261130-5446607/",
-      "publishedAt": "2026-11-30T10:00:00.000Z",
-      "summary": "「時間なかったら2人で、“入ろうぜ～! ”みたいな」――。アイドルグループ・M!LKの吉田仁人が26日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。ライブ後の楽屋の様子を明かした。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "4985feaa995e3c18",
-      "title": "原因は自分にある。配信者と視聴者の間で芽生えた偏狭的な愛、共依存の関係性を描いた「ラブリーズン」アニメMV公開",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000928905/",
-      "publishedAt": "2026-11-30T09:00:31.000Z",
-      "summary": "原因は自分にある。（通称：ゲンジブ）が、最新シングル「ラブリーズン」のアニメーションMVを...",
-      "groups": [
-        "原因は自分にある。"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "cb53262b40b0cff0",
-      "title": "M!LK曽野舜太、リムレスメガネ×黒スーツで色気漂うスタイリングを披露！写真集新規カット2点公開",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000928700/",
-      "publishedAt": "2026-11-30T08:00:16.000Z",
-      "summary": "M!LK・曽野舜太の1st写真集『曽野まんま』（12月18日発売）より、本編の新規カット2点が解禁。...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "曽野舜太",
           "group": "M!LK",
           "status": "active"
         }
@@ -307,56 +446,6 @@
       "memberMatches": []
     },
     {
-      "id": "e83f02c67707b7dd",
-      "title": "M!LK、JOYSOUND年間ランキング3冠! 「好きすぎて滅!」総合首位、ボーイズグループ部門では嵐・Snow Manも上位に",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261126-5407783/",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "summary": "5人組ダンスボーカルグループ・M!LKが、26日に発表された「2026年JOYSOUNDカラオケ年間ランキング」で3冠を達成した。「好きすぎて滅!」がカラオケ総合ランキングの1位に輝き、「爆裂愛してる」も2026年発売曲の2部門で首位を獲得。ボーイズグループ部門では嵐やSnow Manなどの楽曲も上位に入った。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "c4a5d8459f3edef5",
-      "title": "「伯方の塩」カラオケ年間総合2位の快挙! わずか3秒でM!LKに次ぐ人気、伯方塩業担当者「うれし涙で塩分濃度も急上昇」",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261126-5407837/",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "summary": "テレビCMでおなじみのサウンドロゴ「伯方の塩」が、26日に発表された「2026年JOYSOUNDカラオケ年間ランキング」の総合部門で2位に入った。わずか約3秒のフレーズが、人気アーティストのヒット曲を抑えて上位にランクインする異例の結果となった。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "1c63b597682cbb65",
-      "title": "「好きじゃないけど…」勤め先のエース弁護士から突然のプロポーズ――阪口珠美、ショートドラマ『結婚しましょう、恋する前に』で“げんじぶ”武藤潤とW主演",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261125-5407100/",
-      "publishedAt": "2026-11-25T11:00:00.000Z",
-      "summary": "元乃木坂46の阪口珠美とダンスボーカルグループ・原因は自分にある。の武藤潤が、2027年1月配信開始予定のショートドラマ『結婚しましょう、恋する前に』(全37話)でW主演を務めることが決定した。",
-      "groups": [
-        "原因は自分にある。"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "武藤潤",
-          "group": "原因は自分にある。",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "9b187162703fe94b",
       "title": "SUPER★DRAGON LIVE TOUR 2027「house」 SOLD OUT！",
       "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -369,28 +458,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "602dd4766e3f72fa",
-      "title": "「言い過ぎだけど…」自宅で普通のハサミを使って眉毛を切ったら…M!LK塩崎太智、まさかの“ビジュアルのピンチ”を告白",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261124-5398261/",
-      "publishedAt": "2026-11-24T10:30:00.000Z",
-      "summary": "5人組ダンスボーカルグループ・M!LKが、モバイルバッテリーのシェアリングサービス「CHARGESPOT(チャージスポット)」の新CMキャラクターに就任。新テレビCM「M!LKのチャースポ」編が、24日から放映される。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "塩﨑太智",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "4815035ace941d1b",
@@ -2066,28 +2133,6 @@
       "memberMatches": []
     },
     {
-      "id": "6ebb8f3d97b777e2",
-      "title": "【飯島颯】舞台「えぶりでいホスト」出演決定！",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11419/",
-      "publishedAt": "2026-07-17T09:00:58.000Z",
-      "summary": "HAPPEY MUSICAL「えぶりでいホスト」 【開催日時】 2026年11月6日（金）～11月15日（日） 【会場】 シアターH 【原作】 ごとうにも「えぶりでいホスト」（あすかコミックス DX／KADOKAWA 刊 […] The post 【飯島颯】舞台「えぶりでいホスト」出演決定！ first appeared on SUPER★DRAGON .",
-      "groups": [
-        "SUPER★DRAGON"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "飯島颯",
-          "group": "SUPER★DRAGON",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "c7b72ffb52ec68c8",
       "title": "田中洸希 7/20(月祝)オンライン特典会 欠席のお知らせ",
       "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -2117,21 +2162,6 @@
       "articleUrl": "https://super-dragon.jp/news/news11432/",
       "publishedAt": "2026-07-17T07:00:40.000Z",
       "summary": "【8/11(火)更新】 HMV&BOOKS HAKATAでの『EBiDAN 15th Anniversaryオフィシャルグッズ』販売につきまして、配送遅延の影響により販売開始日を延期させていただいておりましたが、 […] The post 『EBiDAN 15th Anniversaryオフィシャルグッズ』の販売が決定！ first appeared on ",
-      "groups": [
-        "EBiDAN",
-        "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "82fcaa2a2e4698d7",
-      "title": "2026年8月11日発売、EBiDAN15周年記念シングル「Yes! 東京」 《第3弾》 CD予約購入キャンペーン 抽選用シリアルナンバー1次受付スタート＆各日程の参加メンバー解禁！",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11413/",
-      "publishedAt": "2026-07-17T03:00:09.000Z",
-      "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念して、8月11日(火・祝)にリリースするシングル「Yes! 東京」の《第３弾》CD予約・購入特典キャンペーン、抽選用シリアルナンバーの受付がスタートしました […] The post 2026年8月11日発売、EBiDAN15周年記念シングル「Yes! 東京」 《第3弾》 CD予約購入キャンペーン 抽選用シリ",
       "groups": [
         "EBiDAN",
         "SUPER★DRAGON"
