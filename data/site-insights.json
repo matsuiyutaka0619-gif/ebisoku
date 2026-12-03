@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T02:25:37.470Z",
+  "updatedAt": "2026-12-03T07:16:46.100Z",
   "totals": {
-    "all": 130,
-    "today": 2,
-    "week": 24
+    "all": 135,
+    "today": 11,
+    "week": 28
   },
   "groupRanking": [
     {
@@ -12,34 +12,18 @@
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 11
+      "count": 10
     },
     {
       "name": "超特急",
-      "count": 3
-    },
-    {
-      "name": "BUDDiiS",
-      "count": 1
+      "count": 6
     },
     {
       "name": "EBiDAN",
-      "count": 1
-    },
-    {
-      "name": "ICEx",
-      "count": 1
-    },
-    {
-      "name": "Lienel",
-      "count": 1
+      "count": 3
     },
     {
       "name": "ONE N' ONLY",
-      "count": 1
-    },
-    {
-      "name": "Sakurashimeji",
       "count": 1
     }
   ],
@@ -49,11 +33,11 @@
       "count": 4
     },
     {
-      "name": "山中柔太朗",
+      "name": "佐野勇斗",
       "count": 4
     },
     {
-      "name": "佐野勇斗",
+      "name": "曽野舜太",
       "count": 3
     },
     {
@@ -61,25 +45,49 @@
       "count": 2
     },
     {
-      "name": "曽野舜太",
+      "name": "塩﨑太智",
       "count": 2
     },
     {
-      "name": "塩﨑太智",
+      "name": "山中柔太朗",
+      "count": 2
+    },
+    {
+      "name": "NAOYA",
+      "count": 1
+    },
+    {
+      "name": "ハル",
+      "count": 1
+    },
+    {
+      "name": "リョウガ",
+      "count": 1
+    },
+    {
+      "name": "古川毅",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 10
-    },
-    {
-      "name": "マイナビニュース エンタメ",
-      "count": 5
+      "count": 9
     },
     {
       "name": "THE FIRST TIMES",
+      "count": 4
+    },
+    {
+      "name": "WWSチャンネル",
+      "count": 3
+    },
+    {
+      "name": "マイナビニュース エンタメ",
+      "count": 3
+    },
+    {
+      "name": "マイナビニュース 芸能",
       "count": 3
     },
     {
@@ -87,15 +95,19 @@
       "count": 2
     },
     {
-      "name": "リアルサウンド 音楽",
-      "count": 2
-    },
-    {
-      "name": "Edge Line",
+      "name": "BARKS",
       "count": 1
     },
     {
-      "name": "マイナビニュース 芸能",
+      "name": "ENCOUNT",
+      "count": 1
+    },
+    {
+      "name": "リアルサウンド 音楽",
+      "count": 1
+    },
+    {
+      "name": "日刊スポーツ 芸能",
       "count": 1
     }
   ],
@@ -103,13 +115,13 @@
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "360f7fdea88e4dd4",
-        "title": "向井康二＆山中柔太朗がジムで筋トレ！ダンベルを手にお揃いポーズ、ノースリーブからのぞく二の腕にも注目。「やっぱり着痩せするタイプだった」「無自覚な天才骨格とスタイル」「仲良し」の声",
+        "id": "6fef6d8f02b00ba8",
+        "title": "M!LK5人の新ドラマ＆映画ビジュアルを一挙紹介！吉田仁人はサラストヘア×丸メガネ、佐野勇斗は黒スーツで赤いカーネーションを手に「5人全員が俳優として出るのすごいなぁ」「主演が2人もいる」の声",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000929888/",
-        "publishedAt": "2026-12-02T01:22:15.000Z",
-        "summary": "Snow Manの向井康二が自身のInstagramのストーリーズを更新し、ドラマ『いろはの恋は時代をか...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000931093/",
+        "publishedAt": "2026-12-03T07:14:51.000Z",
+        "summary": "M!LKの佐野勇斗、山中柔太朗、吉田仁人、塩崎太智（崎は、たつさきが正式表記）が2027年1月期...",
         "groups": [
           "M!LK"
         ],
@@ -118,27 +130,20 @@
         ],
         "memberMatches": [
           {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
             "name": "山中柔太朗",
             "group": "M!LK",
             "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "25da6d89c7bc0b37",
-        "title": "M!LK吉田仁人、磯山さやか演じる39歳シングルマザーへの想いをまっすぐに貫く新入社員役 ドラマ『いま「余生」って言いました?』",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261202-5454928/",
-        "publishedAt": "2026-12-01T23:00:00.000Z",
-        "summary": "M!LKの吉田仁人が、東海テレビ・フジテレビ系ドラマ『いま「余生」って言いました?』(2027年1月9日スタート 毎週土曜23:40〜)に出演することが発表された。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
+          },
           {
             "name": "吉田仁人",
             "group": "M!LK",
@@ -147,58 +152,27 @@
         ]
       },
       {
-        "id": "9fbdbdb3a8548342",
-        "title": "【レポート】M!LK「GQ MEN OF THE YEAR」授賞式で飛躍の1年を振り返る「爆裂！夢が叶いました！」（山中柔太朗）",
+        "id": "e478723dfbd4d8a7",
+        "title": "M!LK5人がシャツまで黒で揃えたオールブラックコーデを披露！胸元にはブローチきらり、肩を寄せ合いガッツポーズ「太ちゃんめっちゃ美男子」「よしださんの前髪ぱっつんでかわいい」の声",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/report/0000929745/",
-        "publishedAt": "2026-12-01T11:44:56.000Z",
-        "summary": "M!LK、CORTIS、吉井和哉らがその年に圧倒的な活躍を見せた人々を讃えるアワード「GQ MEN OF TH...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000930914/",
+        "publishedAt": "2026-12-03T05:45:30.000Z",
+        "summary": "M!LKの公式Xが更新され、『第68回 輝く！日本レコード大賞』の表彰式で撮影された5人の集合シ...",
         "groups": [
           "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "2d7fe90c0dc11a9c",
-        "title": "「すみません。吉田さんの…」M!LK結成12周年に吉田仁人がスタッフから謝られた理由とは",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261201-5446737/",
-        "publishedAt": "2026-12-01T10:00:00.000Z",
-        "summary": "「メンバーみんな思ってることは、やっぱりすごくハッピーに迎えられた周年だなって」――。アイドルグループ・M!LKの吉田仁人が11月26日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。結成12周年を迎えた胸中を明かした。",
+        "id": "640cf22a304888dd",
+        "title": "向井康二と山中柔太朗のジムトレ姿！筋肉質な腕ときゅるんとしたお顔のふたりへ「こんなイケメンいるジム通いたい」「細マッチョかっこいい」「かわいくてほほえましい」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000930909/",
+        "publishedAt": "2026-12-03T04:24:04.000Z",
+        "summary": "TBSドラマ『いろはの恋は時代をかける』公式SNSにて、Snow Man向井康二とM!LK山中柔太朗のトレ...",
         "groups": [
           "M!LK"
         ],
@@ -207,14 +181,296 @@
         ],
         "memberMatches": [
           {
-            "name": "吉田仁人",
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "1890c8679facc59e",
+        "title": "M!LK新衣装を『FNS』で披露！肩元もド派手なマントのゴージャス衣装に「アラジンぽい雰囲気かわいい」「ビジュ最高」「どこの国の王子様ですか」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000930880/",
+        "publishedAt": "2026-12-03T04:06:35.000Z",
+        "summary": "フジテレビ『FNS歌謡祭』公式SNSにて、M!LKのオフショットが公開された。 ■「ザッツ！超常」と...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "9447ca852e8ab21c",
+        "title": "「パンツ一丁な気持ち」佐野勇斗、私服ゴチに恥ずかしさ爆発 まさかのポンコツぶりも発揮",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261203-5466007/",
+        "publishedAt": "2026-12-02T22:00:00.000Z",
+        "summary": "「パンツ一丁な気持ち」――きょう3日に放送される日本テレビ系バラエティ番組『ぐるぐるナインティナイン』(毎週木曜19:54～ ※一部地域は20:00～)の「ゴチになります!」で、佐野勇斗が初めて私服でのゴチバトルに挑戦。残り3戦となり、ここまで負けなしの佐野がまさかのポンコツぶりを発揮する。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
             "group": "M!LK",
             "status": "active"
           }
         ]
       }
     ],
+    "超特急": [
+      {
+        "id": "b4b0589c16d1f816",
+        "title": "超特急・柏木悠、苦手なものは心霊系やお化け「お化け屋敷はあり得ない、本当にダメ」",
+        "sourceName": "日刊スポーツ 芸能",
+        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612030001009.html",
+        "publishedAt": "2026-12-03T06:21:11.000Z",
+        "summary": "超特急の柏木悠（21）女優大友花恋（27）俳優濱尾ノリタカ（27）が3日、フジテレビ湾岸スタジオで、FODにて今後配信予定のドラマを紹介する「FOD ORIGINAL SHOWCASE26－27」に登壇した。 出演するドラマ「アクアマン…",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8f62ef33bfbfafb8",
+        "title": "超特急・柏木悠、お化け屋敷は「もうありえないです」 濱尾ノリタカの前夜の恐怖体験に「うわ、怖っ!」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261203-5470949/",
+        "publishedAt": "2026-12-03T04:57:44.000Z",
+        "summary": "「もう申し訳ないですけど、お化け屋敷、もうありえないです」――FODオリジナルドラマ『アクアマン』(25日20:00～ 配信開始)で主演を務める超特急の柏木悠が3日、濱尾ノリタカ、大友花恋とともに、FODのオリジナルコンテンツ発表会『FOD ORIGINAL SHOWCASE 26-27』に登壇。苦手なものや、撮影現場での意外な素顔を明かした。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "53192871cfe655ec",
+        "title": "超特急・柏木悠、心霊系が苦手「おばけ屋敷、ありえないです」 大友花恋は「ちょっと頼りない」",
+        "sourceName": "ENCOUNT",
+        "sourceUrl": "https://encount.press/feed/",
+        "articleUrl": "https://encount.press/archives/1109253/",
+        "publishedAt": "2026-12-03T03:56:02.000Z",
+        "summary": "超特急の柏木悠が3日、都内で行われた新作発表イベント「FOD ORIGINAL SHOWCASE 26-27」に、動画配信サービスFODで配信される主演ドラマ『アクアマン』（12月25日午後8時から第1話・2話配信）で共 […]",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "d364a41402f881c1",
+        "title": "超特急＆IMP.がHMVの無料情報誌の表紙に！12月発売の新作を巻頭で特集",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/music2/699849.html",
+        "publishedAt": "2026-12-03T02:00:24.000Z",
+        "summary": "超特急とIMP.が、12月1日発行のフリーペーパー『HMV the music ＆ movie master ISSUE 404』の両面の表紙をそれぞれ飾った。結成15周年を迎える超特急は、12月16日（水）に24枚目のシングル「エトランス・フィーバー」を発売。もう一方 ... The post 超特急＆IMP.がHMVの無料情報誌の表紙に！12月発売の新作",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8d4912efbce70675",
+        "title": "『FNS歌謡祭』第2夜、King & Prince、KEY TO LIT、&TEAM、INI、超特急……ボーイズグループ大集結が象徴する2026年",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2601979.html",
+        "publishedAt": "2026-12-02T20:50:01.000Z",
+        "summary": "『2026 FNS歌謡祭』（フジテレビ系）の第2夜が12月9日の18時30分からオンエア。同日に出演するKing & Prince、timelesz、SixTONES、Travis Japan、KEY TO LIT、&TEAM、INI、EBiDAN、RIIZEなどの出演ボーイズグループを徹底解説する。",
+        "groups": [
+          "EBiDAN",
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "EBiDAN": [
+      {
+        "id": "f43d605bc0558617",
+        "title": "ONE N’ ONLY、メジャー2ndアルバム発売を“MEGAでGOLDEN”にお祝い。リリイベ会場に1万人が集結",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1108175",
+        "publishedAt": "2026-12-03T04:02:37.000Z",
+        "summary": "ONE N’ ONLYが、メジャー2ndアルバム『MEGA GOLDEN』の発売日である12月2日(水)にイオンモール幕張新都心グランドモールにて発売記念イベントを開催した。イベントの模様はONE N’ ONLY公式YouTubeにて生配信され25万アクセスを記録している。 本イベント開催にあたっては“MEGA”にちなみ、イオンモール幕張新都心のグランドモー",
+        "groups": [
+          "EBiDAN",
+          "ONE N' ONLY"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "NAOYA",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "8d4912efbce70675",
+        "title": "『FNS歌謡祭』第2夜、King & Prince、KEY TO LIT、&TEAM、INI、超特急……ボーイズグループ大集結が象徴する2026年",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2601979.html",
+        "publishedAt": "2026-12-02T20:50:01.000Z",
+        "summary": "『2026 FNS歌謡祭』（フジテレビ系）の第2夜が12月9日の18時30分からオンエア。同日に出演するKing & Prince、timelesz、SixTONES、Travis Japan、KEY TO LIT、&TEAM、INI、EBiDAN、RIIZEなどの出演ボーイズグループを徹底解説する。",
+        "groups": [
+          "EBiDAN",
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "e51dd1869af61bed",
+        "title": "EBiDAN「めちゃくちゃ嬉しい気持ちでYes！」レコ大・特別賞を受賞！超特急リョウガらが感謝と喜びをコメント",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/music2/699816.html",
+        "publishedAt": "2026-12-02T11:56:57.000Z",
+        "summary": "12月30日（水）にTBS系で生放送される年末恒例の音楽賞『第68回 輝く！日本レコード大賞』。その記者会見が12月2日、東京・TBS放送センターで開催された。『Yes! 東京」』で特別賞を受賞したEBiDANからは、リョウガ／ハル（超特急）、古川毅／池田彪馬（SUPE ... The post EBiDAN「めちゃくちゃ嬉しい気持ちでYes！」レコ大・特別",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "リョウガ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "ハル",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "古川毅",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          },
+          {
+            "name": "池田彪馬",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-11-14T11:00:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "ONE N' ONLY": [
+      {
+        "id": "f43d605bc0558617",
+        "title": "ONE N’ ONLY、メジャー2ndアルバム発売を“MEGAでGOLDEN”にお祝い。リリイベ会場に1万人が集結",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1108175",
+        "publishedAt": "2026-12-03T04:02:37.000Z",
+        "summary": "ONE N’ ONLYが、メジャー2ndアルバム『MEGA GOLDEN』の発売日である12月2日(水)にイオンモール幕張新都心グランドモールにて発売記念イベントを開催した。イベントの模様はONE N’ ONLY公式YouTubeにて生配信され25万アクセスを記録している。 本イベント開催にあたっては“MEGA”にちなみ、イオンモール幕張新都心のグランドモー",
+        "groups": [
+          "EBiDAN",
+          "ONE N' ONLY"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "NAOYA",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          }
+        ]
+      }
+    ],
     "SUPER★DRAGON": [
+      {
+        "id": "e51dd1869af61bed",
+        "title": "EBiDAN「めちゃくちゃ嬉しい気持ちでYes！」レコ大・特別賞を受賞！超特急リョウガらが感謝と喜びをコメント",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/music2/699816.html",
+        "publishedAt": "2026-12-02T11:56:57.000Z",
+        "summary": "12月30日（水）にTBS系で生放送される年末恒例の音楽賞『第68回 輝く！日本レコード大賞』。その記者会見が12月2日、東京・TBS放送センターで開催された。『Yes! 東京」』で特別賞を受賞したEBiDANからは、リョウガ／ハル（超特急）、古川毅／池田彪馬（SUPE ... The post EBiDAN「めちゃくちゃ嬉しい気持ちでYes！」レコ大・特別",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "リョウガ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "ハル",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "古川毅",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          },
+          {
+            "name": "池田彪馬",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "1569949934da98e5",
         "title": "SUPER★DRAGON 年忘れオンライン特典会2026年12月20日(日) AREA SD会員限定で開催！",
@@ -225,29 +481,6 @@
         "summary": "SUPER★DRAGON OFFICIAL FANCLUB「AREA SD」会員様を対象に、ポニーキャニオンショッピングクラブにてキャンペーン期間内に2026年12月9日発売のMajor 2nd Album「STAR」対 […] The post SUPER★DRAGON 年忘れオンライン特典会2026年12月20日(日) AREA SD会員限定で開催！ f",
         "groups": [
           "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
         ],
         "statuses": [],
         "memberMatches": []
@@ -311,322 +544,7 @@
         ]
       }
     ],
-    "超特急": [
-      {
-        "id": "df39922db06e4d69",
-        "title": "超特急×DISH//、15周年コラボシングル「MECHA KUCHA」配信リリース コラボビジュアルも公開",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600972.html",
-        "publishedAt": "2026-12-01T10:48:40.000Z",
-        "summary": "超特急とDISH//によるコラボシングル「MECHA KUCHA」が、12月25日に配信リリースされる。また、あわせてジャケット写真および配信ジャケット写真も公開となった。 超特急とDISH//は2011年12月25",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "c4e6a55a3482c6f0",
-        "title": "超特急×DISH//がコラボ！結成15周年記念シングル「MECHA KUCHA」配信決定",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000929692/",
-        "publishedAt": "2026-12-01T10:00:28.000Z",
-        "summary": "超特急とDISH//によるコラボ配信シングル「MECHA KUCHA」（読み方：メチャクチャ）が、12月25...",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "EBiDAN": [
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-11-14T11:00:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "8c1bb579c42e7230",
-        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11974/",
-        "publishedAt": "2026-11-12T07:00:06.000Z",
-        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "db4ee1640310da06",
-        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11961/",
-        "publishedAt": "2026-11-09T01:00:20.000Z",
-        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "Sakurashimeji": [
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "47f16c975ff422cd",
-        "title": "グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11607/",
-        "publishedAt": "2026-09-02T12:34:24.000Z",
-        "summary": "平素より株式会社SDR所属アーティストへの温かいご声援を賜り、誠にありがとうございます。 DISH//、EBiDAN（超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N’ ON […] The post グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ first appeared on SUPER★DRAGO",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "ONE N' ONLY": [
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "原因は自分にある。": [
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "BUDDiiS": [
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
     "ICEx": [
-      {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
       {
         "id": "72d88a3410706483",
         "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
@@ -657,26 +575,21 @@
         ]
       }
     ],
-    "Lienel": [
+    "Sakurashimeji": [
       {
-        "id": "60581891106ca5b9",
-        "title": "2026年、EBiDAN旋風が止まらない 『CDTVライブ！ライブ！』全10組のステージに見た個性と一体感",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2600029.html",
-        "publishedAt": "2026-12-01T10:17:37.000Z",
-        "summary": "2026年11月30日放送の『CDTVライブ！ライブ！』で開催された「EBiDANフェス」。超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N' ONLY、原因は自分にある。、BUDDiiS、Lienel、ICEx、iiONDOの全10組が集結した。本稿では、ステージの見どころを振り返る。",
+        "id": "47f16c975ff422cd",
+        "title": "グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11607/",
+        "publishedAt": "2026-09-02T12:34:24.000Z",
+        "summary": "平素より株式会社SDR所属アーティストへの温かいご声援を賜り、誠にありがとうございます。 DISH//、EBiDAN（超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N’ ON […] The post グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ first appeared on SUPER★DRAGO",
         "groups": [
           "EBiDAN",
           "超特急",
           "M!LK",
           "SUPER★DRAGON",
-          "Sakurashimeji",
-          "ONE N' ONLY",
-          "原因は自分にある。",
-          "BUDDiiS",
-          "ICEx",
-          "Lienel"
+          "Sakurashimeji"
         ],
         "statuses": [],
         "memberMatches": []
