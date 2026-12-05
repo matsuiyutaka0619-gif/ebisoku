@@ -1,35 +1,39 @@
 {
-  "updatedAt": "2026-12-04T20:50:09.735Z",
+  "updatedAt": "2026-12-05T07:44:23.677Z",
   "totals": {
-    "all": 15,
-    "today": 0,
-    "week": 12
+    "all": 132,
+    "today": 4,
+    "week": 21
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 9
-    },
-    {
-      "name": "超特急",
-      "count": 2
-    },
-    {
-      "name": "EBiDAN",
-      "count": 1
+      "count": 12
     },
     {
       "name": "SUPER★DRAGON",
+      "count": 5
+    },
+    {
+      "name": "超特急",
+      "count": 4
+    },
+    {
+      "name": "EBiDAN",
       "count": 1
     }
   ],
   "memberRanking": [
     {
       "name": "吉田仁人",
-      "count": 5
+      "count": 4
     },
     {
       "name": "佐野勇斗",
+      "count": 3
+    },
+    {
+      "name": "ジャン海渡",
       "count": 2
     },
     {
@@ -38,13 +42,25 @@
     },
     {
       "name": "池田彪馬",
+      "count": 2
+    },
+    {
+      "name": "アロハ",
+      "count": 1
+    },
+    {
+      "name": "山中柔太朗",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
+      "name": "SUPER★DRAGON 公式NEWS",
+      "count": 5
+    },
+    {
       "name": "THE FIRST TIMES",
-      "count": 4
+      "count": 5
     },
     {
       "name": "マイナビニュース テレビ",
@@ -55,13 +71,71 @@
       "count": 3
     },
     {
+      "name": "WWSチャンネル",
+      "count": 2
+    },
+    {
       "name": "マイナビニュース エンタメ",
+      "count": 1
+    },
+    {
+      "name": "リアルサウンド 映画部",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "dfc65de3d3180ac7",
+        "title": "M!LK史上最大規模ツアー『シャカリキレボリューション』ファイナル公演がU-NEXTで独占ライブ配信決定",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000932197/",
+        "publishedAt": "2026-12-05T04:11:36.000Z",
+        "summary": "M!LKが2027年1月17日に神奈川・横浜アリーナで開催する「M!LK ARENA TOUR 2026-2027『シャカリ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "fa8ab6d9629be0a7",
+        "title": "『ディアマミー』に宮内ひとみ、水瀬木乃夏、山崎雄大出演 佐野勇斗ら十和田家の住人に",
+        "sourceName": "リアルサウンド 映画部",
+        "sourceUrl": "https://realsound.jp/movie/feed",
+        "articleUrl": "https://realsound.jp/movie/2026/12/post-2604794.html",
+        "publishedAt": "2026-12-05T03:00:06.000Z",
+        "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』の追加キャストとして、宮内ひとみ、水瀬木乃夏、山崎雄大の出演が発表された。 本作は、日本テレビの連続ドラマ",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "5a863dc97d0bb04f",
+        "title": "M!LK5人の“密着ショット”がたまらない！ 熱いハグからお茶目なおんぶ姿まで、距離感ゼロのショットに注目",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000927052/",
+        "publishedAt": "2026-12-05T00:00:52.000Z",
+        "summary": "2年連続となる『NHK紅白歌合戦』への出場が決まり、ますます勢いに乗るM!LK。息の合ったパフォ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "892cf6003a67ae7e",
         "title": "M!LK吉田仁人主演ドラマ『溺愛』第7話で真白（吉田）が皐月（桃月なしこ）を守ろうと手を尽くす！あらすじ＆場面写真12点公開",
@@ -105,17 +179,18 @@
             "status": "active"
           }
         ]
-      },
+      }
+    ],
+    "SUPER★DRAGON": [
       {
-        "id": "c4a310932fde6dbd",
-        "title": "M!LK吉田仁人がダンスをレクチャー！スパドラ池田彪馬＆桃月なしこと息ぴったり踊る3人に「裏側も見られてうれしい」「何？この可愛い世界は！」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000931683/",
-        "publishedAt": "2026-12-04T06:09:25.000Z",
-        "summary": "ドラマ『溺愛 ～ 実は、最強ヒーロー ～』（TOKYO MX）の公式Xが更新され、主演の吉田仁人（M!...",
+        "id": "3d34f374d5b504d0",
+        "title": "SUPER★DRAGON池田彪馬 欠席・ジャン海渡 パフォーマンス制限についてのお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12133/",
+        "publishedAt": "2026-12-05T00:11:50.000Z",
+        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーの池田彪馬ですが、体調不良の為、本日開催のMajor 2nd Album「STAR」（埼玉県：エミテラス所沢）に関しましては、欠席させ […] The post SUPER★DRAGON池田彪馬 欠席・ジャン海渡 パフォーマンス制限についてのお知らせ first appe",
         "groups": [
-          "M!LK",
           "SUPER★DRAGON"
         ],
         "statuses": [
@@ -123,8 +198,8 @@
         ],
         "memberMatches": [
           {
-            "name": "吉田仁人",
-            "group": "M!LK",
+            "name": "ジャン海渡",
+            "group": "SUPER★DRAGON",
             "status": "active"
           },
           {
@@ -135,48 +210,76 @@
         ]
       },
       {
-        "id": "9447ca852e8ab21c",
-        "title": "「パンツ一丁な気持ち」佐野勇斗、私服ゴチに恥ずかしさ爆発 まさかのポンコツぶりも発揮",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261203-5466007/",
-        "publishedAt": "2026-12-02T22:00:00.000Z",
-        "summary": "「パンツ一丁な気持ち」――きょう3日に放送される日本テレビ系バラエティ番組『ぐるぐるナインティナイン』(毎週木曜19:54～ ※一部地域は20:00～)の「ゴチになります!」で、佐野勇斗が初めて私服でのゴチバトルに挑戦。残り3戦となり、ここまで負けなしの佐野がまさかのポンコツぶりを発揮する。",
+        "id": "1569949934da98e5",
+        "title": "SUPER★DRAGON 年忘れオンライン特典会2026年12月20日(日) AREA SD会員限定で開催！[12/04更新]",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12104/",
+        "publishedAt": "2026-12-04T03:00:29.000Z",
+        "summary": "SUPER★DRAGON OFFICIAL FANCLUB「AREA SD」会員様を対象に、ポニーキャニオンショッピングクラブにてキャンペーン期間内に2026年12月9日発売のMajor 2nd Album「STAR」対 […] The post SUPER★DRAGON 年忘れオンライン特典会2026年12月20日(日) AREA SD会員限定で開催！[1",
         "groups": [
-          "M!LK"
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "e1c0798f56a329ce",
+        "title": "池田彪馬 パフォーマンス制限と一部特典会欠席のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12114/",
+        "publishedAt": "2026-12-03T07:20:49.000Z",
+        "summary": "いつもSUPER★DRAGONを応援いただき、誠にありがとうございます。 メンバーの池田彪馬ですが、喉の不調の為、本日開催のMajor 2nd Album『STAR』スペシャルライブイベント＠KT Zeep Yokoha […] The post 池田彪馬 パフォーマンス制限と一部特典会欠席のお知らせ first appeared on SUPER★DRA",
+        "groups": [
+          "SUPER★DRAGON"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "佐野勇斗",
-            "group": "M!LK",
+            "name": "池田彪馬",
+            "group": "SUPER★DRAGON",
             "status": "active"
           }
         ]
       },
       {
-        "id": "7071af6aa1789aeb",
-        "title": "M!LK、昨年の『レコ大』大賞発表で一瞬期待「“ミ”の音だけで…」 今年こそ“正夢”で「うれしすぎて滅!」へ",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261202-5462456/",
-        "publishedAt": "2026-12-02T04:24:32.000Z",
-        "summary": "「一瞬期待というか、夢を描いちゃって」――『第68回 輝く!日本レコード大賞』(TBS系 30日17:30～)で「好きすぎて滅!」が優秀作品賞に選ばれたM!LK。曽野舜太が、昨年の大賞発表でアーティスト名の最初の一音に期待した瞬間を振り返り、今年の大賞への思いを語った。",
+        "id": "6a3f9d48dac04831",
+        "title": "SUPER★DRAGON ジャン海渡 KT Zepp Yokohamaスペシャルライブ欠席のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12110/",
+        "publishedAt": "2026-12-01T10:00:23.000Z",
+        "summary": "いつもSUPER★DRAGONを応援いただき、誠にありがとうございます。 重ねてのお知らせとなりますが、メンバーのジャンが11月27日のリハーサル中に腰を負傷いたしました。 本人の回復を最優先に考え、メンバーおよびスタッ […] The post SUPER★DRAGON ジャン海渡 KT Zepp Yokohamaスペシャルライブ欠席のお知らせ first",
         "groups": [
-          "M!LK"
+          "SUPER★DRAGON"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "曽野舜太",
-            "group": "M!LK",
+            "name": "ジャン海渡",
+            "group": "SUPER★DRAGON",
             "status": "active"
           }
         ]
+      },
+      {
+        "id": "30ff2833322a493c",
+        "title": "12/06(日)開催リリースイベント＠イオンレイクタウンkaze（埼玉）参加方法・特典会内容についてのご案内",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12100/",
+        "publishedAt": "2026-11-30T03:11:28.000Z",
+        "summary": "12月6日(日)にイオンレイクタウンkaze １階 E駐車場特設会場（屋外）にて開催するリリースイベントの詳細をご案内致します。 必ず最後まで全てお読み頂き、会場にいらした皆様がイベントを楽しめるよう、ファンの皆様同士で […] The post 12/06(日)開催リリースイベント＠イオンレイクタウンkaze（埼玉）参加方法・特典会内容についてのご案内 f",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "EBiDAN": [
@@ -190,6 +293,66 @@
         "summary": "EBiDAN新グループ「iiONDO（イイオンド）」が、2027年3月3日に2ndシングル「ツンデレシピ」を...",
         "groups": [
           "EBiDAN"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-11-14T11:00:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8c1bb579c42e7230",
+        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11974/",
+        "publishedAt": "2026-11-12T07:00:06.000Z",
+        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "db4ee1640310da06",
+        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11961/",
+        "publishedAt": "2026-11-09T01:00:20.000Z",
+        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []
@@ -211,6 +374,34 @@
         "memberMatches": []
       },
       {
+        "id": "b580a4b80ad4c5af",
+        "title": "山中柔太朗＆髙松アロハW主演『純愛上等！』、ロケ地・韮崎市がロケーションジャパン大賞に初ノミネート",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/cinema/699953.html",
+        "publishedAt": "2026-12-03T23:00:27.000Z",
+        "summary": "M!LKの山中柔太朗と超特急の髙松アロハがW主演を務めた映画『純愛上等！』が、ロケ地の山梨県韮崎市とともに「第17回ロケーションジャパン大賞」にノミネートされた。韮崎市は今回が初のノミネートで、一般投票は12月11日（金）午後11時59分まで受け付ける。映画は2026年 ... The post 山中柔太朗＆髙松アロハW主演『純愛上等！』、ロケ地・韮崎市がロ",
+        "groups": [
+          "超特急",
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "アロハ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
         "id": "8f62ef33bfbfafb8",
         "title": "超特急・柏木悠、お化け屋敷は「もうありえないです」 濱尾ノリタカの前夜の恐怖体験に「うわ、怖っ!」",
         "sourceName": "マイナビニュース テレビ",
@@ -218,6 +409,20 @@
         "articleUrl": "https://news.mynavi.jp/article/20261203-5470949/",
         "publishedAt": "2026-12-03T04:57:44.000Z",
         "summary": "「もう申し訳ないですけど、お化け屋敷、もうありえないです」――FODオリジナルドラマ『アクアマン』(25日20:00～ 配信開始)で主演を務める超特急の柏木悠が3日、濱尾ノリタカ、大友花恋とともに、FODのオリジナルコンテンツ発表会『FOD ORIGINAL SHOWCASE 26-27』に登壇。苦手なものや、撮影現場での意外な素顔を明かした。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "d364a41402f881c1",
+        "title": "超特急＆IMP.がHMVの無料情報誌の表紙に！12月発売の新作を巻頭で特集",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/music2/699849.html",
+        "publishedAt": "2026-12-03T02:00:24.000Z",
+        "summary": "超特急とIMP.が、12月1日発行のフリーペーパー『HMV the music ＆ movie master ISSUE 404』の両面の表紙をそれぞれ飾った。結成15周年を迎える超特急は、12月16日（水）に24枚目のシングル「エトランス・フィーバー」を発売。もう一方 ... The post 超特急＆IMP.がHMVの無料情報誌の表紙に！12月発売の新作",
         "groups": [
           "超特急"
         ],
@@ -245,50 +450,57 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
-    "SUPER★DRAGON": [
+    "ICEx": [
       {
-        "id": "c4a310932fde6dbd",
-        "title": "M!LK吉田仁人がダンスをレクチャー！スパドラ池田彪馬＆桃月なしこと息ぴったり踊る3人に「裏側も見られてうれしい」「何？この可愛い世界は！」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000931683/",
-        "publishedAt": "2026-12-04T06:09:25.000Z",
-        "summary": "ドラマ『溺愛 ～ 実は、最強ヒーロー ～』（TOKYO MX）の公式Xが更新され、主演の吉田仁人（M!...",
+        "id": "72d88a3410706483",
+        "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11722/",
+        "publishedAt": "2026-10-02T07:00:30.000Z",
+        "summary": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！ また、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。 チケットをお持 […] The post 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報 first app",
         "groups": [
-          "M!LK",
-          "SUPER★DRAGON"
+          "EBiDAN",
+          "SUPER★DRAGON",
+          "ICEx"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "吉田仁人",
-            "group": "M!LK",
+            "name": "志賀李玖",
+            "group": "ICEx",
             "status": "active"
           },
           {
-            "name": "池田彪馬",
-            "group": "SUPER★DRAGON",
+            "name": "阿久根温世",
+            "group": "ICEx",
             "status": "active"
           }
         ]
+      }
+    ],
+    "Sakurashimeji": [
+      {
+        "id": "47f16c975ff422cd",
+        "title": "グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11607/",
+        "publishedAt": "2026-09-02T12:34:24.000Z",
+        "summary": "平素より株式会社SDR所属アーティストへの温かいご声援を賜り、誠にありがとうございます。 DISH//、EBiDAN（超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N’ ON […] The post グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ first appeared on SUPER★DRAGO",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK",
+          "SUPER★DRAGON",
+          "Sakurashimeji"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ]
   }
