@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T20:28:39.112Z",
+  "updatedAt": "2026-12-06T07:30:14.197Z",
   "totals": {
-    "all": 133,
-    "today": 0,
+    "all": 132,
+    "today": 6,
     "week": 22
   },
   "groupRanking": [
@@ -12,24 +12,28 @@
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 5
+      "count": 6
     },
     {
       "name": "超特急",
-      "count": 4
+      "count": 3
     }
   ],
   "memberRanking": [
     {
       "name": "吉田仁人",
-      "count": 5
-    },
-    {
-      "name": "佐野勇斗",
-      "count": 3
+      "count": 4
     },
     {
       "name": "ジャン海渡",
+      "count": 3
+    },
+    {
+      "name": "山中柔太朗",
+      "count": 3
+    },
+    {
+      "name": "佐野勇斗",
       "count": 2
     },
     {
@@ -47,20 +51,16 @@
     {
       "name": "塩﨑太智",
       "count": 1
-    },
-    {
-      "name": "山中柔太朗",
-      "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 5
+      "count": 6
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 5
+      "count": 4
     },
     {
       "name": "WWSチャンネル",
@@ -68,11 +68,15 @@
     },
     {
       "name": "マイナビニュース テレビ",
-      "count": 4
+      "count": 3
     },
     {
       "name": "マイナビニュース 芸能",
       "count": 3
+    },
+    {
+      "name": "マイナビニュース エンタメ",
+      "count": 1
     },
     {
       "name": "リアルサウンド 映画部",
@@ -83,35 +87,13 @@
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "2ae26ba0295e869c",
-        "title": "M!LK・吉田仁人主演『溺愛』第7話の場面写真公開！桃月なしこ演じる皐月が真相を追う",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/tv/700312.html",
-        "publishedAt": "2026-12-05T12:00:40.000Z",
-        "summary": "M!LKの吉田仁人が主演を務めるTOKYO MXの金曜ドラマ『溺愛 ～ 実は、最強ヒーロー ～』第7話の場面写真、あらすじ、予告動画が公開された。第7話は12月11日（金）23時から放送される。第7話では、何者かが佳奈（日比茉鈴）の過去を暴露し、職場に波紋が広がる。佳奈 ... The post M!LK・吉田仁人主演『溺愛』第7話の場面写真公開！桃月なしこ",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "f0ce828f44eee2fc",
-        "title": "塩﨑太智“はつらつ”メイクにふわふわニット×パールの白うさぎのようなピュアコーデ披露！ハーフパンツから膝チラも「透明感がすごい」「大きめ襟もかわいい」「シンプル顔がいい」",
+        "id": "91076e1d084324f6",
+        "title": "山中柔太朗のサッカーボールの華麗な足捌きに向井康二が軽やかなステップ！休憩時間の仲良しショットに「柔ちゃんあまりにも初恋」「康二くん太陽すぎる」と反響",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000932382/",
-        "publishedAt": "2026-12-05T09:25:56.000Z",
-        "summary": "M!LKの塩﨑太智（「崎」はたつさきが正式表記）が、美容メディア『MAQUIA（マキア）』の公式X...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000932433/",
+        "publishedAt": "2026-12-06T05:35:37.000Z",
+        "summary": "TBS系ドラマ『いろはの恋は時代（とき）をかける』の公式SNSが更新され、M!LK山中柔太朗とSnow...",
         "groups": [
           "M!LK"
         ],
@@ -119,108 +101,6 @@
           "active"
         ],
         "memberMatches": [
-          {
-            "name": "塩﨑太智",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "0bdb3a0f84163eec",
-        "title": "M!LK吉田仁人前髪下ろし黒ぶちメガネ×大きめ黒パーカーで振り向く姿に「猫背なとこもかわいい」「部屋着姿沼る」「オフな格好の破壊力やばい」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000932364/",
-        "publishedAt": "2026-12-05T09:01:12.000Z",
-        "summary": "M!LKの吉田仁人が主演を務めるTOKYO MXのドラマ『溺愛 ～ 実は、最強ヒーロー ～』第6話が12月...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "dfc65de3d3180ac7",
-        "title": "M!LK史上最大規模ツアー『シャカリキレボリューション』ファイナル公演がU-NEXTで独占ライブ配信決定",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000932197/",
-        "publishedAt": "2026-12-05T04:11:36.000Z",
-        "summary": "M!LKが2027年1月17日に神奈川・横浜アリーナで開催する「M!LK ARENA TOUR 2026-2027『シャカリ...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "fa8ab6d9629be0a7",
-        "title": "『ディアマミー』に宮内ひとみ、水瀬木乃夏、山崎雄大出演 佐野勇斗ら十和田家の住人に",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2604794.html",
-        "publishedAt": "2026-12-05T03:00:06.000Z",
-        "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』の追加キャストとして、宮内ひとみ、水瀬木乃夏、山崎雄大の出演が発表された。 本作は、日本テレビの連続ドラマ",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "超特急": [
-      {
-        "id": "5e0a5a04832e8301",
-        "title": "本田響矢、超特急・柏木悠ら15人がFOD新作発表会に集結！韓国発BL『秘密の間柄』の実写化も発表",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/event/700308.html",
-        "publishedAt": "2026-12-05T11:00:05.000Z",
-        "summary": "フジテレビの動画配信サービスFODが12月3日、フジテレビ湾岸スタジオで新作発表会『FOD ORIGINAL SHOWCASE 26-27』を開催した。観客300人を前に、本田響矢や超特急の柏木悠ら15人がレッドカーペットを歩いて登壇し、作品の見どころや撮影の裏話を語っ ... The post 本田響矢、超特急・柏木悠ら15人がFOD新作発表会に集結！韓国",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "b580a4b80ad4c5af",
-        "title": "山中柔太朗＆髙松アロハW主演『純愛上等！』、ロケ地・韮崎市がロケーションジャパン大賞に初ノミネート",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/cinema/699953.html",
-        "publishedAt": "2026-12-03T23:00:27.000Z",
-        "summary": "M!LKの山中柔太朗と超特急の髙松アロハがW主演を務めた映画『純愛上等！』が、ロケ地の山梨県韮崎市とともに「第17回ロケーションジャパン大賞」にノミネートされた。韮崎市は今回が初のノミネートで、一般投票は12月11日（金）午後11時59分まで受け付ける。映画は2026年 ... The post 山中柔太朗＆髙松アロハW主演『純愛上等！』、ロケ地・韮崎市がロ",
-        "groups": [
-          "超特急",
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "アロハ",
-            "group": "超特急",
-            "status": "active"
-          },
           {
             "name": "山中柔太朗",
             "group": "M!LK",
@@ -229,57 +109,101 @@
         ]
       },
       {
-        "id": "8f62ef33bfbfafb8",
-        "title": "超特急・柏木悠、お化け屋敷は「もうありえないです」 濱尾ノリタカの前夜の恐怖体験に「うわ、怖っ!」",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261203-5470949/",
-        "publishedAt": "2026-12-03T04:57:44.000Z",
-        "summary": "「もう申し訳ないですけど、お化け屋敷、もうありえないです」――FODオリジナルドラマ『アクアマン』(25日20:00～ 配信開始)で主演を務める超特急の柏木悠が3日、濱尾ノリタカ、大友花恋とともに、FODのオリジナルコンテンツ発表会『FOD ORIGINAL SHOWCASE 26-27』に登壇。苦手なものや、撮影現場での意外な素顔を明かした。",
+        "id": "c115e8d9a8388a8b",
+        "title": "M!LK5人のギャップがエグい“ワイルドショット”を厳選！胸元を大胆に開けた衣装から色気ダダ漏れのカットまで",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000927502/",
+        "publishedAt": "2026-12-06T02:00:31.000Z",
+        "summary": "明るく親しみやすいキャラクターと、キラキラとした王子様のようなビジュアルでファンを魅了す...",
         "groups": [
-          "超特急"
+          "M!LK"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "d364a41402f881c1",
-        "title": "超特急＆IMP.がHMVの無料情報誌の表紙に！12月発売の新作を巻頭で特集",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/699849.html",
-        "publishedAt": "2026-12-03T02:00:24.000Z",
-        "summary": "超特急とIMP.が、12月1日発行のフリーペーパー『HMV the music ＆ movie master ISSUE 404』の両面の表紙をそれぞれ飾った。結成15周年を迎える超特急は、12月16日（水）に24枚目のシングル「エトランス・フィーバー」を発売。もう一方 ... The post 超特急＆IMP.がHMVの無料情報誌の表紙に！12月発売の新作",
+        "id": "30ee1f0dd21246af",
+        "title": "日曜トライアル 第54回 M!LK、FRUITS ZIPPER、＝LOVE、モナキ…表彰式153分の取材データで見えた『レコード大賞』の価値【大型取材クロスリポート】",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/sunday_trial-54/",
+        "publishedAt": "2026-12-06T01:00:00.000Z",
+        "summary": "2日に開催された『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～)の表彰式。ここで得られた約153分の取材データから、SNS全盛の時代にアーティストたちが今もこの賞を目指す理由を探っていく。",
         "groups": [
-          "超特急"
+          "M!LK"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "id": "167f178fe2c9b0c2",
+        "title": "山中柔太朗主演ドラマ『週刊連載Fの大罪』に久間田琳加、駒木根葵汰、尾美としのりら出演",
+        "sourceName": "リアルサウンド 映画部",
+        "sourceUrl": "https://realsound.jp/movie/feed",
+        "articleUrl": "https://realsound.jp/movie/2026/12/post-2605269.html",
+        "publishedAt": "2026-12-05T22:00:31.000Z",
+        "summary": "山中柔太朗が初単独主演を務める2027年1月期の水ドラ★イレブン『週刊連載Fの大罪』（カンテレ・フジテレビ系）の新キャストとして、久間田琳加、駒木根葵汰、土居志央梨、那須ほほみ、敦士、片桐仁、尾美としのりの出演が発表さ",
         "groups": [
-          "超特急"
+          "M!LK"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "タクヤ",
-            "group": "超特急",
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "acf4a3cb1dc804d1",
+        "title": "M!LK・吉田仁人、幼少期のダンス映像を初公開！白石麻衣＆せいやと『さよならビデオ』に出演",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/tv/700395.html",
+        "publishedAt": "2026-12-05T21:00:12.000Z",
+        "summary": "東海テレビの『思い出テープ救出大作戦 さよならビデオ』第3弾が、12月8日（火）20時から東海ローカルで放送される。日本民間放送連盟賞を受賞した同番組は、今回が初のゴールデン帯での放送。霜降り明星のせいやがMCを務め、白石麻衣とM!LKの吉田仁人がゲスト出演する。番組で ... The post M!LK・吉田仁人、幼少期のダンス映像を初公開！白石麻衣＆せい",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
             "status": "active"
           }
         ]
       }
     ],
     "SUPER★DRAGON": [
+      {
+        "id": "8b1b89296cc14952",
+        "title": "SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12139/",
+        "publishedAt": "2026-12-05T23:45:00.000Z",
+        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、腰の負傷の為、本日開催のMajor 2nd Album「STAR」（埼玉県：イオンレイクタウンkaze）に関しまし […] The post SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ first appeared on ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "ジャン海渡",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "3d34f374d5b504d0",
         "title": "SUPER★DRAGON池田彪馬 欠席・ジャン海渡 パフォーマンス制限についてのお知らせ",
@@ -364,17 +288,97 @@
             "status": "active"
           }
         ]
+      }
+    ],
+    "超特急": [
+      {
+        "id": "5e0a5a04832e8301",
+        "title": "本田響矢、超特急・柏木悠ら15人がFOD新作発表会に集結！韓国発BL『秘密の間柄』の実写化も発表",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/event/700308.html",
+        "publishedAt": "2026-12-05T11:00:05.000Z",
+        "summary": "フジテレビの動画配信サービスFODが12月3日、フジテレビ湾岸スタジオで新作発表会『FOD ORIGINAL SHOWCASE 26-27』を開催した。観客300人を前に、本田響矢や超特急の柏木悠ら15人がレッドカーペットを歩いて登壇し、作品の見どころや撮影の裏話を語っ ... The post 本田響矢、超特急・柏木悠ら15人がFOD新作発表会に集結！韓国",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
       },
       {
-        "id": "30ff2833322a493c",
-        "title": "12/06(日)開催リリースイベント＠イオンレイクタウンkaze（埼玉）参加方法・特典会内容についてのご案内",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12100/",
-        "publishedAt": "2026-11-30T03:11:28.000Z",
-        "summary": "12月6日(日)にイオンレイクタウンkaze １階 E駐車場特設会場（屋外）にて開催するリリースイベントの詳細をご案内致します。 必ず最後まで全てお読み頂き、会場にいらした皆様がイベントを楽しめるよう、ファンの皆様同士で […] The post 12/06(日)開催リリースイベント＠イオンレイクタウンkaze（埼玉）参加方法・特典会内容についてのご案内 f",
+        "id": "b580a4b80ad4c5af",
+        "title": "山中柔太朗＆髙松アロハW主演『純愛上等！』、ロケ地・韮崎市がロケーションジャパン大賞に初ノミネート",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/cinema/699953.html",
+        "publishedAt": "2026-12-03T23:00:27.000Z",
+        "summary": "M!LKの山中柔太朗と超特急の髙松アロハがW主演を務めた映画『純愛上等！』が、ロケ地の山梨県韮崎市とともに「第17回ロケーションジャパン大賞」にノミネートされた。韮崎市は今回が初のノミネートで、一般投票は12月11日（金）午後11時59分まで受け付ける。映画は2026年 ... The post 山中柔太朗＆髙松アロハW主演『純愛上等！』、ロケ地・韮崎市がロ",
         "groups": [
-          "SUPER★DRAGON"
+          "超特急",
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "アロハ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "8f62ef33bfbfafb8",
+        "title": "超特急・柏木悠、お化け屋敷は「もうありえないです」 濱尾ノリタカの前夜の恐怖体験に「うわ、怖っ!」",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261203-5470949/",
+        "publishedAt": "2026-12-03T04:57:44.000Z",
+        "summary": "「もう申し訳ないですけど、お化け屋敷、もうありえないです」――FODオリジナルドラマ『アクアマン』(25日20:00～ 配信開始)で主演を務める超特急の柏木悠が3日、濱尾ノリタカ、大友花恋とともに、FODのオリジナルコンテンツ発表会『FOD ORIGINAL SHOWCASE 26-27』に登壇。苦手なものや、撮影現場での意外な素顔を明かした。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b10e6e13c2be4a04",
+        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/11/95036/",
+        "publishedAt": "2026-11-15T03:00:00.000Z",
+        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "groups": [
+          "超特急"
         ],
         "statuses": [],
         "memberMatches": []
