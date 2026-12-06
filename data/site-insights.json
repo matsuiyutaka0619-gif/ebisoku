@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T07:30:14.197Z",
+  "updatedAt": "2026-12-06T20:29:56.459Z",
   "totals": {
-    "all": 132,
-    "today": 6,
-    "week": 22
+    "all": 129,
+    "today": 0,
+    "week": 19
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 14
+      "count": 11
     },
     {
       "name": "SUPER★DRAGON",
@@ -16,16 +16,16 @@
     },
     {
       "name": "超特急",
-      "count": 3
+      "count": 2
     }
   ],
   "memberRanking": [
     {
-      "name": "吉田仁人",
-      "count": 4
+      "name": "ジャン海渡",
+      "count": 3
     },
     {
-      "name": "ジャン海渡",
+      "name": "吉田仁人",
       "count": 3
     },
     {
@@ -37,19 +37,11 @@
       "count": 2
     },
     {
-      "name": "曽野舜太",
-      "count": 2
-    },
-    {
       "name": "池田彪馬",
       "count": 2
     },
     {
-      "name": "アロハ",
-      "count": 1
-    },
-    {
-      "name": "塩﨑太智",
+      "name": "曽野舜太",
       "count": 1
     }
   ],
@@ -60,19 +52,19 @@
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 4
+      "count": 3
     },
     {
       "name": "WWSチャンネル",
-      "count": 4
-    },
-    {
-      "name": "マイナビニュース テレビ",
       "count": 3
     },
     {
       "name": "マイナビニュース 芸能",
       "count": 3
+    },
+    {
+      "name": "マイナビニュース テレビ",
+      "count": 2
     },
     {
       "name": "マイナビニュース エンタメ",
@@ -86,6 +78,28 @@
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "aa05dbfdbfcb4d14",
+        "title": "山中柔太朗（M!LK）主演『週刊連載Fの大罪』物語の鍵を握る新キャスト7名が一挙解禁",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000932642/",
+        "publishedAt": "2026-12-06T10:00:42.000Z",
+        "summary": "山中柔太朗（M!LK）が初単独主演を務める、カンテレ・フジテレビ系 水ドラ★イレブン『週刊連載...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "91076e1d084324f6",
         "title": "山中柔太朗のサッカーボールの華麗な足捌きに向井康二が軽やかなステップ！休憩時間の仲良しショットに「柔ちゃんあまりにも初恋」「康二くん太陽すぎる」と反響",
@@ -153,28 +167,6 @@
         "memberMatches": [
           {
             "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "acf4a3cb1dc804d1",
-        "title": "M!LK・吉田仁人、幼少期のダンス映像を初公開！白石麻衣＆せいやと『さよならビデオ』に出演",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/tv/700395.html",
-        "publishedAt": "2026-12-05T21:00:12.000Z",
-        "summary": "東海テレビの『思い出テープ救出大作戦 さよならビデオ』第3弾が、12月8日（火）20時から東海ローカルで放送される。日本民間放送連盟賞を受賞した同番組は、今回が初のゴールデン帯での放送。霜降り明星のせいやがMCを務め、白石麻衣とM!LKの吉田仁人がゲスト出演する。番組で ... The post M!LK・吉田仁人、幼少期のダンス映像を初公開！白石麻衣＆せい",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
             "group": "M!LK",
             "status": "active"
           }
@@ -306,34 +298,6 @@
         "memberMatches": []
       },
       {
-        "id": "b580a4b80ad4c5af",
-        "title": "山中柔太朗＆髙松アロハW主演『純愛上等！』、ロケ地・韮崎市がロケーションジャパン大賞に初ノミネート",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/cinema/699953.html",
-        "publishedAt": "2026-12-03T23:00:27.000Z",
-        "summary": "M!LKの山中柔太朗と超特急の髙松アロハがW主演を務めた映画『純愛上等！』が、ロケ地の山梨県韮崎市とともに「第17回ロケーションジャパン大賞」にノミネートされた。韮崎市は今回が初のノミネートで、一般投票は12月11日（金）午後11時59分まで受け付ける。映画は2026年 ... The post 山中柔太朗＆髙松アロハW主演『純愛上等！』、ロケ地・韮崎市がロ",
-        "groups": [
-          "超特急",
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "アロハ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
         "id": "8f62ef33bfbfafb8",
         "title": "超特急・柏木悠、お化け屋敷は「もうありえないです」 濱尾ノリタカの前夜の恐怖体験に「うわ、怖っ!」",
         "sourceName": "マイナビニュース テレビ",
@@ -377,6 +341,20 @@
         "articleUrl": "https://bezzy.jp/2026/11/95036/",
         "publishedAt": "2026-11-15T03:00:00.000Z",
         "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
         "groups": [
           "超特急"
         ],
