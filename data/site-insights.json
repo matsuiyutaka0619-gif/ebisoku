@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-06T20:29:56.459Z",
+  "updatedAt": "2026-12-07T08:07:39.731Z",
   "totals": {
-    "all": 129,
-    "today": 0,
-    "week": 19
+    "all": 133,
+    "today": 8,
+    "week": 22
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 11
+      "count": 15
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 6
+      "count": 5
     },
     {
       "name": "超特急",
@@ -21,11 +21,19 @@
   ],
   "memberRanking": [
     {
-      "name": "ジャン海渡",
-      "count": 3
+      "name": "吉田仁人",
+      "count": 9
     },
     {
-      "name": "吉田仁人",
+      "name": "佐野勇斗",
+      "count": 7
+    },
+    {
+      "name": "曽野舜太",
+      "count": 5
+    },
+    {
+      "name": "ジャン海渡",
       "count": 3
     },
     {
@@ -33,26 +41,22 @@
       "count": 3
     },
     {
-      "name": "佐野勇斗",
-      "count": 2
-    },
-    {
       "name": "池田彪馬",
       "count": 2
     },
     {
-      "name": "曽野舜太",
+      "name": "塩﨑太智",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
-      "name": "SUPER★DRAGON 公式NEWS",
+      "name": "THE FIRST TIMES",
       "count": 6
     },
     {
-      "name": "THE FIRST TIMES",
-      "count": 3
+      "name": "SUPER★DRAGON 公式NEWS",
+      "count": 5
     },
     {
       "name": "WWSチャンネル",
@@ -63,15 +67,15 @@
       "count": 3
     },
     {
+      "name": "マイナビニュース エンタメ",
+      "count": 2
+    },
+    {
       "name": "マイナビニュース テレビ",
       "count": 2
     },
     {
-      "name": "マイナビニュース エンタメ",
-      "count": 1
-    },
-    {
-      "name": "リアルサウンド 映画部",
+      "name": "Edge Line",
       "count": 1
     }
   ],
@@ -79,13 +83,13 @@
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "aa05dbfdbfcb4d14",
-        "title": "山中柔太朗（M!LK）主演『週刊連載Fの大罪』物語の鍵を握る新キャスト7名が一挙解禁",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000932642/",
-        "publishedAt": "2026-12-06T10:00:42.000Z",
-        "summary": "山中柔太朗（M!LK）が初単独主演を務める、カンテレ・フジテレビ系 水ドラ★イレブン『週刊連載...",
+        "id": "8bf6b95072f8c0d5",
+        "title": "曽野舜太“ぷち”イイじゃん＆滅！な律儀さ！「『M!LK』が1つの文化に」を目標",
+        "sourceName": "Edge Line",
+        "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+        "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209699",
+        "publishedAt": "2026-12-07T07:34:57.000Z",
+        "summary": "佐野勇斗、塩﨑太智、曽野舜太、山中柔太朗、吉田仁人によるアイドルグループ『M!LK』が12月7日に都内で『Public of The Year2026』授賞式に芸能・スポーツ部門を受賞したことを発表。壇上にはメンバーを...",
         "groups": [
           "M!LK"
         ],
@@ -94,20 +98,40 @@
         ],
         "memberMatches": [
           {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
             "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
             "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "91076e1d084324f6",
-        "title": "山中柔太朗のサッカーボールの華麗な足捌きに向井康二が軽やかなステップ！休憩時間の仲良しショットに「柔ちゃんあまりにも初恋」「康二くん太陽すぎる」と反響",
+        "id": "e58bd9a60f702646",
+        "title": "M!LK5人が“手のひらサイズ”に！吉田仁人はカバンのポケットからひょっこり、山中柔太朗はテーブルにごろん、佐野勇斗は3人に“分身”「一緒にお出かけしたい」「寝顔さえも顔面国宝」と反響続々",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000932433/",
-        "publishedAt": "2026-12-06T05:35:37.000Z",
-        "summary": "TBS系ドラマ『いろはの恋は時代（とき）をかける』の公式SNSが更新され、M!LK山中柔太朗とSnow...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000933317/",
+        "publishedAt": "2026-12-07T07:18:35.000Z",
+        "summary": "モバイルバッテリーのレンタルサービス「CHARGESPOT（チャージスポット）」の公式XとInstagram...",
         "groups": [
           "M!LK"
         ],
@@ -116,6 +140,48 @@
         ],
         "memberMatches": [
           {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "ae6a669214919a4e",
+        "title": "M!LK佐野勇斗と実弟が並ぶ姿に「さすが骨格佐野家」と反響！山中柔太朗＆曽野舜太らとのお揃い服も紹介。自宅クローゼット公開に「全部見せアイドルで神」「住めそうなくらい広い」の声",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000933259/",
+        "publishedAt": "2026-12-07T06:14:57.000Z",
+        "summary": "M!LKの佐野勇斗が自身のYouTubeチャンネル「佐野勇斗だぞ」で、自宅のクローゼットを公開した...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
             "name": "山中柔太朗",
             "group": "M!LK",
             "status": "active"
@@ -123,41 +189,13 @@
         ]
       },
       {
-        "id": "c115e8d9a8388a8b",
-        "title": "M!LK5人のギャップがエグい“ワイルドショット”を厳選！胸元を大胆に開けた衣装から色気ダダ漏れのカットまで",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000927502/",
-        "publishedAt": "2026-12-06T02:00:31.000Z",
-        "summary": "明るく親しみやすいキャラクターと、キラキラとした王子様のようなビジュアルでファンを魅了す...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "30ee1f0dd21246af",
-        "title": "日曜トライアル 第54回 M!LK、FRUITS ZIPPER、＝LOVE、モナキ…表彰式153分の取材データで見えた『レコード大賞』の価値【大型取材クロスリポート】",
+        "id": "8fd52a4ee8431f26",
+        "title": "M!LK・曽野舜太、1人で授賞式に登場 - 全国で花火大会開催を熱望「M!LKが一つの文化になっていけば」",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/sunday_trial-54/",
-        "publishedAt": "2026-12-06T01:00:00.000Z",
-        "summary": "2日に開催された『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～)の表彰式。ここで得られた約153分の取材データから、SNS全盛の時代にアーティストたちが今もこの賞を目指す理由を探っていく。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "167f178fe2c9b0c2",
-        "title": "山中柔太朗主演ドラマ『週刊連載Fの大罪』に久間田琳加、駒木根葵汰、尾美としのりら出演",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2605269.html",
-        "publishedAt": "2026-12-05T22:00:31.000Z",
-        "summary": "山中柔太朗が初単独主演を務める2027年1月期の水ドラ★イレブン『週刊連載Fの大罪』（カンテレ・フジテレビ系）の新キャストとして、久間田琳加、駒木根葵汰、土居志央梨、那須ほほみ、敦士、片桐仁、尾美としのりの出演が発表さ",
+        "articleUrl": "https://news.mynavi.jp/article/20261207-5503409/",
+        "publishedAt": "2026-12-07T05:05:08.000Z",
+        "summary": "7日、都内で「Public of The Year 2026」授賞式が開催され、「芸能・スポーツ」部門を受賞した5人組ダンスボーカルグループ・M!LKを代表して曽野舜太が登壇。受賞の喜びを語るとともに、グループで実現させたい新たな夢を明かした。",
         "groups": [
           "M!LK"
         ],
@@ -166,7 +204,39 @@
         ],
         "memberMatches": [
           {
-            "name": "山中柔太朗",
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "9786fb80b2fe1642",
+        "title": "M!LK5人の“平成男子”な制服ビジュアルに大反響！佐野勇斗はコームカチューシャで前髪アップ、吉田仁人はポンパドール、曽野舜太はメッシュヘア「現役いけるって」「真ん中に初恋の先輩がいる」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000933040/",
+        "publishedAt": "2026-12-07T04:51:15.000Z",
+        "summary": "M!LKの佐野勇斗が自身のInstagramを更新。「あの頃の最強だった俺ら」と添え、メンバー5人が制...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
             "group": "M!LK",
             "status": "active"
           }
