@@ -1,6 +1,208 @@
 {
-  "updatedAt": "2026-12-07T08:07:39.728Z",
+  "updatedAt": "2026-12-08T01:59:02.098Z",
   "articles": [
+    {
+      "id": "a1559e22971b17d8",
+      "title": "ICEx 山本龍人と小方蒼介がW主演で“心霊物件”の同居人に 『ノイジールームメイト』放送決定",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2606876.html",
+      "publishedAt": "2026-12-07T23:00:18.000Z",
+      "summary": "ICExの山本龍人と小方蒼介がW主演を務めるドラマ『ノイジールームメイト』が、2027年1月24日よりABCテレビ（関西ローカル）で放送されることが決定した。 本作は、発行部数30万部を突破した緒崎カホによるBLコミ",
+      "groups": [
+        "ICEx"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山本龍人",
+          "group": "ICEx",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "fcf9fd2f02250e48",
+      "title": "M!LK、史上最大規模のツアーファイナルをU-NEXTで独占生配信！1月17日の横浜アリーナ公演",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/web/700558.html",
+      "publishedAt": "2026-12-07T21:30:00.000Z",
+      "summary": "5人組ボーイズグループ・M!LKが2027年1月17日（日）に開催するアリーナツアー「シャカリキレボリューション」のファイナル公演が、U-NEXTで独占生配信される。会場は神奈川・横浜アリーナで、配信は16時から。U-NEXTの月額会員は追加料金なしで視聴できる。202 ... The post M!LK、史上最大規模のツアーファイナルをU-NEXTで独占生",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "b1d65b6115407efb",
+      "title": "磯村勇斗、菊池風磨、佐野勇斗ら7人の出演作をTVerで無料配信！「俳優特集」に約50作品",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/web/700553.html",
+      "publishedAt": "2026-12-07T21:00:47.000Z",
+      "summary": "TVerは12月4日、2027年の冬ドラマに出演する俳優7人の過去作を集めた「俳優特集」を開始した。磯村勇斗、菊池風磨、小関裕太、佐野勇斗、坂東龍汰、松岡茉優、松本まりかの出演作約50本を、2027年1月中旬まで順次無料で配信する。ラインナップには、磯村の『不適切にもほ ... The post 磯村勇斗、菊池風磨、佐野勇斗ら7人の出演作をTVerで無料配信",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "9d730e8559ebd489",
+      "title": "『ディアマミー』に川西賢志郎、落合モトキ、尾関高文が出演 密着番組の制作スタッフに",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2606837.html",
+      "publishedAt": "2026-12-07T21:00:31.000Z",
+      "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』の追加キャストとして、川西賢志郎、落合モトキ、尾関高文（ザ・ギース）の出演が発表された。 本作は、日本テレ",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "ed55c93d8c6a0b6b",
+      "title": "乃木坂46、「君ロス」でオリコン週間シングルランキング42作連続1位獲得！アルバムはONE N' ONLY『MEGA GOLDEN』が首位",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000933423/",
+      "publishedAt": "2026-12-07T19:00:03.000Z",
+      "summary": "2026年12月14日付「オリコン週間CDランキング」（集計期間：2026年11月30日～12月6日）が発表...",
+      "groups": [
+        "ONE N' ONLY"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "6d699d305d89ea54",
+      "title": "【レポート】M!LK5人の歩みを高く評価！『Public of The Year 2026』受賞に「うれしすぎて滅！」（曽野舜太）",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/report/0000933517/",
+      "publishedAt": "2026-12-07T12:55:09.000Z",
+      "summary": "M!LKが、社会を動かした人物とその行動をその年の象徴としてたたえる『Public of The Year 202...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "de8308bb53a12375",
+      "title": "SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAYA地下2Fにてメンバー直筆サイン入りパネル展示＆展示パネル抽選プレゼントキャンペーン / STARスペシャルフライヤーの配布が決定！",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12142/",
+      "publishedAt": "2026-12-07T11:00:16.000Z",
+      "summary": "■対象商品 2026年12月9日発売 SUPER★DRAGON Major 2nd Album「STAR」 初回限定盤（CD+Blu-ray） PCCA-06573 ￥9,350 (税込) 通常盤（CD only） PC […] The post SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAY",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "339a65e7602442d2",
+      "title": "「首の血管がパンパンに…」「やっぱ俺、ダメそう…」M!LK吉田仁人のピンチを救ってくれたメンバーに感謝――『レコ大』表彰式への登壇が急きょ決定し、スピーチに大焦り",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261207-5504527/",
+      "publishedAt": "2026-12-07T10:30:00.000Z",
+      "summary": "「俺の目を見て、“うんうん、頑張れ! ”ってしててさ」――。アイドルグループ・M!LKの吉田仁人が3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。都内で行われた『第68回 輝く! 日本レコード大賞』の表彰式を振り返った。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "12df6535ab6e57a9",
+      "title": "M!LK佐野勇斗ほわほわ白ニット×ゴールドジュエリーで圧倒的な透明感を放つドアップ披露！「ほんと美人」「萌え袖たまらない」「白が似合う」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000933425/",
+      "publishedAt": "2026-12-07T10:15:07.000Z",
+      "summary": "美容誌『MAQUIA（マキア）』の公式Xが、M!LKの佐野勇斗のインタビューショットを公開した。 ■...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "0be383b84b43728a",
+      "title": "二宮和也をM!LK5人で囲んだ食事会ショット公開！顔を赤らめた二宮と焼肉を囲む姿に「ニノがうれしそう」「事務所の垣根を超えた交流うれしい」「M!LKの健気な頑張りに感動」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000933392/",
+      "publishedAt": "2026-12-07T09:48:25.000Z",
+      "summary": "M!LKの公式X（旧Twitter）に、嵐・二宮和也との念願の食事会を報告する集合ショットが公開され...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "93a70122f6e9836d",
+      "title": "【ライブレポート】iiONDO、初のファンミーティング開催！EBiDANの先輩曲＆胸キュンセリフで会場沸く",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/music2/700527.html",
+      "publishedAt": "2026-12-07T09:00:30.000Z",
+      "summary": "EBiDAN発足15周年を記念した『EBiDAN THE AUDITION 2026』から選ばれた8人組ボーカルダンスグループ、iiONDOが、12月4日に初のファンミーティングとなる『iiONDO 1st Fan Meeting〜ただいま温度調整中〜』を開催。デビュー ... The post 【ライブレポート】iiONDO、初のファンミーティング開催！E",
+      "groups": [
+        "EBiDAN"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
     {
       "id": "8bf6b95072f8c0d5",
       "title": "曽野舜太“ぷち”イイじゃん＆滅！な律儀さ！「『M!LK』が1つの文化に」を目標",
@@ -76,38 +278,6 @@
       ]
     },
     {
-      "id": "ae6a669214919a4e",
-      "title": "M!LK佐野勇斗と実弟が並ぶ姿に「さすが骨格佐野家」と反響！山中柔太朗＆曽野舜太らとのお揃い服も紹介。自宅クローゼット公開に「全部見せアイドルで神」「住めそうなくらい広い」の声",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000933259/",
-      "publishedAt": "2026-12-07T06:14:57.000Z",
-      "summary": "M!LKの佐野勇斗が自身のYouTubeチャンネル「佐野勇斗だぞ」で、自宅のクローゼットを公開した...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "8fd52a4ee8431f26",
       "title": "M!LK・曽野舜太、1人で授賞式に登場 - 全国で花火大会開催を熱望「M!LKが一つの文化になっていけば」",
       "sourceName": "マイナビニュース エンタメ",
@@ -130,113 +300,10 @@
       ]
     },
     {
-      "id": "9786fb80b2fe1642",
-      "title": "M!LK5人の“平成男子”な制服ビジュアルに大反響！佐野勇斗はコームカチューシャで前髪アップ、吉田仁人はポンパドール、曽野舜太はメッシュヘア「現役いけるって」「真ん中に初恋の先輩がいる」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000933040/",
-      "publishedAt": "2026-12-07T04:51:15.000Z",
-      "summary": "M!LKの佐野勇斗が自身のInstagramを更新。「あの頃の最強だった俺ら」と添え、メンバー5人が制...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "07bd2886ba809b1f",
-      "title": "M!LK吉田仁人サラサラのマッシュヘア×丸メガネで印象激変！「めっちゃイメージ変わる」「メガネも髪型も丸い」「オタク役かわいい」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000933090/",
-      "publishedAt": "2026-12-07T04:11:16.000Z",
-      "summary": "M!LK吉田仁人が、2027年1月9日スタートのドラマ『いま「余生」って言いました？』（フジテレビ...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "5996c34528d1a9e9",
-      "title": "M!LK吉田仁人のメガネ姿が最強！黒縁＆リムレス、色付きメガネから話題のサラスト×丸メガネまで…沼落ち必至のメガネショットを厳選",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000930910/",
-      "publishedAt": "2026-12-07T02:02:27.000Z",
-      "summary": "M!LKの吉田仁人が、2027年1月期ドラマ『いま「余生」って言いました？』に出演することが決定...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "24886e7d514c1a97",
-      "title": "M!LKが仲良しオフショットを一挙公開！5人が肩を寄せ合い、佐野勇斗＆吉田仁人はテーブルを挟んで楽しげに遊ぶ姿も「老後みたいなさのじん出てきて激アツ」「仁人くんの座り方ちいこくてかわいい」の声",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000932839/",
-      "publishedAt": "2026-12-07T01:41:21.000Z",
-      "summary": "M!LKの公式Xが更新され、「You!Joy!Parade!」のMVが5000万回再生を突破したことを報告した。公...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "30ee1f0dd21246af",
       "title": "日曜トライアル 第54回 M!LK、FRUITS ZIPPER、＝LOVE、モナキ…表彰式153分の取材データで見えた『レコード大賞』の価値【大型取材クロスリポート】",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/sunday_trial-54/",
       "publishedAt": "2026-12-06T01:00:00.000Z",
       "summary": "2日に開催された『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～)の表彰式。ここで得られた約153分の取材データから、SNS全盛の時代にアーティストたちが今もこの賞を目指す理由を探っていく。",
@@ -385,42 +452,6 @@
         {
           "name": "池田彪馬",
           "group": "SUPER★DRAGON",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "8f62ef33bfbfafb8",
-      "title": "超特急・柏木悠、お化け屋敷は「もうありえないです」 濱尾ノリタカの前夜の恐怖体験に「うわ、怖っ!」",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261203-5470949/",
-      "publishedAt": "2026-12-03T04:57:44.000Z",
-      "summary": "「もう申し訳ないですけど、お化け屋敷、もうありえないです」――FODオリジナルドラマ『アクアマン』(25日20:00～ 配信開始)で主演を務める超特急の柏木悠が3日、濱尾ノリタカ、大友花恋とともに、FODのオリジナルコンテンツ発表会『FOD ORIGINAL SHOWCASE 26-27』に登壇。苦手なものや、撮影現場での意外な素顔を明かした。",
-      "groups": [
-        "超特急"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "9447ca852e8ab21c",
-      "title": "「パンツ一丁な気持ち」佐野勇斗、私服ゴチに恥ずかしさ爆発 まさかのポンコツぶりも発揮",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261203-5466007/",
-      "publishedAt": "2026-12-02T22:00:00.000Z",
-      "summary": "「パンツ一丁な気持ち」――きょう3日に放送される日本テレビ系バラエティ番組『ぐるぐるナインティナイン』(毎週木曜19:54～ ※一部地域は20:00～)の「ゴチになります!」で、佐野勇斗が初めて私服でのゴチバトルに挑戦。残り3戦となり、ここまで負けなしの佐野がまさかのポンコツぶりを発揮する。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
           "status": "active"
         }
       ]
@@ -2252,20 +2283,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "29867d39abe6cee0",
-      "title": "「SUPER★DRAGON DRA FES 2026」最新チケット情報",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11448/",
-      "publishedAt": "2026-07-23T09:00:29.000Z",
-      "summary": "7月23日(木)18:00よりプレイガイド先行受付開始。 会場で皆さんとお会いできることを楽しみにしております！ ―――――――――――――――――――――――――――――――― ※重要：お申込み前に必ずご確認ください。 […] The post 「SUPER★DRAGON DRA FES 2026」最新チケット情報 first appeared on SU",
-      "groups": [
-        "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "6dd22c00b970d680",
