@@ -1,14 +1,99 @@
 {
-  "updatedAt": "2026-12-08T01:59:02.098Z",
+  "updatedAt": "2026-12-08T18:23:11.945Z",
   "articles": [
     {
-      "id": "a1559e22971b17d8",
-      "title": "ICEx 山本龍人と小方蒼介がW主演で“心霊物件”の同居人に 『ノイジールームメイト』放送決定",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2606876.html",
-      "publishedAt": "2026-12-07T23:00:18.000Z",
-      "summary": "ICExの山本龍人と小方蒼介がW主演を務めるドラマ『ノイジールームメイト』が、2027年1月24日よりABCテレビ（関西ローカル）で放送されることが決定した。 本作は、発行部数30万部を突破した緒崎カホによるBLコミ",
+      "id": "0683cf08d65064c9",
+      "title": "M!LK、USEN年間ランキングで初の2冠! 吉田仁人「ラーメン食べてたら」曽野舜太「薬局行ったら」“街鳴り”を実感",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261209-5513896/",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "summary": "「僕もラーメン食べてたら流れてきた」「薬局行ったら流れてきた」――USENが9日に発表した「USEN MUSIC AWARD 2026」で、5人組ダンスボーカルグループのM!LKが「爆裂愛してる」でJ-POP部門、「好きすぎて滅!」でSNS部門の年間1位を獲得。JOYSOUNDの年間ランキングでの3冠に続く快挙となった。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "49be16dae3a8ab5b",
+      "title": "ROTTENGRAFFTY、＜響都超特急2026＞直前に新曲「ディストラクション」配信開始",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1109128",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "summary": "ROTTENGRAFFTYが本日12月9日、新曲「ディストラクション」をデジタルリリースした。 「ディストラクション」は2026年8月配信リリースのJMS移籍第一弾楽曲「Japanese Young Punk」に続く新曲だ。配信は各音楽配信サービスにて。 ROTTENGRAFFTYは12月12日および13日、地元・京都の京都パルスプラザにて主催イベント＜響都",
+      "groups": [
+        "超特急"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "ee9488ba467757f3",
+      "title": "佐野勇斗は過去18回挑戦しまさかの全敗…。M!LK『バナナサンド 2027元日SP』でメンバー全員が“ハモリ我慢”",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000933794/",
+      "publishedAt": "2026-12-08T12:00:14.000Z",
+      "summary": "2027年1月1日17時より『バナナサンド 2027元日SP』（TBS系）が放送されることが決定。このた...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "6aa2d6323d0a51c4",
+      "title": "M!LK、5人そろって『バナナサンド』元日SPに登場! 18連敗中の佐野勇斗は自身のヒット曲でリベンジなるか",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261208-5513323/",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKが、2027年1月1日に放送されるTBS系バラエティ番組『バナナサンド 2027元日SP』(17:00～21:15)にメンバー全員で出演することが8日、発表された。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "7d9c5072e50c9b41",
+      "title": "一人暮らしの家を追い出され、紹介された家賃3万円の高級マンションは“心霊物件”… ICEx山本龍人&小方蒼介、ドラマ『ノイジールームメイト』でW主演",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261208-5512842/",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "8人組ダンスボーカルグループ・ICEx(アイス)の山本龍人と俳優の小方蒼介が、2027年1月24日スタートのABCテレビのドラマ『ノイジールームメイト』(毎週日曜24:10～ ※関西ローカル)でW主演を務めることが8日、明らかになった。",
       "groups": [
         "ICEx"
       ],
@@ -19,6 +104,93 @@
         {
           "name": "山本龍人",
           "group": "ICEx",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "805906d46cdbd3e3",
+      "title": "SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン開催決定！",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12147/",
+      "publishedAt": "2026-12-08T11:30:12.000Z",
+      "summary": "LINE MUSIC再生キャンペーン SUPER★DRAGON Major 2nd Album『STAR』の配信リリースを記念して、アルバムに収録されている「STAR」をたくさん聴いていただいた方へのプレゼントキャンペー […] The post SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "81c80236934c9f08",
+      "title": "M!LK吉田仁人が7つのハイファッションを着こなす！ドラマチックなモデル姿のビハインドに「どの着こなしも美しい」「色気がすごい」「思わず見入ってしまった」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000934187/",
+      "publishedAt": "2026-12-08T10:34:22.000Z",
+      "summary": "M!LKの吉田仁人が、12月24日発売のメンズ誌『GIANNA HOMMES ISSUE06』の両面表紙と20ページの...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bb55c4430f60c262",
+      "title": "職務質問をする警察官に「EBiDANって知ってますか?」と聞いてみるとまさかの展開に ワンエン・TETTAの“職質”エピソードにM!LK吉田仁人も爆笑「お前、ふざけんな!」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261208-5505077/",
+      "publishedAt": "2026-12-08T10:15:00.000Z",
+      "summary": "「サイレンが鳴って、“ちょっと停まって! ”って言われて……」――。ダンス&ボーカルグループ・ONE N' ONLYのTETTAが3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)にゲスト出演。過去の“職質”エピソードをぶっちゃけた。",
+      "groups": [
+        "EBiDAN",
+        "M!LK",
+        "ONE N' ONLY"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "TETTA",
+          "group": "ONE N' ONLY",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bc77416494be57ec",
+      "title": "M!LK吉田仁人が“強め”の寝癖を披露！毛先があちこちにぴょん、黒縁メガネをかけてソファであぐらをかく姿に「かわいすぎて尊い」「彼氏感エグい」「寝起き仁人メロすぎ」「ボサボサなの新鮮」と反響",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000934020/",
+      "publishedAt": "2026-12-08T07:52:22.000Z",
+      "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～実は、最強ヒーロー～』（TOKYO MX）の公式Insta...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
           "status": "active"
         }
       ]
@@ -60,64 +232,6 @@
       ]
     },
     {
-      "id": "9d730e8559ebd489",
-      "title": "『ディアマミー』に川西賢志郎、落合モトキ、尾関高文が出演 密着番組の制作スタッフに",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2606837.html",
-      "publishedAt": "2026-12-07T21:00:31.000Z",
-      "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』の追加キャストとして、川西賢志郎、落合モトキ、尾関高文（ザ・ギース）の出演が発表された。 本作は、日本テレ",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "ed55c93d8c6a0b6b",
-      "title": "乃木坂46、「君ロス」でオリコン週間シングルランキング42作連続1位獲得！アルバムはONE N' ONLY『MEGA GOLDEN』が首位",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000933423/",
-      "publishedAt": "2026-12-07T19:00:03.000Z",
-      "summary": "2026年12月14日付「オリコン週間CDランキング」（集計期間：2026年11月30日～12月6日）が発表...",
-      "groups": [
-        "ONE N' ONLY"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "6d699d305d89ea54",
-      "title": "【レポート】M!LK5人の歩みを高く評価！『Public of The Year 2026』受賞に「うれしすぎて滅！」（曽野舜太）",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/report/0000933517/",
-      "publishedAt": "2026-12-07T12:55:09.000Z",
-      "summary": "M!LKが、社会を動かした人物とその行動をその年の象徴としてたたえる『Public of The Year 202...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "de8308bb53a12375",
       "title": "SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAYA地下2Fにてメンバー直筆サイン入りパネル展示＆展示パネル抽選プレゼントキャンペーン / STARスペシャルフライヤーの配布が決定！",
       "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -127,64 +241,6 @@
       "summary": "■対象商品 2026年12月9日発売 SUPER★DRAGON Major 2nd Album「STAR」 初回限定盤（CD+Blu-ray） PCCA-06573 ￥9,350 (税込) 通常盤（CD only） PC […] The post SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAY",
       "groups": [
         "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "339a65e7602442d2",
-      "title": "「首の血管がパンパンに…」「やっぱ俺、ダメそう…」M!LK吉田仁人のピンチを救ってくれたメンバーに感謝――『レコ大』表彰式への登壇が急きょ決定し、スピーチに大焦り",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261207-5504527/",
-      "publishedAt": "2026-12-07T10:30:00.000Z",
-      "summary": "「俺の目を見て、“うんうん、頑張れ! ”ってしててさ」――。アイドルグループ・M!LKの吉田仁人が3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。都内で行われた『第68回 輝く! 日本レコード大賞』の表彰式を振り返った。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "12df6535ab6e57a9",
-      "title": "M!LK佐野勇斗ほわほわ白ニット×ゴールドジュエリーで圧倒的な透明感を放つドアップ披露！「ほんと美人」「萌え袖たまらない」「白が似合う」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000933425/",
-      "publishedAt": "2026-12-07T10:15:07.000Z",
-      "summary": "美容誌『MAQUIA（マキア）』の公式Xが、M!LKの佐野勇斗のインタビューショットを公開した。 ■...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "0be383b84b43728a",
-      "title": "二宮和也をM!LK5人で囲んだ食事会ショット公開！顔を赤らめた二宮と焼肉を囲む姿に「ニノがうれしそう」「事務所の垣根を超えた交流うれしい」「M!LKの健気な頑張りに感動」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000933392/",
-      "publishedAt": "2026-12-07T09:48:25.000Z",
-      "summary": "M!LKの公式X（旧Twitter）に、嵐・二宮和也との念願の食事会を報告する集合ショットが公開され...",
-      "groups": [
-        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
@@ -246,42 +302,10 @@
       ]
     },
     {
-      "id": "e58bd9a60f702646",
-      "title": "M!LK5人が“手のひらサイズ”に！吉田仁人はカバンのポケットからひょっこり、山中柔太朗はテーブルにごろん、佐野勇斗は3人に“分身”「一緒にお出かけしたい」「寝顔さえも顔面国宝」と反響続々",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000933317/",
-      "publishedAt": "2026-12-07T07:18:35.000Z",
-      "summary": "モバイルバッテリーのレンタルサービス「CHARGESPOT（チャージスポット）」の公式XとInstagram...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "8fd52a4ee8431f26",
       "title": "M!LK・曽野舜太、1人で授賞式に登場 - 全国で花火大会開催を熱望「M!LKが一つの文化になっていけば」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261207-5503409/",
       "publishedAt": "2026-12-07T05:05:08.000Z",
       "summary": "7日、都内で「Public of The Year 2026」授賞式が開催され、「芸能・スポーツ」部門を受賞した5人組ダンスボーカルグループ・M!LKを代表して曽野舜太が登壇。受賞の喜びを語るとともに、グループで実現させたい新たな夢を明かした。",
@@ -334,64 +358,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "acf4a3cb1dc804d1",
-      "title": "M!LK・吉田仁人、幼少期のダンス映像を初公開！白石麻衣＆せいやと『さよならビデオ』に出演",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/tv/700395.html",
-      "publishedAt": "2026-12-05T21:00:12.000Z",
-      "summary": "東海テレビの『思い出テープ救出大作戦 さよならビデオ』第3弾が、12月8日（火）20時から東海ローカルで放送される。日本民間放送連盟賞を受賞した同番組は、今回が初のゴールデン帯での放送。霜降り明星のせいやがMCを務め、白石麻衣とM!LKの吉田仁人がゲスト出演する。番組で ... The post M!LK・吉田仁人、幼少期のダンス映像を初公開！白石麻衣＆せい",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "2ae26ba0295e869c",
-      "title": "M!LK・吉田仁人主演『溺愛』第7話の場面写真公開！桃月なしこ演じる皐月が真相を追う",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/tv/700312.html",
-      "publishedAt": "2026-12-05T12:00:40.000Z",
-      "summary": "M!LKの吉田仁人が主演を務めるTOKYO MXの金曜ドラマ『溺愛 ～ 実は、最強ヒーロー ～』第7話の場面写真、あらすじ、予告動画が公開された。第7話は12月11日（金）23時から放送される。第7話では、何者かが佳奈（日比茉鈴）の過去を暴露し、職場に波紋が広がる。佳奈 ... The post M!LK・吉田仁人主演『溺愛』第7話の場面写真公開！桃月なしこ",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "5e0a5a04832e8301",
-      "title": "本田響矢、超特急・柏木悠ら15人がFOD新作発表会に集結！韓国発BL『秘密の間柄』の実写化も発表",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/event/700308.html",
-      "publishedAt": "2026-12-05T11:00:05.000Z",
-      "summary": "フジテレビの動画配信サービスFODが12月3日、フジテレビ湾岸スタジオで新作発表会『FOD ORIGINAL SHOWCASE 26-27』を開催した。観客300人を前に、本田響矢や超特急の柏木悠ら15人がレッドカーペットを歩いて登壇し、作品の見どころや撮影の裏話を語っ ... The post 本田響矢、超特急・柏木悠ら15人がFOD新作発表会に集結！韓国",
-      "groups": [
-        "超特急"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "3d34f374d5b504d0",
@@ -526,20 +492,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "799519a3e3d019b2",
-      "title": "M!LK、流行語大賞表彰式を「スケジュールが忙しすぎて滅」で欠席!? 『ちいかわ』原作・ナガノ氏も欠席",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261201-5454686/",
-      "publishedAt": "2026-12-01T06:05:13.000Z",
-      "summary": "「本日はスケジュールが忙しすぎて滅ということで、あいにくご欠席でございます」――1日に行われた「2026 T＆D保険グループ新語・流行語大賞」の表彰式を、「好きすぎて滅!」でトップ10に選ばれたM!LKが欠席。「ちいかわ(現象)」の受賞者であるナガノ氏も欠席し、司会の宮本隆治アナからそれぞれの理由が説明された。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "30ff2833322a493c",
@@ -2279,28 +2231,6 @@
       "memberMatches": [
         {
           "name": "田中洸希",
-          "group": "SUPER★DRAGON",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "6dd22c00b970d680",
-      "title": "SUPER★DRAGON ジャン海渡 イベント欠席のお知らせ",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11450/",
-      "publishedAt": "2026-07-23T08:30:11.000Z",
-      "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、体調不良の為、明日開催の「テレビ朝日・六本木ヒルズ SUMMER FES」（東京都・六本木ヒルズアリーナ）に関しま […] The post SUPER★DRAGON ジャン海渡 イベント欠席のお知らせ first appeared on SUPER★D",
-      "groups": [
-        "SUPER★DRAGON"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "ジャン海渡",
           "group": "SUPER★DRAGON",
           "status": "active"
         }

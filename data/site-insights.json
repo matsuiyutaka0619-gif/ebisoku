@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T01:59:02.100Z",
+  "updatedAt": "2026-12-08T18:23:11.948Z",
   "totals": {
-    "all": 136,
-    "today": 5,
-    "week": 26
+    "all": 132,
+    "today": 2,
+    "week": 20
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 16
+      "count": 11
     },
     {
       "name": "SUPER★DRAGON",
@@ -16,7 +16,7 @@
     },
     {
       "name": "EBiDAN",
-      "count": 1
+      "count": 2
     },
     {
       "name": "ICEx",
@@ -34,22 +34,18 @@
   "memberRanking": [
     {
       "name": "吉田仁人",
-      "count": 6
+      "count": 5
     },
     {
       "name": "佐野勇斗",
-      "count": 6
-    },
-    {
-      "name": "曽野舜太",
       "count": 4
     },
     {
-      "name": "ジャン海渡",
+      "name": "曽野舜太",
       "count": 3
     },
     {
-      "name": "山中柔太朗",
+      "name": "ジャン海渡",
       "count": 2
     },
     {
@@ -57,7 +53,15 @@
       "count": 2
     },
     {
+      "name": "TETTA",
+      "count": 1
+    },
+    {
       "name": "塩﨑太智",
+      "count": 1
+    },
+    {
+      "name": "山中柔太朗",
       "count": 1
     },
     {
@@ -71,24 +75,24 @@
       "count": 6
     },
     {
-      "name": "WWSチャンネル",
-      "count": 6
-    },
-    {
-      "name": "THE FIRST TIMES",
-      "count": 5
-    },
-    {
-      "name": "マイナビニュース 芸能",
+      "name": "マイナビニュース エンタメ",
       "count": 4
     },
     {
-      "name": "マイナビニュース エンタメ",
+      "name": "THE FIRST TIMES",
+      "count": 3
+    },
+    {
+      "name": "WWSチャンネル",
+      "count": 3
+    },
+    {
+      "name": "マイナビニュース 芸能",
       "count": 2
     },
     {
-      "name": "リアルサウンド 映画部",
-      "count": 2
+      "name": "BARKS",
+      "count": 1
     },
     {
       "name": "Edge Line",
@@ -97,15 +101,227 @@
   ],
   "topics": [],
   "recentByGroup": {
+    "M!LK": [
+      {
+        "id": "0683cf08d65064c9",
+        "title": "M!LK、USEN年間ランキングで初の2冠! 吉田仁人「ラーメン食べてたら」曽野舜太「薬局行ったら」“街鳴り”を実感",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261209-5513896/",
+        "publishedAt": "2026-12-08T15:00:00.000Z",
+        "summary": "「僕もラーメン食べてたら流れてきた」「薬局行ったら流れてきた」――USENが9日に発表した「USEN MUSIC AWARD 2026」で、5人組ダンスボーカルグループのM!LKが「爆裂愛してる」でJ-POP部門、「好きすぎて滅!」でSNS部門の年間1位を獲得。JOYSOUNDの年間ランキングでの3冠に続く快挙となった。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "ee9488ba467757f3",
+        "title": "佐野勇斗は過去18回挑戦しまさかの全敗…。M!LK『バナナサンド 2027元日SP』でメンバー全員が“ハモリ我慢”",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000933794/",
+        "publishedAt": "2026-12-08T12:00:14.000Z",
+        "summary": "2027年1月1日17時より『バナナサンド 2027元日SP』（TBS系）が放送されることが決定。このた...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "6aa2d6323d0a51c4",
+        "title": "M!LK、5人そろって『バナナサンド』元日SPに登場! 18連敗中の佐野勇斗は自身のヒット曲でリベンジなるか",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261208-5513323/",
+        "publishedAt": "2026-12-08T12:00:00.000Z",
+        "summary": "5人組ダンスボーカルグループ・M!LKが、2027年1月1日に放送されるTBS系バラエティ番組『バナナサンド 2027元日SP』(17:00～21:15)にメンバー全員で出演することが8日、発表された。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "81c80236934c9f08",
+        "title": "M!LK吉田仁人が7つのハイファッションを着こなす！ドラマチックなモデル姿のビハインドに「どの着こなしも美しい」「色気がすごい」「思わず見入ってしまった」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000934187/",
+        "publishedAt": "2026-12-08T10:34:22.000Z",
+        "summary": "M!LKの吉田仁人が、12月24日発売のメンズ誌『GIANNA HOMMES ISSUE06』の両面表紙と20ページの...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "bb55c4430f60c262",
+        "title": "職務質問をする警察官に「EBiDANって知ってますか?」と聞いてみるとまさかの展開に ワンエン・TETTAの“職質”エピソードにM!LK吉田仁人も爆笑「お前、ふざけんな!」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261208-5505077/",
+        "publishedAt": "2026-12-08T10:15:00.000Z",
+        "summary": "「サイレンが鳴って、“ちょっと停まって! ”って言われて……」――。ダンス&ボーカルグループ・ONE N' ONLYのTETTAが3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)にゲスト出演。過去の“職質”エピソードをぶっちゃけた。",
+        "groups": [
+          "EBiDAN",
+          "M!LK",
+          "ONE N' ONLY"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "TETTA",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "超特急": [
+      {
+        "id": "49be16dae3a8ab5b",
+        "title": "ROTTENGRAFFTY、＜響都超特急2026＞直前に新曲「ディストラクション」配信開始",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1109128",
+        "publishedAt": "2026-12-08T15:00:00.000Z",
+        "summary": "ROTTENGRAFFTYが本日12月9日、新曲「ディストラクション」をデジタルリリースした。 「ディストラクション」は2026年8月配信リリースのJMS移籍第一弾楽曲「Japanese Young Punk」に続く新曲だ。配信は各音楽配信サービスにて。 ROTTENGRAFFTYは12月12日および13日、地元・京都の京都パルスプラザにて主催イベント＜響都",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b10e6e13c2be4a04",
+        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/11/95036/",
+        "publishedAt": "2026-11-15T03:00:00.000Z",
+        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "c9f5c5a6ee0ff870",
+        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/10/94062/",
+        "publishedAt": "2026-10-26T03:00:00.000Z",
+        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "アロハ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      }
+    ],
     "ICEx": [
       {
-        "id": "a1559e22971b17d8",
-        "title": "ICEx 山本龍人と小方蒼介がW主演で“心霊物件”の同居人に 『ノイジールームメイト』放送決定",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2606876.html",
-        "publishedAt": "2026-12-07T23:00:18.000Z",
-        "summary": "ICExの山本龍人と小方蒼介がW主演を務めるドラマ『ノイジールームメイト』が、2027年1月24日よりABCテレビ（関西ローカル）で放送されることが決定した。 本作は、発行部数30万部を突破した緒崎カホによるBLコミ",
+        "id": "7d9c5072e50c9b41",
+        "title": "一人暮らしの家を追い出され、紹介された家賃3万円の高級マンションは“心霊物件”… ICEx山本龍人&小方蒼介、ドラマ『ノイジールームメイト』でW主演",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261208-5512842/",
+        "publishedAt": "2026-12-08T12:00:00.000Z",
+        "summary": "8人組ダンスボーカルグループ・ICEx(アイス)の山本龍人と俳優の小方蒼介が、2027年1月24日スタートのABCテレビのドラマ『ノイジールームメイト』(毎週日曜24:10～ ※関西ローカル)でW主演を務めることが8日、明らかになった。",
         "groups": [
           "ICEx"
         ],
@@ -150,127 +366,21 @@
         ]
       }
     ],
-    "M!LK": [
-      {
-        "id": "fcf9fd2f02250e48",
-        "title": "M!LK、史上最大規模のツアーファイナルをU-NEXTで独占生配信！1月17日の横浜アリーナ公演",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/web/700558.html",
-        "publishedAt": "2026-12-07T21:30:00.000Z",
-        "summary": "5人組ボーイズグループ・M!LKが2027年1月17日（日）に開催するアリーナツアー「シャカリキレボリューション」のファイナル公演が、U-NEXTで独占生配信される。会場は神奈川・横浜アリーナで、配信は16時から。U-NEXTの月額会員は追加料金なしで視聴できる。202 ... The post M!LK、史上最大規模のツアーファイナルをU-NEXTで独占生",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "b1d65b6115407efb",
-        "title": "磯村勇斗、菊池風磨、佐野勇斗ら7人の出演作をTVerで無料配信！「俳優特集」に約50作品",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/web/700553.html",
-        "publishedAt": "2026-12-07T21:00:47.000Z",
-        "summary": "TVerは12月4日、2027年の冬ドラマに出演する俳優7人の過去作を集めた「俳優特集」を開始した。磯村勇斗、菊池風磨、小関裕太、佐野勇斗、坂東龍汰、松岡茉優、松本まりかの出演作約50本を、2027年1月中旬まで順次無料で配信する。ラインナップには、磯村の『不適切にもほ ... The post 磯村勇斗、菊池風磨、佐野勇斗ら7人の出演作をTVerで無料配信",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "9d730e8559ebd489",
-        "title": "『ディアマミー』に川西賢志郎、落合モトキ、尾関高文が出演 密着番組の制作スタッフに",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2606837.html",
-        "publishedAt": "2026-12-07T21:00:31.000Z",
-        "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』の追加キャストとして、川西賢志郎、落合モトキ、尾関高文（ザ・ギース）の出演が発表された。 本作は、日本テレ",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "6d699d305d89ea54",
-        "title": "【レポート】M!LK5人の歩みを高く評価！『Public of The Year 2026』受賞に「うれしすぎて滅！」（曽野舜太）",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/report/0000933517/",
-        "publishedAt": "2026-12-07T12:55:09.000Z",
-        "summary": "M!LKが、社会を動かした人物とその行動をその年の象徴としてたたえる『Public of The Year 202...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "339a65e7602442d2",
-        "title": "「首の血管がパンパンに…」「やっぱ俺、ダメそう…」M!LK吉田仁人のピンチを救ってくれたメンバーに感謝――『レコ大』表彰式への登壇が急きょ決定し、スピーチに大焦り",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261207-5504527/",
-        "publishedAt": "2026-12-07T10:30:00.000Z",
-        "summary": "「俺の目を見て、“うんうん、頑張れ! ”ってしててさ」――。アイドルグループ・M!LKの吉田仁人が3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。都内で行われた『第68回 輝く! 日本レコード大賞』の表彰式を振り返った。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "ONE N' ONLY": [
-      {
-        "id": "ed55c93d8c6a0b6b",
-        "title": "乃木坂46、「君ロス」でオリコン週間シングルランキング42作連続1位獲得！アルバムはONE N' ONLY『MEGA GOLDEN』が首位",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000933423/",
-        "publishedAt": "2026-12-07T19:00:03.000Z",
-        "summary": "2026年12月14日付「オリコン週間CDランキング」（集計期間：2026年11月30日～12月6日）が発表...",
-        "groups": [
-          "ONE N' ONLY"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
     "SUPER★DRAGON": [
+      {
+        "id": "805906d46cdbd3e3",
+        "title": "SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン開催決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12147/",
+        "publishedAt": "2026-12-08T11:30:12.000Z",
+        "summary": "LINE MUSIC再生キャンペーン SUPER★DRAGON Major 2nd Album『STAR』の配信リリースを記念して、アルバムに収録されている「STAR」をたくさん聴いていただいた方へのプレゼントキャンペー […] The post SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "de8308bb53a12375",
         "title": "SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAYA地下2Fにてメンバー直筆サイン入りパネル展示＆展示パネル抽選プレゼントキャンペーン / STARスペシャルフライヤーの配布が決定！",
@@ -347,31 +457,38 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
+      }
+    ],
+    "EBiDAN": [
       {
-        "id": "e1c0798f56a329ce",
-        "title": "池田彪馬 パフォーマンス制限と一部特典会欠席のお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12114/",
-        "publishedAt": "2026-12-03T07:20:49.000Z",
-        "summary": "いつもSUPER★DRAGONを応援いただき、誠にありがとうございます。 メンバーの池田彪馬ですが、喉の不調の為、本日開催のMajor 2nd Album『STAR』スペシャルライブイベント＠KT Zeep Yokoha […] The post 池田彪馬 パフォーマンス制限と一部特典会欠席のお知らせ first appeared on SUPER★DRA",
+        "id": "bb55c4430f60c262",
+        "title": "職務質問をする警察官に「EBiDANって知ってますか?」と聞いてみるとまさかの展開に ワンエン・TETTAの“職質”エピソードにM!LK吉田仁人も爆笑「お前、ふざけんな!」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261208-5505077/",
+        "publishedAt": "2026-12-08T10:15:00.000Z",
+        "summary": "「サイレンが鳴って、“ちょっと停まって! ”って言われて……」――。ダンス&ボーカルグループ・ONE N' ONLYのTETTAが3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)にゲスト出演。過去の“職質”エピソードをぶっちゃけた。",
         "groups": [
-          "SUPER★DRAGON"
+          "EBiDAN",
+          "M!LK",
+          "ONE N' ONLY"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "池田彪馬",
-            "group": "SUPER★DRAGON",
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "TETTA",
+            "group": "ONE N' ONLY",
             "status": "active"
           }
         ]
-      }
-    ],
-    "EBiDAN": [
+      },
       {
         "id": "93a70122f6e9836d",
         "title": "【ライブレポート】iiONDO、初のファンミーティング開催！EBiDANの先輩曲＆胸キュンセリフで会場沸く",
@@ -430,106 +547,34 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "db4ee1640310da06",
-        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11961/",
-        "publishedAt": "2026-11-09T01:00:20.000Z",
-        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
-    "超特急": [
+    "ONE N' ONLY": [
       {
-        "id": "5e0a5a04832e8301",
-        "title": "本田響矢、超特急・柏木悠ら15人がFOD新作発表会に集結！韓国発BL『秘密の間柄』の実写化も発表",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/event/700308.html",
-        "publishedAt": "2026-12-05T11:00:05.000Z",
-        "summary": "フジテレビの動画配信サービスFODが12月3日、フジテレビ湾岸スタジオで新作発表会『FOD ORIGINAL SHOWCASE 26-27』を開催した。観客300人を前に、本田響矢や超特急の柏木悠ら15人がレッドカーペットを歩いて登壇し、作品の見どころや撮影の裏話を語っ ... The post 本田響矢、超特急・柏木悠ら15人がFOD新作発表会に集結！韓国",
+        "id": "bb55c4430f60c262",
+        "title": "職務質問をする警察官に「EBiDANって知ってますか?」と聞いてみるとまさかの展開に ワンエン・TETTAの“職質”エピソードにM!LK吉田仁人も爆笑「お前、ふざけんな!」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261208-5505077/",
+        "publishedAt": "2026-12-08T10:15:00.000Z",
+        "summary": "「サイレンが鳴って、“ちょっと停まって! ”って言われて……」――。ダンス&ボーカルグループ・ONE N' ONLYのTETTAが3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)にゲスト出演。過去の“職質”エピソードをぶっちゃけた。",
         "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
+          "EBiDAN",
+          "M!LK",
+          "ONE N' ONLY"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "タクヤ",
-            "group": "超特急",
+            "name": "吉田仁人",
+            "group": "M!LK",
             "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "c9f5c5a6ee0ff870",
-        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/94062/",
-        "publishedAt": "2026-10-26T03:00:00.000Z",
-        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
+          },
           {
-            "name": "アロハ",
-            "group": "超特急",
+            "name": "TETTA",
+            "group": "ONE N' ONLY",
             "status": "active"
           }
         ]
