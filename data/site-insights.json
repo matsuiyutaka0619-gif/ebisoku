@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T11:19:47.944Z",
+  "updatedAt": "2026-12-10T02:59:40.983Z",
   "totals": {
-    "all": 127,
-    "today": 4,
-    "week": 18
+    "all": 132,
+    "today": 5,
+    "week": 23
   },
   "groupRanking": [
     {
@@ -15,29 +15,29 @@
       "count": 6
     },
     {
-      "name": "EBiDAN",
-      "count": 1
+      "name": "BUDDiiS",
+      "count": 3
+    },
+    {
+      "name": "ONE N' ONLY",
+      "count": 2
+    },
+    {
+      "name": "原因は自分にある。",
+      "count": 2
     },
     {
       "name": "ICEx",
       "count": 1
     },
     {
-      "name": "ONE N' ONLY",
+      "name": "超特急",
       "count": 1
     }
   ],
   "memberRanking": [
     {
-      "name": "吉田仁人",
-      "count": 3
-    },
-    {
       "name": "佐野勇斗",
-      "count": 3
-    },
-    {
-      "name": "曽野舜太",
       "count": 3
     },
     {
@@ -45,12 +45,24 @@
       "count": 2
     },
     {
-      "name": "山中柔太朗",
+      "name": "吉田仁人",
+      "count": 2
+    },
+    {
+      "name": "曽野舜太",
       "count": 2
     },
     {
       "name": "池田彪馬",
       "count": 2
+    },
+    {
+      "name": "FUMIYA",
+      "count": 1
+    },
+    {
+      "name": "HAYATO",
+      "count": 1
     },
     {
       "name": "REI",
@@ -61,7 +73,7 @@
       "count": 1
     },
     {
-      "name": "山本龍人",
+      "name": "吉澤要人",
       "count": 1
     }
   ],
@@ -71,7 +83,11 @@
       "count": 6
     },
     {
-      "name": "WWSチャンネル",
+      "name": "THE FIRST TIMES",
+      "count": 5
+    },
+    {
+      "name": "BARKS",
       "count": 3
     },
     {
@@ -79,16 +95,12 @@
       "count": 3
     },
     {
-      "name": "マイナビニュース テレビ",
+      "name": "WWSチャンネル",
       "count": 2
     },
     {
-      "name": "Edge Line",
-      "count": 1
-    },
-    {
-      "name": "THE FIRST TIMES",
-      "count": 1
+      "name": "マイナビニュース テレビ",
+      "count": 2
     },
     {
       "name": "マイナビニュース エンタメ",
@@ -101,7 +113,249 @@
   ],
   "topics": [],
   "recentByGroup": {
+    "BUDDiiS": [
+      {
+        "id": "963bbdeae4b0551e",
+        "title": "STARGLOW、不破湊、渡部秀×齋藤璃佑、高尾颯斗（ONE N’ ONLY）＆高尾楓弥（BUDDiiS）『S Cawaii! ME 2027 WINTER』カバーカット一挙公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000935077/",
+        "publishedAt": "2026-12-10T02:45:08.000Z",
+        "summary": "『S Cawaii! ME 2027 WINTER』が12月10日に発売。COVERを飾るSTARGLOW、不破湊、BACK COVERを...",
+        "groups": [
+          "BUDDiiS",
+          "ONE N' ONLY"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "HAYATO",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          },
+          {
+            "name": "FUMIYA",
+            "group": "BUDDiiS",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "f5b33b835c0ed809",
+        "title": "SixTONES、ジェシー主演ドラマ『ハボウの轍』主題歌「バディーズ」配信スタート！『FNS歌謡祭』第2夜でサプライズ初披露",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000934804/",
+        "publishedAt": "2026-12-10T00:33:27.000Z",
+        "summary": "SixTONESが、12月10日に新曲「バディーズ」を配信リリースした。 ■『FNS歌謡祭』で主題歌決定...",
+        "groups": [
+          "BUDDiiS"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "808a97e58355a720",
+        "title": "SixTONES、ジェシー主演ドラマ『ハボウの轍 公安調査官・ テロを防ぐ公務員』主題歌の新曲「バディーズ」配信開始",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1109454",
+        "publishedAt": "2026-12-09T15:49:50.000Z",
+        "summary": "SixTONESの新曲「バディーズ」 が、12月10日(木)0時に音源配信スタートした。 「バディーズ」は、12月9日(水)にフジテレビ系『FNS歌謡祭 第二夜』で2027年1月期ジェシー主演ドラマ『ハボウの轍 公安調査官・ テロを防ぐ公務員』の主題歌であることが解禁され、サプライズ初歌唱が話題 となった。 なお、2027年1月27日(水)に発売となるニュー",
+        "groups": [
+          "BUDDiiS"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "ONE N' ONLY": [
+      {
+        "id": "963bbdeae4b0551e",
+        "title": "STARGLOW、不破湊、渡部秀×齋藤璃佑、高尾颯斗（ONE N’ ONLY）＆高尾楓弥（BUDDiiS）『S Cawaii! ME 2027 WINTER』カバーカット一挙公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000935077/",
+        "publishedAt": "2026-12-10T02:45:08.000Z",
+        "summary": "『S Cawaii! ME 2027 WINTER』が12月10日に発売。COVERを飾るSTARGLOW、不破湊、BACK COVERを...",
+        "groups": [
+          "BUDDiiS",
+          "ONE N' ONLY"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "HAYATO",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          },
+          {
+            "name": "FUMIYA",
+            "group": "BUDDiiS",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "3d817f8281607aeb",
+        "title": "ONE N' ONLY沢村玲、\"クズ男\"役として新ドラマ『やっとお前が地獄に行くとこ見れるね』に出演決定！「ギャップを楽しんでほしい」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000935008/",
+        "publishedAt": "2026-12-09T11:55:12.000Z",
+        "summary": "ONE N’ ONLYの沢村玲が、森香澄主演の日本テレビ系月曜プラチナイト・ドラマDEEP『やっ...",
+        "groups": [
+          "ONE N' ONLY"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "REI",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "超特急": [
+      {
+        "id": "a265ece86ef1366b",
+        "title": "Straight Angeli、新曲「何十億分の一の奇跡」が日韓共同制作ドラマ『アクアマン』主題歌に決定",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1109413",
+        "publishedAt": "2026-12-09T23:00:00.000Z",
+        "summary": "Straight Angeliが、ドラマ『アクアマン』の主題歌に新曲「何十億分の一の奇跡」が決定したことを発表した。本ドラマは、2026年12月25日（金）20時よりFODおよび韓国の動画配信サービスWavve」にて日韓同時配信される。 『アクアマン』は、韓国のWEBマンガプラットフォーム「カカオページ」で連載され、累計約2億回ビューを記録したMcQueen",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b10e6e13c2be4a04",
+        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/11/95036/",
+        "publishedAt": "2026-11-15T03:00:00.000Z",
+        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "c9f5c5a6ee0ff870",
+        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/10/94062/",
+        "publishedAt": "2026-10-26T03:00:00.000Z",
+        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "アロハ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      }
+    ],
     "M!LK": [
+      {
+        "id": "e84c43664499abd0",
+        "title": "佐野勇斗主演ドラマ『ディアマミー』に石野真子、松村武、結城萌、吉田芽吹が出演",
+        "sourceName": "リアルサウンド 映画部",
+        "sourceUrl": "https://realsound.jp/movie/feed",
+        "articleUrl": "https://realsound.jp/movie/2026/12/post-2608753.html",
+        "publishedAt": "2026-12-09T21:00:16.000Z",
+        "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』の追加キャストとして、石野真子、松村武、結城萌、吉田芽吹の出演が発表された。 本作は、日本テレビの連続ドラ",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "57c4461aa511b49c",
+        "title": "M!LK塩﨑太智『SASUKE』密着ムービー公開！リベンジの意気込みを語る舞台裏に「サスケファミリーあったかい」「親切でいい空気感」「クリアが楽しみ」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000934962/",
+        "publishedAt": "2026-12-09T11:27:09.000Z",
+        "summary": "M!LKの塩崎太智（「崎」はたつさきが正式表記）が、『SASUKE』公式YouTubeチャンネルの動画に...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "692168f3a19071f0",
         "title": "「一番ハート強い」「この人は今年も…」M!LK吉田仁人が“憧れる”同世代の芸能人とは メンバーを代表するリーダーとしての役割に本音も「メンタルが持たない」",
@@ -119,28 +373,6 @@
         "memberMatches": [
           {
             "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "3ce6b72f5fcd6577",
-        "title": "向井康二＆山中柔太朗が152cmの上白石萌音を大きなハートですっぽり包み込む！“恋敵”ふたりの息ぴったりのポーズに「身長差がヤバイ」「羨ましすぎる三角関係」「康二くんの手が大きくてキュン」と反響",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000934601/",
-        "publishedAt": "2026-12-09T05:17:12.000Z",
-        "summary": "上白石萌音が主演を務めるドラマ『いろはの恋は時代をかける』（TBS系）の公式SNSが更新され、...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
             "group": "M!LK",
             "status": "active"
           }
@@ -194,41 +426,71 @@
             "status": "active"
           }
         ]
-      },
+      }
+    ],
+    "原因は自分にある。": [
       {
-        "id": "fcf9fd2f02250e48",
-        "title": "M!LK、史上最大規模のツアーファイナルをU-NEXTで独占生配信！1月17日の横浜アリーナ公演",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/web/700558.html",
-        "publishedAt": "2026-12-07T21:30:00.000Z",
-        "summary": "5人組ボーイズグループ・M!LKが2027年1月17日（日）に開催するアリーナツアー「シャカリキレボリューション」のファイナル公演が、U-NEXTで独占生配信される。会場は神奈川・横浜アリーナで、配信は16時から。U-NEXTの月額会員は追加料金なしで視聴できる。202 ... The post M!LK、史上最大規模のツアーファイナルをU-NEXTで独占生",
+        "id": "aecd1d8d683d44fd",
+        "title": "原因は自分にある。新曲「ラブリーズン」のライブ映像公開！1万人を動員したフリーライブでのパフォーマンスを収録",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000934842/",
+        "publishedAt": "2026-12-09T13:00:46.000Z",
+        "summary": "原因は自分にある。（通称：ゲンジブ）が、最新シングル「ラブリーズン」のライブ映像を公開し...",
         "groups": [
-          "M!LK"
+          "原因は自分にある。"
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "ONE N' ONLY": [
+      },
       {
-        "id": "5adf495e0d191158",
-        "title": "ONE N' ONLY 沢村玲が“クズ男”に 森香澄主演『やっとお前が地獄に行くとこ見れるね』出演",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2608588.html",
-        "publishedAt": "2026-12-09T09:00:16.000Z",
-        "summary": "2027年1月4日より日本テレビ系で放送がスタートする森香澄主演の月曜プラチナイト枠ドラマDEEP『やっとお前が地獄に行くとこ見れるね』に沢村玲（ONE N' ONLY）が出演することが決定。あわせてメインビジュアルが",
+        "id": "5fd62b91e1cfb9d3",
+        "title": "原因は自分にある。新曲「ラブリーズン」ライブ映像公開",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1109385",
+        "publishedAt": "2026-12-09T13:00:00.000Z",
+        "summary": "原因は自分にある。（以下、ゲンジブ）が、最新シングル「ラブリーズン」のライブ映像を公開した。 本映像は、2026年11月11日に神奈川・横浜赤レンガ倉庫 赤レンガパーク特設会場にて開催されたフリーライブでのパフォーマンスを収めたもの。この日は1万人の観測者（ゲンジブファンの呼称）が会場に集まったが、そんな会場の熱気をダイレクトに感じられる映像になっている。“",
         "groups": [
-          "ONE N' ONLY"
+          "原因は自分にある。"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "REI",
-            "group": "ONE N' ONLY",
+            "name": "大倉空人",
+            "group": "原因は自分にある。",
+            "status": "active"
+          },
+          {
+            "name": "小泉光咲",
+            "group": "原因は自分にある。",
+            "status": "active"
+          },
+          {
+            "name": "桜木雅哉",
+            "group": "原因は自分にある。",
+            "status": "active"
+          },
+          {
+            "name": "長野凌大",
+            "group": "原因は自分にある。",
+            "status": "active"
+          },
+          {
+            "name": "武藤潤",
+            "group": "原因は自分にある。",
+            "status": "active"
+          },
+          {
+            "name": "杢代和人",
+            "group": "原因は自分にある。",
+            "status": "active"
+          },
+          {
+            "name": "吉澤要人",
+            "group": "原因は自分にある。",
             "status": "active"
           }
         ]
@@ -382,20 +644,6 @@
     ],
     "EBiDAN": [
       {
-        "id": "93a70122f6e9836d",
-        "title": "【ライブレポート】iiONDO、初のファンミーティング開催！EBiDANの先輩曲＆胸キュンセリフで会場沸く",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/700527.html",
-        "publishedAt": "2026-12-07T09:00:30.000Z",
-        "summary": "EBiDAN発足15周年を記念した『EBiDAN THE AUDITION 2026』から選ばれた8人組ボーカルダンスグループ、iiONDOが、12月4日に初のファンミーティングとなる『iiONDO 1st Fan Meeting〜ただいま温度調整中〜』を開催。デビュー ... The post 【ライブレポート】iiONDO、初のファンミーティング開催！E",
-        "groups": [
-          "EBiDAN"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
         "id": "f9365d74947e21b2",
         "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
         "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -454,91 +702,18 @@
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "超特急": [
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
       },
       {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "id": "2d9e4e423771c6b6",
+        "title": "EBiDAN オンラインくじ vol.2発売決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11856/",
+        "publishedAt": "2026-10-23T07:00:16.000Z",
+        "summary": "「EBiDAN museum 2026」の大盛況を記念し、10月26日(月)13:00より「EBiDAN オンラインくじ vol.2」の販売が決定しました！ グループ別のくじとなり、それぞれ全5等級のいずれかの景品が必ず […] The post EBiDAN オンラインくじ vol.2発売決定！ first appeared on SUPER★DRAGON",
         "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "c9f5c5a6ee0ff870",
-        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/94062/",
-        "publishedAt": "2026-10-26T03:00:00.000Z",
-        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "アロハ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "6865cd3cb597efa2",
-        "title": "危うく強い鈴木伸之に柏木悠が宿す意思とは、映画『羊の皮を着たケモノ』緊張感漂う場面写真解禁",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/93934/",
-        "publishedAt": "2026-10-23T03:00:00.000Z",
-        "summary": "鈴木伸之と柏木悠（超特急）がW主演を務め、12月11日(金)に公開される映画『羊の皮を着たケモノ』の場面写真5点が解禁された。 本作は、九號（きゅうごう）による同名BL漫画を実写化した、骨太で新感覚のボーイズ・ラブ。原作は「BLアワード2022 ディープ部門」で第13位、「BLアワード2024 ディープ部門」で第3位を獲得した人気作で、物語は前半の明るく甘い",
-        "groups": [
-          "超特急"
+          "EBiDAN",
+          "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []
