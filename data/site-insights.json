@@ -1,33 +1,29 @@
 {
-  "updatedAt": "2026-12-10T02:59:40.983Z",
+  "updatedAt": "2026-12-10T22:40:26.152Z",
   "totals": {
-    "all": 132,
-    "today": 5,
-    "week": 23
+    "all": 128,
+    "today": 3,
+    "week": 21
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 9
+      "count": 10
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 6
+      "count": 7
     },
     {
-      "name": "BUDDiiS",
+      "name": "EBiDAN",
       "count": 3
     },
     {
-      "name": "ONE N' ONLY",
-      "count": 2
-    },
-    {
-      "name": "原因は自分にある。",
-      "count": 2
-    },
-    {
       "name": "ICEx",
+      "count": 1
+    },
+    {
+      "name": "ONE N' ONLY",
       "count": 1
     },
     {
@@ -37,11 +33,11 @@
   ],
   "memberRanking": [
     {
-      "name": "佐野勇斗",
-      "count": 3
+      "name": "ジャン海渡",
+      "count": 2
     },
     {
-      "name": "ジャン海渡",
+      "name": "塩﨑太智",
       "count": 2
     },
     {
@@ -53,77 +49,169 @@
       "count": 2
     },
     {
+      "name": "EIKU",
+      "count": 1
+    },
+    {
+      "name": "タカシ",
+      "count": 1
+    },
+    {
+      "name": "佐野勇斗",
+      "count": 1
+    },
+    {
+      "name": "山中柔太朗",
+      "count": 1
+    },
+    {
+      "name": "山本龍人",
+      "count": 1
+    },
+    {
       "name": "池田彪馬",
-      "count": 2
-    },
-    {
-      "name": "FUMIYA",
-      "count": 1
-    },
-    {
-      "name": "HAYATO",
-      "count": 1
-    },
-    {
-      "name": "REI",
-      "count": 1
-    },
-    {
-      "name": "塩﨑太智",
-      "count": 1
-    },
-    {
-      "name": "吉澤要人",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 6
+      "count": 7
     },
     {
       "name": "THE FIRST TIMES",
       "count": 5
     },
     {
-      "name": "BARKS",
-      "count": 3
-    },
-    {
       "name": "マイナビニュース 芸能",
       "count": 3
-    },
-    {
-      "name": "WWSチャンネル",
-      "count": 2
     },
     {
       "name": "マイナビニュース テレビ",
       "count": 2
     },
     {
-      "name": "マイナビニュース エンタメ",
+      "name": "日刊スポーツ 芸能",
+      "count": 2
+    },
+    {
+      "name": "WWSチャンネル",
       "count": 1
     },
     {
-      "name": "リアルサウンド 映画部",
+      "name": "マイナビニュース エンタメ",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
-    "BUDDiiS": [
+    "M!LK": [
       {
-        "id": "963bbdeae4b0551e",
-        "title": "STARGLOW、不破湊、渡部秀×齋藤璃佑、高尾颯斗（ONE N’ ONLY）＆高尾楓弥（BUDDiiS）『S Cawaii! ME 2027 WINTER』カバーカット一挙公開",
+        "id": "5cd022a616fb39f4",
+        "title": "M！LK青担当の塩﨑太智「青の洞窟 SHIBUYA」点灯式に登壇「青を見ると安心する」",
+        "sourceName": "日刊スポーツ 芸能",
+        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612100001603.html",
+        "publishedAt": "2026-12-10T21:55:00.000Z",
+        "summary": "M！LKの塩﨑太智（26）が10日、東京・渋谷の代々木公園ケヤキ並木で「青の洞窟 SHIBUYA」の点灯式に登壇した。 ボタンを押して50万球の青色イルミネーションが一斉に点灯すると「おおー！きれい！ すごいですね。幻想的ですね」と大興…",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "e5a4d254238ca5fc",
+        "title": "『発表！今年イチバン聴いた歌 2026』第1弾出演者解禁！大森元貴、ちゃんみな、Ado、HANA、M!LK、＝LOVE、セカオワ、Number_iら18組",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000935077/",
-        "publishedAt": "2026-12-10T02:45:08.000Z",
-        "summary": "『S Cawaii! ME 2027 WINTER』が12月10日に発売。COVERを飾るSTARGLOW、不破湊、BACK COVERを...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000935554/",
+        "publishedAt": "2026-12-10T15:00:07.000Z",
+        "summary": "2026年を締めくくる日テレ系音楽の祭典『発表！今年イチバン聴いた歌 ～年間ミュージックアワ...",
         "groups": [
-          "BUDDiiS",
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "35de576a7dd59fe6",
+        "title": "夫にこっそりキスされる妻の“反応”に疑問を抱いたM!LK吉田仁人 リスナーから寄せられた“夫婦間の愛情表現”に持論「なんで? なんで喜ばないの…?」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261210-5512656/",
+        "publishedAt": "2026-12-10T10:00:00.000Z",
+        "summary": "「なんで愛情表現をしないんだろうね。日本の夫婦の奥ゆかしさなのか……」――。アイドルグループ・M!LKの吉田仁人が3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。リスナーたちの夫婦関係に首をひねった。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "322b6111665e3cf4",
+        "title": "M!LK5人、黒スーツ姿で“座っていても”伝わるスタイルの良さ！畳の上で身を寄せ合い笑う姿も「いろんな国の王子様が集まったみたい」「仲良しニコニコM!LKホント癒される」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000935561/",
+        "publishedAt": "2026-12-10T07:02:42.000Z",
+        "summary": "『GQ JAPAN』の公式Instagramが更新され、「GQ MEN OF THE YEAR 2026」でブレイクスルー・ポッ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "6506c15cb19184bb",
+        "title": "M!LK塩﨑太智が野呂佳代（163cm）と並び「身長差メロすぎ」「スタイル良すぎ」の声！“豪華客船”でミッキーマウスと腕組み「ミッキーより背が高い」「だいちゃんこの上なく嬉しそう」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000935436/",
+        "publishedAt": "2026-12-10T05:56:48.000Z",
+        "summary": "ディズニーの公式Instagramが更新され、M!LKの塩崎太智（崎は、たつさきが正式表記）と野呂佳...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "EBiDAN": [
+      {
+        "id": "5e3a9ac1188c0944",
+        "title": "ONE N’ ONLYのEIKU「ジムで体重が14キロ増えました」“成長”の１年に肉体も成長",
+        "sourceName": "日刊スポーツ 芸能",
+        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612100001394.html",
+        "publishedAt": "2026-12-10T21:55:00.000Z",
+        "summary": "EBiDANの5人組グループ、ONE N' ONLYが10日、都内で大正製薬「ONE N' ONLY整腸部」発足会に登壇した。今年は初のアリーナツアー開催や、EBiDANでのNHK紅白歌合戦初出場決定など、大きな“成長”を遂げた。EIK…",
+        "groups": [
+          "EBiDAN",
           "ONE N' ONLY"
         ],
         "statuses": [
@@ -131,41 +219,67 @@
         ],
         "memberMatches": [
           {
-            "name": "HAYATO",
+            "name": "EIKU",
             "group": "ONE N' ONLY",
-            "status": "active"
-          },
-          {
-            "name": "FUMIYA",
-            "group": "BUDDiiS",
             "status": "active"
           }
         ]
       },
       {
-        "id": "f5b33b835c0ed809",
-        "title": "SixTONES、ジェシー主演ドラマ『ハボウの轍』主題歌「バディーズ」配信スタート！『FNS歌謡祭』第2夜でサプライズ初披露",
+        "id": "dde1c545f519c8cb",
+        "title": "紅白初出し情報を生放送中に解禁！『Venue101 紅白SPECIAL』＝LOVE・EBiDAN・乃木坂46が大ヒット曲＆冬のラブソングを届けるライブ",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000934804/",
-        "publishedAt": "2026-12-10T00:33:27.000Z",
-        "summary": "SixTONESが、12月10日に新曲「バディーズ」を配信リリースした。 ■『FNS歌謡祭』で主題歌決定...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000935727/",
+        "publishedAt": "2026-12-10T10:35:09.000Z",
+        "summary": "12月12日にNHK総合にて『Venue101 紅白SPECIAL』は放送。この番組では『第77回 NHK紅白歌合戦...",
         "groups": [
-          "BUDDiiS"
+          "EBiDAN"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "808a97e58355a720",
-        "title": "SixTONES、ジェシー主演ドラマ『ハボウの轍 公安調査官・ テロを防ぐ公務員』主題歌の新曲「バディーズ」配信開始",
-        "sourceName": "BARKS",
-        "sourceUrl": "https://www.barks.jp/feed/",
-        "articleUrl": "https://barks.jp/news/1109454",
-        "publishedAt": "2026-12-09T15:49:50.000Z",
-        "summary": "SixTONESの新曲「バディーズ」 が、12月10日(木)0時に音源配信スタートした。 「バディーズ」は、12月9日(水)にフジテレビ系『FNS歌謡祭 第二夜』で2027年1月期ジェシー主演ドラマ『ハボウの轍 公安調査官・ テロを防ぐ公務員』の主題歌であることが解禁され、サプライズ初歌唱が話題 となった。 なお、2027年1月27日(水)に発売となるニュー",
+        "id": "2a6ed2dc59347eac",
+        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12158/",
+        "publishedAt": "2026-12-10T08:30:48.000Z",
+        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
         "groups": [
-          "BUDDiiS"
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-11-14T11:00:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []
@@ -173,15 +287,15 @@
     ],
     "ONE N' ONLY": [
       {
-        "id": "963bbdeae4b0551e",
-        "title": "STARGLOW、不破湊、渡部秀×齋藤璃佑、高尾颯斗（ONE N’ ONLY）＆高尾楓弥（BUDDiiS）『S Cawaii! ME 2027 WINTER』カバーカット一挙公開",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000935077/",
-        "publishedAt": "2026-12-10T02:45:08.000Z",
-        "summary": "『S Cawaii! ME 2027 WINTER』が12月10日に発売。COVERを飾るSTARGLOW、不破湊、BACK COVERを...",
+        "id": "5e3a9ac1188c0944",
+        "title": "ONE N’ ONLYのEIKU「ジムで体重が14キロ増えました」“成長”の１年に肉体も成長",
+        "sourceName": "日刊スポーツ 芸能",
+        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612100001394.html",
+        "publishedAt": "2026-12-10T21:55:00.000Z",
+        "summary": "EBiDANの5人組グループ、ONE N' ONLYが10日、都内で大正製薬「ONE N' ONLY整腸部」発足会に登壇した。今年は初のアリーナツアー開催や、EBiDANでのNHK紅白歌合戦初出場決定など、大きな“成長”を遂げた。EIK…",
         "groups": [
-          "BUDDiiS",
+          "EBiDAN",
           "ONE N' ONLY"
         ],
         "statuses": [
@@ -189,35 +303,89 @@
         ],
         "memberMatches": [
           {
-            "name": "HAYATO",
+            "name": "EIKU",
             "group": "ONE N' ONLY",
-            "status": "active"
-          },
-          {
-            "name": "FUMIYA",
-            "group": "BUDDiiS",
             "status": "active"
           }
         ]
+      }
+    ],
+    "SUPER★DRAGON": [
+      {
+        "id": "c3f45bb177af6e1f",
+        "title": "「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12156/",
+        "publishedAt": "2026-12-10T09:00:41.000Z",
+        "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)豊洲PIT公演のチケットトレードが決定しました。 本日12月10日(木)18:00より開始いたします。 チケットをお持ちでご来場ができなくなってしま […] The post 「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報 first appeare",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
       },
       {
-        "id": "3d817f8281607aeb",
-        "title": "ONE N' ONLY沢村玲、\"クズ男\"役として新ドラマ『やっとお前が地獄に行くとこ見れるね』に出演決定！「ギャップを楽しんでほしい」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000935008/",
-        "publishedAt": "2026-12-09T11:55:12.000Z",
-        "summary": "ONE N’ ONLYの沢村玲が、森香澄主演の日本テレビ系月曜プラチナイト・ドラマDEEP『やっ...",
+        "id": "2a6ed2dc59347eac",
+        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12158/",
+        "publishedAt": "2026-12-10T08:30:48.000Z",
+        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
         "groups": [
-          "ONE N' ONLY"
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "805906d46cdbd3e3",
+        "title": "SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン開催決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12147/",
+        "publishedAt": "2026-12-08T11:30:12.000Z",
+        "summary": "LINE MUSIC再生キャンペーン SUPER★DRAGON Major 2nd Album『STAR』の配信リリースを記念して、アルバムに収録されている「STAR」をたくさん聴いていただいた方へのプレゼントキャンペー […] The post SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "de8308bb53a12375",
+        "title": "SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAYA地下2Fにてメンバー直筆サイン入りパネル展示＆展示パネル抽選プレゼントキャンペーン / STARスペシャルフライヤーの配布が決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12142/",
+        "publishedAt": "2026-12-07T11:00:16.000Z",
+        "summary": "■対象商品 2026年12月9日発売 SUPER★DRAGON Major 2nd Album「STAR」 初回限定盤（CD+Blu-ray） PCCA-06573 ￥9,350 (税込) 通常盤（CD only） PC […] The post SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAY",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8b1b89296cc14952",
+        "title": "SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12139/",
+        "publishedAt": "2026-12-05T23:45:00.000Z",
+        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、腰の負傷の為、本日開催のMajor 2nd Album「STAR」（埼玉県：イオンレイクタウンkaze）に関しまし […] The post SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ first appeared on ",
+        "groups": [
+          "SUPER★DRAGON"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "REI",
-            "group": "ONE N' ONLY",
+            "name": "ジャン海渡",
+            "group": "SUPER★DRAGON",
             "status": "active"
           }
         ]
@@ -225,18 +393,26 @@
     ],
     "超特急": [
       {
-        "id": "a265ece86ef1366b",
-        "title": "Straight Angeli、新曲「何十億分の一の奇跡」が日韓共同制作ドラマ『アクアマン』主題歌に決定",
-        "sourceName": "BARKS",
-        "sourceUrl": "https://www.barks.jp/feed/",
-        "articleUrl": "https://barks.jp/news/1109413",
-        "publishedAt": "2026-12-09T23:00:00.000Z",
-        "summary": "Straight Angeliが、ドラマ『アクアマン』の主題歌に新曲「何十億分の一の奇跡」が決定したことを発表した。本ドラマは、2026年12月25日（金）20時よりFODおよび韓国の動画配信サービスWavve」にて日韓同時配信される。 『アクアマン』は、韓国のWEBマンガプラットフォーム「カカオページ」で連載され、累計約2億回ビューを記録したMcQueen",
+        "id": "651ee360089727c3",
+        "title": "超特急タカシが松尾太陽名義でソロ再始動！初の有観客ワンマンツアーを東京＆大阪で開催",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/music2/701007.html",
+        "publishedAt": "2026-12-10T09:00:09.000Z",
+        "summary": "超特急でバックボーカルを務めるタカシが12月7日、「松尾太陽」名義でソロ活動を再開すると発表した。2027年3月には大阪と東京で全4公演のワンマンライブを開催する。ソロデビュー以来、観客を迎えてライブツアーを行うのは今回が初めてとなる。松尾は2020年9月にミニアルバム ... The post 超特急タカシが松尾太陽名義でソロ再始動！初の有観客ワンマンツア",
         "groups": [
           "超特急"
         ],
-        "statuses": [],
-        "memberMatches": []
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タカシ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
       },
       {
         "id": "eca139ad46d2dd81",
@@ -311,191 +487,6 @@
         ]
       }
     ],
-    "M!LK": [
-      {
-        "id": "e84c43664499abd0",
-        "title": "佐野勇斗主演ドラマ『ディアマミー』に石野真子、松村武、結城萌、吉田芽吹が出演",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2608753.html",
-        "publishedAt": "2026-12-09T21:00:16.000Z",
-        "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』の追加キャストとして、石野真子、松村武、結城萌、吉田芽吹の出演が発表された。 本作は、日本テレビの連続ドラ",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "57c4461aa511b49c",
-        "title": "M!LK塩﨑太智『SASUKE』密着ムービー公開！リベンジの意気込みを語る舞台裏に「サスケファミリーあったかい」「親切でいい空気感」「クリアが楽しみ」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000934962/",
-        "publishedAt": "2026-12-09T11:27:09.000Z",
-        "summary": "M!LKの塩崎太智（「崎」はたつさきが正式表記）が、『SASUKE』公式YouTubeチャンネルの動画に...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "塩﨑太智",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "692168f3a19071f0",
-        "title": "「一番ハート強い」「この人は今年も…」M!LK吉田仁人が“憧れる”同世代の芸能人とは メンバーを代表するリーダーとしての役割に本音も「メンタルが持たない」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261209-5505923/",
-        "publishedAt": "2026-12-09T10:00:00.000Z",
-        "summary": "「ピンク色の服を着た大柄の男が、“M!LKさ～ん! ”って」――。アイドルグループ・M!LKの吉田仁人が3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。都内で行われた『第68回 輝く! 日本レコード大賞』表彰式での出来事を明かした。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "0683cf08d65064c9",
-        "title": "M!LK、USEN年間ランキングで初の2冠! 吉田仁人「ラーメン食べてたら」曽野舜太「薬局行ったら」“街鳴り”を実感",
-        "sourceName": "マイナビニュース 芸能",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-        "articleUrl": "https://news.mynavi.jp/article/20261209-5513896/",
-        "publishedAt": "2026-12-08T15:00:00.000Z",
-        "summary": "「僕もラーメン食べてたら流れてきた」「薬局行ったら流れてきた」――USENが9日に発表した「USEN MUSIC AWARD 2026」で、5人組ダンスボーカルグループのM!LKが「爆裂愛してる」でJ-POP部門、「好きすぎて滅!」でSNS部門の年間1位を獲得。JOYSOUNDの年間ランキングでの3冠に続く快挙となった。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "6aa2d6323d0a51c4",
-        "title": "M!LK、5人そろって『バナナサンド』元日SPに登場! 18連敗中の佐野勇斗は自身のヒット曲でリベンジなるか",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261208-5513323/",
-        "publishedAt": "2026-12-08T12:00:00.000Z",
-        "summary": "5人組ダンスボーカルグループ・M!LKが、2027年1月1日に放送されるTBS系バラエティ番組『バナナサンド 2027元日SP』(17:00～21:15)にメンバー全員で出演することが8日、発表された。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "原因は自分にある。": [
-      {
-        "id": "aecd1d8d683d44fd",
-        "title": "原因は自分にある。新曲「ラブリーズン」のライブ映像公開！1万人を動員したフリーライブでのパフォーマンスを収録",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000934842/",
-        "publishedAt": "2026-12-09T13:00:46.000Z",
-        "summary": "原因は自分にある。（通称：ゲンジブ）が、最新シングル「ラブリーズン」のライブ映像を公開し...",
-        "groups": [
-          "原因は自分にある。"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "5fd62b91e1cfb9d3",
-        "title": "原因は自分にある。新曲「ラブリーズン」ライブ映像公開",
-        "sourceName": "BARKS",
-        "sourceUrl": "https://www.barks.jp/feed/",
-        "articleUrl": "https://barks.jp/news/1109385",
-        "publishedAt": "2026-12-09T13:00:00.000Z",
-        "summary": "原因は自分にある。（以下、ゲンジブ）が、最新シングル「ラブリーズン」のライブ映像を公開した。 本映像は、2026年11月11日に神奈川・横浜赤レンガ倉庫 赤レンガパーク特設会場にて開催されたフリーライブでのパフォーマンスを収めたもの。この日は1万人の観測者（ゲンジブファンの呼称）が会場に集まったが、そんな会場の熱気をダイレクトに感じられる映像になっている。“",
-        "groups": [
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          },
-          {
-            "name": "小泉光咲",
-            "group": "原因は自分にある。",
-            "status": "active"
-          },
-          {
-            "name": "桜木雅哉",
-            "group": "原因は自分にある。",
-            "status": "active"
-          },
-          {
-            "name": "長野凌大",
-            "group": "原因は自分にある。",
-            "status": "active"
-          },
-          {
-            "name": "武藤潤",
-            "group": "原因は自分にある。",
-            "status": "active"
-          },
-          {
-            "name": "杢代和人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          },
-          {
-            "name": "吉澤要人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      }
-    ],
     "ICEx": [
       {
         "id": "7d9c5072e50c9b41",
@@ -547,176 +538,6 @@
             "status": "active"
           }
         ]
-      }
-    ],
-    "SUPER★DRAGON": [
-      {
-        "id": "805906d46cdbd3e3",
-        "title": "SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン開催決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12147/",
-        "publishedAt": "2026-12-08T11:30:12.000Z",
-        "summary": "LINE MUSIC再生キャンペーン SUPER★DRAGON Major 2nd Album『STAR』の配信リリースを記念して、アルバムに収録されている「STAR」をたくさん聴いていただいた方へのプレゼントキャンペー […] The post SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "de8308bb53a12375",
-        "title": "SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAYA地下2Fにてメンバー直筆サイン入りパネル展示＆展示パネル抽選プレゼントキャンペーン / STARスペシャルフライヤーの配布が決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12142/",
-        "publishedAt": "2026-12-07T11:00:16.000Z",
-        "summary": "■対象商品 2026年12月9日発売 SUPER★DRAGON Major 2nd Album「STAR」 初回限定盤（CD+Blu-ray） PCCA-06573 ￥9,350 (税込) 通常盤（CD only） PC […] The post SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAY",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "8b1b89296cc14952",
-        "title": "SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12139/",
-        "publishedAt": "2026-12-05T23:45:00.000Z",
-        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、腰の負傷の為、本日開催のMajor 2nd Album「STAR」（埼玉県：イオンレイクタウンkaze）に関しまし […] The post SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ first appeared on ",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "ジャン海渡",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "3d34f374d5b504d0",
-        "title": "SUPER★DRAGON池田彪馬 欠席・ジャン海渡 パフォーマンス制限についてのお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12133/",
-        "publishedAt": "2026-12-05T00:11:50.000Z",
-        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーの池田彪馬ですが、体調不良の為、本日開催のMajor 2nd Album「STAR」（埼玉県：エミテラス所沢）に関しましては、欠席させ […] The post SUPER★DRAGON池田彪馬 欠席・ジャン海渡 パフォーマンス制限についてのお知らせ first appe",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "ジャン海渡",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "池田彪馬",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "1569949934da98e5",
-        "title": "SUPER★DRAGON 年忘れオンライン特典会2026年12月20日(日) AREA SD会員限定で開催！[12/04更新]",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12104/",
-        "publishedAt": "2026-12-04T03:00:29.000Z",
-        "summary": "SUPER★DRAGON OFFICIAL FANCLUB「AREA SD」会員様を対象に、ポニーキャニオンショッピングクラブにてキャンペーン期間内に2026年12月9日発売のMajor 2nd Album「STAR」対 […] The post SUPER★DRAGON 年忘れオンライン特典会2026年12月20日(日) AREA SD会員限定で開催！[1",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "EBiDAN": [
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-11-14T11:00:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "8c1bb579c42e7230",
-        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11974/",
-        "publishedAt": "2026-11-12T07:00:06.000Z",
-        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "db4ee1640310da06",
-        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11961/",
-        "publishedAt": "2026-11-09T01:00:20.000Z",
-        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2d9e4e423771c6b6",
-        "title": "EBiDAN オンラインくじ vol.2発売決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11856/",
-        "publishedAt": "2026-10-23T07:00:16.000Z",
-        "summary": "「EBiDAN museum 2026」の大盛況を記念し、10月26日(月)13:00より「EBiDAN オンラインくじ vol.2」の販売が決定しました！ グループ別のくじとなり、それぞれ全5等級のいずれかの景品が必ず […] The post EBiDAN オンラインくじ vol.2発売決定！ first appeared on SUPER★DRAGON",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "Sakurashimeji": [
