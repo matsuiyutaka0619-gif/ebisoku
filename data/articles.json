@@ -1,100 +1,127 @@
 {
-  "updatedAt": "2026-12-10T22:40:26.142Z",
+  "updatedAt": "2026-12-11T15:03:40.154Z",
   "articles": [
     {
-      "id": "5cd022a616fb39f4",
-      "title": "M！LK青担当の塩﨑太智「青の洞窟 SHIBUYA」点灯式に登壇「青を見ると安心する」",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612100001603.html",
-      "publishedAt": "2026-12-10T21:55:00.000Z",
-      "summary": "M！LKの塩﨑太智（26）が10日、東京・渋谷の代々木公園ケヤキ並木で「青の洞窟 SHIBUYA」の点灯式に登壇した。 ボタンを押して50万球の青色イルミネーションが一斉に点灯すると「おおー！きれい！ すごいですね。幻想的ですね」と大興…",
+      "id": "7ee014b93891b7f6",
+      "title": "M!LK吉田仁人主演ドラマ『溺愛』第8話に、吉田演じる真白の兄・悠斗役で草川拓弥がゲスト出演！場面写真＆あらすじ公開",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000936300/",
+      "publishedAt": "2026-12-11T14:30:11.000Z",
+      "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～ 実は、最強ヒーロー ～』の第8話（12月18日放...",
       "groups": [
-        "M!LK"
+        "M!LK",
+        "超特急"
       ],
       "statuses": [
         "active"
       ],
       "memberMatches": [
         {
-          "name": "塩﨑太智",
-          "group": "M!LK",
+          "name": "タクヤ",
+          "group": "超特急",
           "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "5e3a9ac1188c0944",
-      "title": "ONE N’ ONLYのEIKU「ジムで体重が14キロ増えました」“成長”の１年に肉体も成長",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612100001394.html",
-      "publishedAt": "2026-12-10T21:55:00.000Z",
-      "summary": "EBiDANの5人組グループ、ONE N' ONLYが10日、都内で大正製薬「ONE N' ONLY整腸部」発足会に登壇した。今年は初のアリーナツアー開催や、EBiDANでのNHK紅白歌合戦初出場決定など、大きな“成長”を遂げた。EIK…",
-      "groups": [
-        "EBiDAN",
-        "ONE N' ONLY"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "EIKU",
-          "group": "ONE N' ONLY",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "e5a4d254238ca5fc",
-      "title": "『発表！今年イチバン聴いた歌 2026』第1弾出演者解禁！大森元貴、ちゃんみな、Ado、HANA、M!LK、＝LOVE、セカオワ、Number_iら18組",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000935554/",
-      "publishedAt": "2026-12-10T15:00:07.000Z",
-      "summary": "2026年を締めくくる日テレ系音楽の祭典『発表！今年イチバン聴いた歌 ～年間ミュージックアワ...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "dde1c545f519c8cb",
-      "title": "紅白初出し情報を生放送中に解禁！『Venue101 紅白SPECIAL』＝LOVE・EBiDAN・乃木坂46が大ヒット曲＆冬のラブソングを届けるライブ",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000935727/",
-      "publishedAt": "2026-12-10T10:35:09.000Z",
-      "summary": "12月12日にNHK総合にて『Venue101 紅白SPECIAL』は放送。この番組では『第77回 NHK紅白歌合戦...",
-      "groups": [
-        "EBiDAN"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "35de576a7dd59fe6",
-      "title": "夫にこっそりキスされる妻の“反応”に疑問を抱いたM!LK吉田仁人 リスナーから寄せられた“夫婦間の愛情表現”に持論「なんで? なんで喜ばないの…?」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261210-5512656/",
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "summary": "「なんで愛情表現をしないんだろうね。日本の夫婦の奥ゆかしさなのか……」――。アイドルグループ・M!LKの吉田仁人が3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。リスナーたちの夫婦関係に首をひねった。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
+        },
         {
           "name": "吉田仁人",
           "group": "M!LK",
           "status": "active"
         }
       ]
+    },
+    {
+      "id": "a5f4561833edb3e5",
+      "title": "M!LK、TBS・日テレに続きフジでも冠番組 念願の王道総合バラエティで本格コントに挑戦 佐野勇斗「今できる全力を」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261211-5530662/",
+      "publishedAt": "2026-12-11T10:00:00.000Z",
+      "summary": "「小さい頃からよくテレビで見ていた内容をテレビでできることがまずうれしい」――TBS、日本テレビに続き、M!LKがフジテレビでも冠バラエティ特番『M!LKしようぜ!』(30日23:00～24:00)を放送することが決定。5人が幼い頃から憧れてきた王道の総合バラエティで、テレビ初の本格コントにも挑戦する。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "a4a6c928f5836c6e",
+      "title": "M!LK山中柔太朗の編集者ルック！知的で端正なネイビージャケット×スラックス姿に「雰囲気違ってかっこいい」「お顔もポーズもかわいい」「ビジュよすぎて顔ズームした」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000936402/",
+      "publishedAt": "2026-12-11T09:25:51.000Z",
+      "summary": "M!LKの山中柔太朗が主演を務める、2027年1月期カンテレ・フジテレビ系ドラマ『週刊連載Fの大罪...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "f79f076b95cb2cd3",
+      "title": "SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12163/",
+      "publishedAt": "2026-12-11T09:00:57.000Z",
+      "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)追加公演にて+KIRARIブースの実施が決定いたしました！ ▼+KIRARIブース実施内容 ★12ヶ月プラン限定来場者プレゼント 「SUPER★DR […] The post SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！ first ",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "5d86e7e5a79540be",
+      "title": "CUTIE STREET、しなこ、TAGRIGHT、VIBY、龍宮城ら『TGCしずおか2027』出演決定！小泉光咲＆もーりーしゅーとも登場！",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/fashion2/701288.html",
+      "publishedAt": "2026-12-11T09:00:17.000Z",
+      "summary": "2027年1月9日、ツインメッセ静岡 北館大展示場にて開催される『SDGs推進 TGC しずおか 2027 by TOKYO GIRLS COLLECTION』の追加出演者が発表された。今回、メインアーティストとして、第77回NHK紅白歌合戦への初出場を控えるCUTIE ... The post CUTIE STREET、しなこ、TAGRIGHT、VIBY、",
+      "groups": [
+        "原因は自分にある。"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "小泉光咲",
+          "group": "原因は自分にある。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bb80ddc745206001",
+      "title": "M!LK5人揃って王子様サンタに変身！新ビジュアルに「可愛さとカッコよさが溢れてる」「ビジュよすぎ」「こんなサンタさんに会いたい」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000936291/",
+      "publishedAt": "2026-12-11T08:59:58.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKが12月10日、公式Xを更新。同11日から開催されるイルミネー...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
     },
     {
       "id": "c3f45bb177af6e1f",
@@ -146,64 +173,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "322b6111665e3cf4",
-      "title": "M!LK5人、黒スーツ姿で“座っていても”伝わるスタイルの良さ！畳の上で身を寄せ合い笑う姿も「いろんな国の王子様が集まったみたい」「仲良しニコニコM!LKホント癒される」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000935561/",
-      "publishedAt": "2026-12-10T07:02:42.000Z",
-      "summary": "『GQ JAPAN』の公式Instagramが更新され、「GQ MEN OF THE YEAR 2026」でブレイクスルー・ポッ...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "6506c15cb19184bb",
-      "title": "M!LK塩﨑太智が野呂佳代（163cm）と並び「身長差メロすぎ」「スタイル良すぎ」の声！“豪華客船”でミッキーマウスと腕組み「ミッキーより背が高い」「だいちゃんこの上なく嬉しそう」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000935436/",
-      "publishedAt": "2026-12-10T05:56:48.000Z",
-      "summary": "ディズニーの公式Instagramが更新され、M!LKの塩崎太智（崎は、たつさきが正式表記）と野呂佳...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "塩﨑太智",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "a34d9949005a5717",
-      "title": "M!LK山中柔太朗の“超接近”ショットにファン悶絶！重ねた手にあごをのせて色気たっぷりに流し目、向かい合って食事をしているかのような姿も「美しすぎる」「デートした思い出がないのに蘇る」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000935385/",
-      "publishedAt": "2026-12-10T04:48:51.000Z",
-      "summary": "M!LKの山中柔太朗が特別増刊の表紙を飾る『東京カレンダー』2027年1月号の撮影カットが、同誌...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "0683cf08d65064c9",
@@ -2091,28 +2060,6 @@
       "memberMatches": [
         {
           "name": "ジャン海渡",
-          "group": "SUPER★DRAGON",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "05b9cd886105e321",
-      "title": "SUPER★DRAGON 田中洸希 イベント欠席のお知らせ",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11458/",
-      "publishedAt": "2026-07-25T23:29:07.000Z",
-      "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーの田中洸希ですが、体調不良の為、本日開催のMajor 6th Single「Call Me Asap / NUMBER」（愛知県・Li […] The post SUPER★DRAGON 田中洸希 イベント欠席のお知らせ first appeared on SUPER★DR",
-      "groups": [
-        "SUPER★DRAGON"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "田中洸希",
           "group": "SUPER★DRAGON",
           "status": "active"
         }
