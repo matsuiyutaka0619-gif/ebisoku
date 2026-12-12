@@ -1,6 +1,135 @@
 {
-  "updatedAt": "2026-12-11T15:03:40.154Z",
+  "updatedAt": "2026-12-12T09:32:53.523Z",
   "articles": [
+    {
+      "id": "d6398901836e7f21",
+      "title": "ICEx、2027年3月に結成4周年記念コンサート開催。「ニコニコニコイチ」先行配信決定も",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1109892",
+      "publishedAt": "2026-12-12T08:30:00.000Z",
+      "summary": "ICExが、結成4周年を迎える2027年3月31日（水）に、東京・Kanadevia Hallにて記念コンサート＜ICEx 4th Anniversary Concert 2027 “FUN FUN COOLer”＞を開催することを発表した。 また、2027年1月20日（水）発売の8thシングル「ニコニコニコイチ」の先行配信が、2026年12月18日（金）よ",
+      "groups": [
+        "ICEx"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "志賀李玖",
+          "group": "ICEx",
+          "status": "active"
+        },
+        {
+          "name": "中村旺太郎",
+          "group": "ICEx",
+          "status": "active"
+        },
+        {
+          "name": "阿久根温世",
+          "group": "ICEx",
+          "status": "active"
+        },
+        {
+          "name": "千田波空斗",
+          "group": "ICEx",
+          "status": "active"
+        },
+        {
+          "name": "筒井俊旭",
+          "group": "ICEx",
+          "status": "active"
+        },
+        {
+          "name": "山本龍人",
+          "group": "ICEx",
+          "status": "active"
+        },
+        {
+          "name": "竹野世梛",
+          "group": "ICEx",
+          "status": "active"
+        },
+        {
+          "name": "八神遼介",
+          "group": "ICEx",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "fd844910f7eca2e6",
+      "title": "『Venue101』紅白SPに＝LOVE、EBiDAN、乃木坂46が登場 生放送中に1組が紅白“初出し情報”解禁",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2612097.html",
+      "publishedAt": "2026-12-12T05:36:39.000Z",
+      "summary": "音楽番組『Venue101』（NHK総合）の特別版『Venue101 紅白SPECIAL』が、本日12月12日23時より放送される。 番組では、11月13日に行われた『第77回NHK紅白歌合戦』の出場歌手発表会見に登",
+      "groups": [
+        "EBiDAN"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "bb33cb368cccc5b0",
+      "title": "山中柔太朗主演『週刊連載Fの大罪』初回放送日は2027年1月6日 主題歌はThis is LAST新曲",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2612004.html",
+      "publishedAt": "2026-12-12T02:00:25.000Z",
+      "summary": "山中柔太朗が初めて単独主演を務める水ドラ★イレブン『週刊連載Fの大罪』（カンテレ・フジテレビ系）の初回放送日が2027年1月6日に決定し、あわせてポスタービジュアルが公開された。 本作は、漫画家になる夢を諦めた編集者",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "7c5271d901df34ea",
+      "title": "M!LK山中柔太朗主演ドラマ『週刊連載Fの大罪』ポスタービジュアル解禁！主題歌はThis is LASTが担当",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000936385/",
+      "publishedAt": "2026-12-12T02:00:11.000Z",
+      "summary": "M!LKの山中柔太朗が初単独主演を務める水ドラ★イレブン『週刊連載Fの大罪』の初回放送日が、20...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "5e13cb30e9edb6f9",
+      "title": "M!LKの『紅白歌合戦』初出場衣装を振り返り！「イイじゃん」通常衣装をきらびやかにアップデートした衣装やコラボステージでの和装姿などを紹介",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000936613/",
+      "publishedAt": "2026-12-12T00:45:43.000Z",
+      "summary": "2025年の『第76回NHK紅白歌合戦』で初出場を果たしたM!LK。ヒット曲「イイじゃん」を披露した...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
     {
       "id": "7ee014b93891b7f6",
       "title": "M!LK吉田仁人主演ドラマ『溺愛』第8話に、吉田演じる真白の兄・悠斗役で草川拓弥がゲスト出演！場面写真＆あらすじ公開",
@@ -52,28 +181,6 @@
       ]
     },
     {
-      "id": "a4a6c928f5836c6e",
-      "title": "M!LK山中柔太朗の編集者ルック！知的で端正なネイビージャケット×スラックス姿に「雰囲気違ってかっこいい」「お顔もポーズもかわいい」「ビジュよすぎて顔ズームした」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000936402/",
-      "publishedAt": "2026-12-11T09:25:51.000Z",
-      "summary": "M!LKの山中柔太朗が主演を務める、2027年1月期カンテレ・フジテレビ系ドラマ『週刊連載Fの大罪...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "f79f076b95cb2cd3",
       "title": "SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！",
       "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -108,20 +215,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "bb80ddc745206001",
-      "title": "M!LK5人揃って王子様サンタに変身！新ビジュアルに「可愛さとカッコよさが溢れてる」「ビジュよすぎ」「こんなサンタさんに会いたい」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000936291/",
-      "publishedAt": "2026-12-11T08:59:58.000Z",
-      "summary": "5人組ダンスボーカルグループ・M!LKが12月10日、公式Xを更新。同11日から開催されるイルミネー...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "c3f45bb177af6e1f",
