@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-12T09:32:53.524Z",
+  "updatedAt": "2026-12-13T04:24:15.850Z",
   "totals": {
-    "all": 128,
+    "all": 122,
     "today": 5,
-    "week": 20
+    "week": 13
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 9
+      "count": 5
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 6
+      "count": 5
     },
     {
       "name": "EBiDAN",
@@ -20,86 +20,62 @@
     },
     {
       "name": "ICEx",
-      "count": 2
-    },
-    {
-      "name": "超特急",
-      "count": 2
+      "count": 1
     },
     {
       "name": "原因は自分にある。",
+      "count": 1
+    },
+    {
+      "name": "超特急",
       "count": 1
     }
   ],
   "memberRanking": [
     {
-      "name": "吉田仁人",
-      "count": 2
-    },
-    {
-      "name": "佐野勇斗",
-      "count": 2
-    },
-    {
-      "name": "山中柔太朗",
-      "count": 2
-    },
-    {
-      "name": "山本龍人",
-      "count": 2
-    },
-    {
       "name": "曽野舜太",
       "count": 2
     },
     {
-      "name": "ジャン海渡",
+      "name": "吉田仁人",
       "count": 1
     },
     {
-      "name": "タカシ",
+      "name": "佐野勇斗",
       "count": 1
     },
     {
-      "name": "タクヤ",
+      "name": "小泉光咲",
       "count": 1
     },
     {
-      "name": "阿久根温世",
-      "count": 1
-    },
-    {
-      "name": "志賀李玖",
+      "name": "八神遼介",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 6
+      "count": 5
     },
     {
-      "name": "THE FIRST TIMES",
-      "count": 3
-    },
-    {
-      "name": "マイナビニュース 芸能",
-      "count": 3
-    },
-    {
-      "name": "WWSチャンネル",
-      "count": 2
-    },
-    {
-      "name": "マイナビニュース テレビ",
-      "count": 2
-    },
-    {
-      "name": "BARKS",
+      "name": "Edge Line",
       "count": 1
     },
     {
-      "name": "マイナビニュース エンタメ",
+      "name": "THE FIRST TIMES",
+      "count": 1
+    },
+    {
+      "name": "WWSチャンネル",
+      "count": 1
+    },
+    {
+      "name": "マイナビニュース テレビ",
+      "count": 1
+    },
+    {
+      "name": "マイナビニュース 芸能",
       "count": 1
     },
     {
@@ -109,76 +85,213 @@
     {
       "name": "リアルサウンド 音楽",
       "count": 1
+    },
+    {
+      "name": "日刊スポーツ 芸能",
+      "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
-    "ICEx": [
+    "M!LK": [
       {
-        "id": "d6398901836e7f21",
-        "title": "ICEx、2027年3月に結成4周年記念コンサート開催。「ニコニコニコイチ」先行配信決定も",
-        "sourceName": "BARKS",
-        "sourceUrl": "https://www.barks.jp/feed/",
-        "articleUrl": "https://barks.jp/news/1109892",
-        "publishedAt": "2026-12-12T08:30:00.000Z",
-        "summary": "ICExが、結成4周年を迎える2027年3月31日（水）に、東京・Kanadevia Hallにて記念コンサート＜ICEx 4th Anniversary Concert 2027 “FUN FUN COOLer”＞を開催することを発表した。 また、2027年1月20日（水）発売の8thシングル「ニコニコニコイチ」の先行配信が、2026年12月18日（金）よ",
+        "id": "a1e060439a5a6ad8",
+        "title": "M！LK曽野舜太、母＆妹との買い物で支払うはめになった“驚きの額”を告白「俺？…みたいな」",
+        "sourceName": "日刊スポーツ 芸能",
+        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612130000427.html",
+        "publishedAt": "2026-12-13T03:38:48.000Z",
+        "summary": "M！LK曽野舜太（24）が12日に放送されたフジテレビ系「有吉弘行のスキマ芸能ニュースアワード！」（午後9時）に出演。家族4人でジュエリー店に買い物に行ったとき、会計時に母と妹が姿を突然消し、予想外の出費をしいられた“事件”についてあら…",
         "groups": [
-          "ICEx"
+          "M!LK"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "志賀李玖",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "中村旺太郎",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "阿久根温世",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "千田波空斗",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "筒井俊旭",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "山本龍人",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "竹野世梛",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "八神遼介",
-            "group": "ICEx",
+            "name": "曽野舜太",
+            "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "7d9c5072e50c9b41",
-        "title": "一人暮らしの家を追い出され、紹介された家賃3万円の高級マンションは“心霊物件”… ICEx山本龍人&小方蒼介、ドラマ『ノイジールームメイト』でW主演",
+        "id": "954a406d54ac41ef",
+        "title": "M!LK5人のおしゃれでかわいい“チェックコーデ”ショット！彼氏感漂うカジュアルな装いから王子様風の衣装まで厳選",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000932983/",
+        "publishedAt": "2026-12-13T01:00:34.000Z",
+        "summary": "色や柄の大きさ、アイテムによってガラリと印象が変わるチェック柄。M!LKのメンバーも、持ち前...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1440a295cd42595b",
+        "title": "M!LK、嵐、Snow Man、Number_iら5組6曲がトップ20に 2026年の年間チャートに見る多様なヒットの形",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2610735.html",
+        "publishedAt": "2026-12-12T20:50:26.000Z",
+        "summary": "2026年の年間Billboard JAPAN総合ソングチャートでは、トップ20に男性グループ5組の計6曲がランクイン。M!LK、EBiDAN、嵐、Snow Man、Number_iのチャートアクションから、それぞれのヒットの形を紐解く。",
+        "groups": [
+          "EBiDAN",
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "a5f4561833edb3e5",
+        "title": "M!LK、TBS・日テレに続きフジでも冠番組 念願の王道総合バラエティで本格コントに挑戦 佐野勇斗「今できる全力を」",
         "sourceName": "マイナビニュース テレビ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261208-5512842/",
-        "publishedAt": "2026-12-08T12:00:00.000Z",
-        "summary": "8人組ダンスボーカルグループ・ICEx(アイス)の山本龍人と俳優の小方蒼介が、2027年1月24日スタートのABCテレビのドラマ『ノイジールームメイト』(毎週日曜24:10～ ※関西ローカル)でW主演を務めることが8日、明らかになった。",
+        "articleUrl": "https://news.mynavi.jp/article/20261211-5530662/",
+        "publishedAt": "2026-12-11T10:00:00.000Z",
+        "summary": "「小さい頃からよくテレビで見ていた内容をテレビでできることがまずうれしい」――TBS、日本テレビに続き、M!LKがフジテレビでも冠バラエティ特番『M!LKしようぜ!』(30日23:00～24:00)を放送することが決定。5人が幼い頃から憧れてきた王道の総合バラエティで、テレビ初の本格コントにも挑戦する。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "0683cf08d65064c9",
+        "title": "M!LK、USEN年間ランキングで初の2冠! 吉田仁人「ラーメン食べてたら」曽野舜太「薬局行ったら」“街鳴り”を実感",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261209-5513896/",
+        "publishedAt": "2026-12-08T15:00:00.000Z",
+        "summary": "「僕もラーメン食べてたら流れてきた」「薬局行ったら流れてきた」――USENが9日に発表した「USEN MUSIC AWARD 2026」で、5人組ダンスボーカルグループのM!LKが「爆裂愛してる」でJ-POP部門、「好きすぎて滅!」でSNS部門の年間1位を獲得。JOYSOUNDの年間ランキングでの3冠に続く快挙となった。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "超特急": [
+      {
+        "id": "fbe312c5902edb95",
+        "title": "『稜海しました！超特急QR』2回目の公開収録公式レポート！「むせび泣きオーケストラ」？",
+        "sourceName": "Edge Line",
+        "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+        "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209865",
+        "publishedAt": "2026-12-13T03:23:11.000Z",
+        "summary": "ラジオ番組『稜海しました！超特急QR』（文化放送）放送2周年を記念したイベント「『稜海しました！超特急QR』がなんだかんだの放送2周年を記念して公開録音をニッショーホールで開催します。というタイトル」が12月12日に東...",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b10e6e13c2be4a04",
+        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/11/95036/",
+        "publishedAt": "2026-11-15T03:00:00.000Z",
+        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "c9f5c5a6ee0ff870",
+        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/10/94062/",
+        "publishedAt": "2026-10-26T03:00:00.000Z",
+        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "アロハ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "ICEx": [
+      {
+        "id": "302f6ff4630ffc0e",
+        "title": "ICEx 八神遼介＆SEVENIC 原田旺慈、連ドラ初主演 『睨めば恋』でW主演に",
+        "sourceName": "リアルサウンド 映画部",
+        "sourceUrl": "https://realsound.jp/movie/feed",
+        "articleUrl": "https://realsound.jp/movie/2026/12/post-2612282.html",
+        "publishedAt": "2026-12-13T03:00:38.000Z",
+        "summary": "2027年1月23日よりABCテレビ（関西ローカル）で放送される連続ドラマ『睨めば恋』のW主演を八神遼介（ICEx）と原田旺慈（SEVENIC）が務めることが決定した。 本作は、2013年に第1巻が出版され、全4巻で",
         "groups": [
           "ICEx"
         ],
@@ -187,7 +300,7 @@
         ],
         "memberMatches": [
           {
-            "name": "山本龍人",
+            "name": "八神遼介",
             "group": "ICEx",
             "status": "active"
           }
@@ -225,15 +338,16 @@
     ],
     "EBiDAN": [
       {
-        "id": "fd844910f7eca2e6",
-        "title": "『Venue101』紅白SPに＝LOVE、EBiDAN、乃木坂46が登場 生放送中に1組が紅白“初出し情報”解禁",
+        "id": "1440a295cd42595b",
+        "title": "M!LK、嵐、Snow Man、Number_iら5組6曲がトップ20に 2026年の年間チャートに見る多様なヒットの形",
         "sourceName": "リアルサウンド 音楽",
         "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2612097.html",
-        "publishedAt": "2026-12-12T05:36:39.000Z",
-        "summary": "音楽番組『Venue101』（NHK総合）の特別版『Venue101 紅白SPECIAL』が、本日12月12日23時より放送される。 番組では、11月13日に行われた『第77回NHK紅白歌合戦』の出場歌手発表会見に登",
+        "articleUrl": "https://realsound.jp/2026/12/post-2610735.html",
+        "publishedAt": "2026-12-12T20:50:26.000Z",
+        "summary": "2026年の年間Billboard JAPAN総合ソングチャートでは、トップ20に男性グループ5組の計6曲がランクイン。M!LK、EBiDAN、嵐、Snow Man、Number_iのチャートアクションから、それぞれのヒットの形を紐解く。",
         "groups": [
-          "EBiDAN"
+          "EBiDAN",
+          "M!LK"
         ],
         "statuses": [],
         "memberMatches": []
@@ -294,218 +408,6 @@
         "groups": [
           "EBiDAN",
           "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "M!LK": [
-      {
-        "id": "bb33cb368cccc5b0",
-        "title": "山中柔太朗主演『週刊連載Fの大罪』初回放送日は2027年1月6日 主題歌はThis is LAST新曲",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2612004.html",
-        "publishedAt": "2026-12-12T02:00:25.000Z",
-        "summary": "山中柔太朗が初めて単独主演を務める水ドラ★イレブン『週刊連載Fの大罪』（カンテレ・フジテレビ系）の初回放送日が2027年1月6日に決定し、あわせてポスタービジュアルが公開された。 本作は、漫画家になる夢を諦めた編集者",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "7c5271d901df34ea",
-        "title": "M!LK山中柔太朗主演ドラマ『週刊連載Fの大罪』ポスタービジュアル解禁！主題歌はThis is LASTが担当",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000936385/",
-        "publishedAt": "2026-12-12T02:00:11.000Z",
-        "summary": "M!LKの山中柔太朗が初単独主演を務める水ドラ★イレブン『週刊連載Fの大罪』の初回放送日が、20...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "5e13cb30e9edb6f9",
-        "title": "M!LKの『紅白歌合戦』初出場衣装を振り返り！「イイじゃん」通常衣装をきらびやかにアップデートした衣装やコラボステージでの和装姿などを紹介",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000936613/",
-        "publishedAt": "2026-12-12T00:45:43.000Z",
-        "summary": "2025年の『第76回NHK紅白歌合戦』で初出場を果たしたM!LK。ヒット曲「イイじゃん」を披露した...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "7ee014b93891b7f6",
-        "title": "M!LK吉田仁人主演ドラマ『溺愛』第8話に、吉田演じる真白の兄・悠斗役で草川拓弥がゲスト出演！場面写真＆あらすじ公開",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000936300/",
-        "publishedAt": "2026-12-11T14:30:11.000Z",
-        "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～ 実は、最強ヒーロー ～』の第8話（12月18日放...",
-        "groups": [
-          "M!LK",
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "a5f4561833edb3e5",
-        "title": "M!LK、TBS・日テレに続きフジでも冠番組 念願の王道総合バラエティで本格コントに挑戦 佐野勇斗「今できる全力を」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261211-5530662/",
-        "publishedAt": "2026-12-11T10:00:00.000Z",
-        "summary": "「小さい頃からよくテレビで見ていた内容をテレビでできることがまずうれしい」――TBS、日本テレビに続き、M!LKがフジテレビでも冠バラエティ特番『M!LKしようぜ!』(30日23:00～24:00)を放送することが決定。5人が幼い頃から憧れてきた王道の総合バラエティで、テレビ初の本格コントにも挑戦する。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "超特急": [
-      {
-        "id": "7ee014b93891b7f6",
-        "title": "M!LK吉田仁人主演ドラマ『溺愛』第8話に、吉田演じる真白の兄・悠斗役で草川拓弥がゲスト出演！場面写真＆あらすじ公開",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000936300/",
-        "publishedAt": "2026-12-11T14:30:11.000Z",
-        "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～ 実は、最強ヒーロー ～』の第8話（12月18日放...",
-        "groups": [
-          "M!LK",
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "651ee360089727c3",
-        "title": "超特急タカシが松尾太陽名義でソロ再始動！初の有観客ワンマンツアーを東京＆大阪で開催",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/701007.html",
-        "publishedAt": "2026-12-10T09:00:09.000Z",
-        "summary": "超特急でバックボーカルを務めるタカシが12月7日、「松尾太陽」名義でソロ活動を再開すると発表した。2027年3月には大阪と東京で全4公演のワンマンライブを開催する。ソロデビュー以来、観客を迎えてライブツアーを行うのは今回が初めてとなる。松尾は2020年9月にミニアルバム ... The post 超特急タカシが松尾太陽名義でソロ再始動！初の有観客ワンマンツア",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タカシ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
         ],
         "statuses": [],
         "memberMatches": []

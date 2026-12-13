@@ -1,14 +1,50 @@
 {
-  "updatedAt": "2026-12-12T09:32:53.523Z",
+  "updatedAt": "2026-12-13T04:24:15.848Z",
   "articles": [
     {
-      "id": "d6398901836e7f21",
-      "title": "ICEx、2027年3月に結成4周年記念コンサート開催。「ニコニコニコイチ」先行配信決定も",
-      "sourceName": "BARKS",
-      "sourceUrl": "https://www.barks.jp/feed/",
-      "articleUrl": "https://barks.jp/news/1109892",
-      "publishedAt": "2026-12-12T08:30:00.000Z",
-      "summary": "ICExが、結成4周年を迎える2027年3月31日（水）に、東京・Kanadevia Hallにて記念コンサート＜ICEx 4th Anniversary Concert 2027 “FUN FUN COOLer”＞を開催することを発表した。 また、2027年1月20日（水）発売の8thシングル「ニコニコニコイチ」の先行配信が、2026年12月18日（金）よ",
+      "id": "a1e060439a5a6ad8",
+      "title": "M！LK曽野舜太、母＆妹との買い物で支払うはめになった“驚きの額”を告白「俺？…みたいな」",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612130000427.html",
+      "publishedAt": "2026-12-13T03:38:48.000Z",
+      "summary": "M！LK曽野舜太（24）が12日に放送されたフジテレビ系「有吉弘行のスキマ芸能ニュースアワード！」（午後9時）に出演。家族4人でジュエリー店に買い物に行ったとき、会計時に母と妹が姿を突然消し、予想外の出費をしいられた“事件”についてあら…",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "fbe312c5902edb95",
+      "title": "『稜海しました！超特急QR』2回目の公開収録公式レポート！「むせび泣きオーケストラ」？",
+      "sourceName": "Edge Line",
+      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+      "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209865",
+      "publishedAt": "2026-12-13T03:23:11.000Z",
+      "summary": "ラジオ番組『稜海しました！超特急QR』（文化放送）放送2周年を記念したイベント「『稜海しました！超特急QR』がなんだかんだの放送2周年を記念して公開録音をニッショーホールで開催します。というタイトル」が12月12日に東...",
+      "groups": [
+        "超特急"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "302f6ff4630ffc0e",
+      "title": "ICEx 八神遼介＆SEVENIC 原田旺慈、連ドラ初主演 『睨めば恋』でW主演に",
+      "sourceName": "リアルサウンド 映画部",
+      "sourceUrl": "https://realsound.jp/movie/feed",
+      "articleUrl": "https://realsound.jp/movie/2026/12/post-2612282.html",
+      "publishedAt": "2026-12-13T03:00:38.000Z",
+      "summary": "2027年1月23日よりABCテレビ（関西ローカル）で放送される連続ドラマ『睨めば恋』のW主演を八神遼介（ICEx）と原田旺慈（SEVENIC）が務めることが決定した。 本作は、2013年に第1巻が出版され、全4巻で",
       "groups": [
         "ICEx"
       ],
@@ -17,41 +53,6 @@
       ],
       "memberMatches": [
         {
-          "name": "志賀李玖",
-          "group": "ICEx",
-          "status": "active"
-        },
-        {
-          "name": "中村旺太郎",
-          "group": "ICEx",
-          "status": "active"
-        },
-        {
-          "name": "阿久根温世",
-          "group": "ICEx",
-          "status": "active"
-        },
-        {
-          "name": "千田波空斗",
-          "group": "ICEx",
-          "status": "active"
-        },
-        {
-          "name": "筒井俊旭",
-          "group": "ICEx",
-          "status": "active"
-        },
-        {
-          "name": "山本龍人",
-          "group": "ICEx",
-          "status": "active"
-        },
-        {
-          "name": "竹野世梛",
-          "group": "ICEx",
-          "status": "active"
-        },
-        {
           "name": "八神遼介",
           "group": "ICEx",
           "status": "active"
@@ -59,110 +60,39 @@
       ]
     },
     {
-      "id": "fd844910f7eca2e6",
-      "title": "『Venue101』紅白SPに＝LOVE、EBiDAN、乃木坂46が登場 生放送中に1組が紅白“初出し情報”解禁",
+      "id": "954a406d54ac41ef",
+      "title": "M!LK5人のおしゃれでかわいい“チェックコーデ”ショット！彼氏感漂うカジュアルな装いから王子様風の衣装まで厳選",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000932983/",
+      "publishedAt": "2026-12-13T01:00:34.000Z",
+      "summary": "色や柄の大きさ、アイテムによってガラリと印象が変わるチェック柄。M!LKのメンバーも、持ち前...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "1440a295cd42595b",
+      "title": "M!LK、嵐、Snow Man、Number_iら5組6曲がトップ20に 2026年の年間チャートに見る多様なヒットの形",
       "sourceName": "リアルサウンド 音楽",
       "sourceUrl": "https://realsound.jp/music/feed",
-      "articleUrl": "https://realsound.jp/2026/12/post-2612097.html",
-      "publishedAt": "2026-12-12T05:36:39.000Z",
-      "summary": "音楽番組『Venue101』（NHK総合）の特別版『Venue101 紅白SPECIAL』が、本日12月12日23時より放送される。 番組では、11月13日に行われた『第77回NHK紅白歌合戦』の出場歌手発表会見に登",
+      "articleUrl": "https://realsound.jp/2026/12/post-2610735.html",
+      "publishedAt": "2026-12-12T20:50:26.000Z",
+      "summary": "2026年の年間Billboard JAPAN総合ソングチャートでは、トップ20に男性グループ5組の計6曲がランクイン。M!LK、EBiDAN、嵐、Snow Man、Number_iのチャートアクションから、それぞれのヒットの形を紐解く。",
       "groups": [
-        "EBiDAN"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "bb33cb368cccc5b0",
-      "title": "山中柔太朗主演『週刊連載Fの大罪』初回放送日は2027年1月6日 主題歌はThis is LAST新曲",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2612004.html",
-      "publishedAt": "2026-12-12T02:00:25.000Z",
-      "summary": "山中柔太朗が初めて単独主演を務める水ドラ★イレブン『週刊連載Fの大罪』（カンテレ・フジテレビ系）の初回放送日が2027年1月6日に決定し、あわせてポスタービジュアルが公開された。 本作は、漫画家になる夢を諦めた編集者",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "7c5271d901df34ea",
-      "title": "M!LK山中柔太朗主演ドラマ『週刊連載Fの大罪』ポスタービジュアル解禁！主題歌はThis is LASTが担当",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000936385/",
-      "publishedAt": "2026-12-12T02:00:11.000Z",
-      "summary": "M!LKの山中柔太朗が初単独主演を務める水ドラ★イレブン『週刊連載Fの大罪』の初回放送日が、20...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "5e13cb30e9edb6f9",
-      "title": "M!LKの『紅白歌合戦』初出場衣装を振り返り！「イイじゃん」通常衣装をきらびやかにアップデートした衣装やコラボステージでの和装姿などを紹介",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000936613/",
-      "publishedAt": "2026-12-12T00:45:43.000Z",
-      "summary": "2025年の『第76回NHK紅白歌合戦』で初出場を果たしたM!LK。ヒット曲「イイじゃん」を披露した...",
-      "groups": [
+        "EBiDAN",
         "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "7ee014b93891b7f6",
-      "title": "M!LK吉田仁人主演ドラマ『溺愛』第8話に、吉田演じる真白の兄・悠斗役で草川拓弥がゲスト出演！場面写真＆あらすじ公開",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000936300/",
-      "publishedAt": "2026-12-11T14:30:11.000Z",
-      "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～ 実は、最強ヒーロー ～』の第8話（12月18日放...",
-      "groups": [
-        "M!LK",
-        "超特急"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "タクヤ",
-          "group": "超特急",
-          "status": "active"
-        },
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "a5f4561833edb3e5",
       "title": "M!LK、TBS・日テレに続きフジでも冠番組 念願の王道総合バラエティで本格コントに挑戦 佐野勇斗「今できる全力を」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261211-5530662/",
       "publishedAt": "2026-12-11T10:00:00.000Z",
       "summary": "「小さい頃からよくテレビで見ていた内容をテレビでできることがまずうれしい」――TBS、日本テレビに続き、M!LKがフジテレビでも冠バラエティ特番『M!LKしようぜ!』(30日23:00～24:00)を放送することが決定。5人が幼い頃から憧れてきた王道の総合バラエティで、テレビ初の本格コントにも挑戦する。",
@@ -231,28 +161,6 @@
       "memberMatches": []
     },
     {
-      "id": "651ee360089727c3",
-      "title": "超特急タカシが松尾太陽名義でソロ再始動！初の有観客ワンマンツアーを東京＆大阪で開催",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/music2/701007.html",
-      "publishedAt": "2026-12-10T09:00:09.000Z",
-      "summary": "超特急でバックボーカルを務めるタカシが12月7日、「松尾太陽」名義でソロ活動を再開すると発表した。2027年3月には大阪と東京で全4公演のワンマンライブを開催する。ソロデビュー以来、観客を迎えてライブツアーを行うのは今回が初めてとなる。松尾は2020年9月にミニアルバム ... The post 超特急タカシが松尾太陽名義でソロ再始動！初の有観客ワンマンツア",
-      "groups": [
-        "超特急"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "タカシ",
-          "group": "超特急",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "2a6ed2dc59347eac",
       "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
       "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -295,50 +203,6 @@
       ]
     },
     {
-      "id": "6aa2d6323d0a51c4",
-      "title": "M!LK、5人そろって『バナナサンド』元日SPに登場! 18連敗中の佐野勇斗は自身のヒット曲でリベンジなるか",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261208-5513323/",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "summary": "5人組ダンスボーカルグループ・M!LKが、2027年1月1日に放送されるTBS系バラエティ番組『バナナサンド 2027元日SP』(17:00～21:15)にメンバー全員で出演することが8日、発表された。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "7d9c5072e50c9b41",
-      "title": "一人暮らしの家を追い出され、紹介された家賃3万円の高級マンションは“心霊物件”… ICEx山本龍人&小方蒼介、ドラマ『ノイジールームメイト』でW主演",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261208-5512842/",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "summary": "8人組ダンスボーカルグループ・ICEx(アイス)の山本龍人と俳優の小方蒼介が、2027年1月24日スタートのABCテレビのドラマ『ノイジールームメイト』(毎週日曜24:10～ ※関西ローカル)でW主演を務めることが8日、明らかになった。",
-      "groups": [
-        "ICEx"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山本龍人",
-          "group": "ICEx",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "805906d46cdbd3e3",
       "title": "SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン開催決定！",
       "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -362,42 +226,6 @@
       "summary": "■対象商品 2026年12月9日発売 SUPER★DRAGON Major 2nd Album「STAR」 初回限定盤（CD+Blu-ray） PCCA-06573 ￥9,350 (税込) 通常盤（CD only） PC […] The post SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAY",
       "groups": [
         "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "8fd52a4ee8431f26",
-      "title": "M!LK・曽野舜太、1人で授賞式に登場 - 全国で花火大会開催を熱望「M!LKが一つの文化になっていけば」",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261207-5503409/",
-      "publishedAt": "2026-12-07T05:05:08.000Z",
-      "summary": "7日、都内で「Public of The Year 2026」授賞式が開催され、「芸能・スポーツ」部門を受賞した5人組ダンスボーカルグループ・M!LKを代表して曽野舜太が登壇。受賞の喜びを語るとともに、グループで実現させたい新たな夢を明かした。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "30ee1f0dd21246af",
-      "title": "日曜トライアル 第54回 M!LK、FRUITS ZIPPER、＝LOVE、モナキ…表彰式153分の取材データで見えた『レコード大賞』の価値【大型取材クロスリポート】",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/sunday_trial-54/",
-      "publishedAt": "2026-12-06T01:00:00.000Z",
-      "summary": "2日に開催された『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～)の表彰式。ここで得られた約153分の取材データから、SNS全盛の時代にアーティストたちが今もこの賞を目指す理由を探っていく。",
-      "groups": [
-        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
