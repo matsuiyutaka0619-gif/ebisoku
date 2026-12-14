@@ -1,14 +1,28 @@
 {
-  "updatedAt": "2026-12-13T21:33:00.336Z",
+  "updatedAt": "2026-12-14T14:01:47.368Z",
   "articles": [
     {
-      "id": "19a13d2379118cd8",
-      "title": "篠原涼子、佐野勇斗主演『ディアマミー』に出演 謎の死を遂げる“肝っ玉母ちゃん”役に",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2611908.html",
-      "publishedAt": "2026-12-13T21:00:29.000Z",
-      "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』で、主人公・十和田康二（佐野勇斗）ら6人の子どもたちの母・十和田香苗役を篠原涼子が演じることが決定した。",
+      "id": "af949395801bb0f2",
+      "title": "SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news11696/",
+      "publishedAt": "2026-12-14T12:00:46.000Z",
+      "summary": "SUPER★DRAGON Major 2nd Album「STAR」 2026年12月9日（水）発売 SUPER★DRAGON「本能」 10月30日(金) 先行配信リリース！ […] The post SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新 first appeared on",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "ed4fc2b5bb1be46a",
+      "title": "「たまには…」「難しい問題で…」M!LK塩崎太智、メンバーカラーが私生活にも与える影響を明かす",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261214-5544736/",
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "summary": "たまには違う色を選んでみようと思っても、最終的には手に取ってしまうという「青」。5人組ダンスボーカルグループ・M!LKの塩崎太智(※崎はたつさき)が、10日に行われた「青の洞窟 SHIBUYA 2026」の点灯式に登壇し、メンバーカラーへの愛着を語った。",
       "groups": [
         "M!LK"
       ],
@@ -17,20 +31,34 @@
       ],
       "memberMatches": [
         {
-          "name": "佐野勇斗",
+          "name": "塩﨑太智",
           "group": "M!LK",
           "status": "active"
         }
       ]
     },
     {
-      "id": "ee72354daf354235",
-      "title": "篠原涼子、佐野勇斗ら6人の子どもをひとりで育てる肝っ玉母ちゃんに！新ドラマ『ディアマミー』出演決定",
+      "id": "7dc626785864e0d0",
+      "title": "M!LK5人の顔面に超接近！艶やかなリップ、まっすぐな鼻筋、あご下セクシーぼくろとフェチ心くすぐるパーツのドアップに「どのパーツもみんな美しい」「需要ありすぎ」「この目が大好き」",
       "sourceName": "THE FIRST TIMES",
       "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000937075/",
-      "publishedAt": "2026-12-13T21:00:23.000Z",
-      "summary": "篠原涼子が、佐野勇斗が主演を務めるドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』...",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000937988/",
+      "publishedAt": "2026-12-14T10:56:59.000Z",
+      "summary": "美容メディア『MAQUIA』の公式Xにて、M!LKのメンバー5人の“推しパーツ”に超接近した特別企画「...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "2bf90d2893a23540",
+      "title": "M!LK 曽野舜太「幸せすぎました！」明石家さんまとお揃いの衣装で“滅ポーズ” 「新メンバーだ」「無邪気な笑顔の破壊力えぐい」",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2613238.html",
+      "publishedAt": "2026-12-14T10:20:29.000Z",
+      "summary": "M!LKの曽野舜太が自身のInstagramを更新。明石家さんまと“滅ポーズ”を披露し、嬉しそうな様子に反響が寄せれている。",
       "groups": [
         "M!LK"
       ],
@@ -39,8 +67,171 @@
       ],
       "memberMatches": [
         {
-          "name": "佐野勇斗",
+          "name": "曽野舜太",
           "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "43367fa8fe4ed504",
+      "title": "Lienel、メジャー3rdシングル「ラブ！ディスコティック」リリースを特報映像で発表",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1110223",
+      "publishedAt": "2026-12-14T10:00:28.000Z",
+      "summary": "Lienelがメジャー3rdシングル「ラブ！ディスコティック」を2027年2月24日(水)にリリースすることが決定した。 発表が行なわれたのは、メンバー6人による特報映像にて。 特報映像では、新曲の方向性を決めるべく、メンバーが新曲会議を開催。それぞれが自分の好きなものをテーマにした楽曲を提案するなど、自由奔放なアイデアが飛び交い、会議は収拾のつかない展開に",
+      "groups": [
+        "M!LK",
+        "BUDDiiS",
+        "Lienel"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "芳賀柊斗",
+          "group": "Lienel",
+          "status": "active"
+        },
+        {
+          "name": "近藤駿太",
+          "group": "Lienel",
+          "status": "active"
+        },
+        {
+          "name": "高岡ミロ",
+          "group": "Lienel",
+          "status": "active"
+        },
+        {
+          "name": "森田璃空",
+          "group": "Lienel",
+          "status": "active"
+        },
+        {
+          "name": "武田創世",
+          "group": "Lienel",
+          "status": "active"
+        },
+        {
+          "name": "高桑真之",
+          "group": "Lienel",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "0b816a295a099881",
+      "title": "「本当のおぼっちゃまだったんだ」「テーブルマナー美しすぎて…」M!LK塩崎太智の“育ちの良さ”にファンから反響 一方で高級店でも変わらぬ“初期装備”に注目も",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261214-5520155/",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "summary": "ダンスボーカルグループ・M!LKの塩崎太智(※崎はたつさき)と吉田仁人が、YouTubeチャンネル『じんだいチャンネル』に出演。塩崎の振る舞いにファンから大きな反響が寄せられた。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "塩﨑太智",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "b944bf28331dfea4",
+      "title": "M!LK曽野舜太、バスタイムやレストランでのディナーなどありのままの姿を披露！写真集新カット3点解禁",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000937316/",
+      "publishedAt": "2026-12-14T09:00:13.000Z",
+      "summary": "M!LK・曽野舜太の1st写真集『曽野まんま』（12月18日発売）より本編の新カット3点が公開。併せ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "670dd435d88103ab",
+      "title": "M!LKが“和とモードの融合”を体現！モダンな装いであぐらや腕組みしながら和室でクールな視線をきめた姿を披露",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000937875/",
+      "publishedAt": "2026-12-14T08:21:39.000Z",
+      "summary": "M!LKのインタビューカットが、男性ファッション誌『GQ JAPAN』の公式Xにて公開された。 ■ベロ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "88b0b94bf6b73bad",
+      "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12168/",
+      "publishedAt": "2026-12-14T08:00:01.000Z",
+      "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "00a3daa2b8a08aca",
+      "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12182/",
+      "publishedAt": "2026-12-14T07:00:07.000Z",
+      "summary": "2027年2月10日(水)に発売が決定したEBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が、本日より予約受付を開始いたします。 商品情報 EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナロ",
+      "groups": [
+        "EBiDAN",
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "4afb743366e23139",
+      "title": "BUDDiiS西田祥、ドラマ初出演「念願の初ドラマをこの作品で経験させていただきます!」 マナカナが約18年ぶりにW主演を務めるドラマ『サレ妻双子、復讐します。』メインキャスト発表",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261214-5543960/",
+      "publishedAt": "2026-12-14T03:00:00.000Z",
+      "summary": "テレビ大阪のドラマ『サレ妻双子、復讐します。』(2027年1月6日スタート 毎週水曜24:00～※)のメインキャストが14日に発表された。※テレビ愛知では2027年1月12日スタート 毎週火曜25:00～、テレビ東京では2027年1月14日スタート 毎週木曜27:05〜放送。",
+      "groups": [
+        "BUDDiiS"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "SHOW",
+          "group": "BUDDiiS",
           "status": "active"
         }
       ]
@@ -55,20 +246,6 @@
       "summary": "2026年の世相を漢字一字で表現する「今年の漢字」(日本漢字能力検定協会主催)がきょう14日、京都・清水寺で発表される。この1年のニュースを振り返りながら、上位に入りそうな漢字を記者の独断で予想。さらに、その中から本命の一字を選んでみたい。",
       "groups": [
         "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "d8e025b76127ebe8",
-      "title": "原因は自分にある。が「ラブリーズン」ダンスプラクティス映像を公開！高難度ダンスを指先まで美しく揃えて魅せる",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000937219/",
-      "publishedAt": "2026-12-13T12:00:54.000Z",
-      "summary": "原因は自分にある。（通称：ゲンジブ）が、新曲「ラブリーズン」のダンスプラクティス映像を公...",
-      "groups": [
-        "原因は自分にある。"
       ],
       "statuses": [],
       "memberMatches": []
@@ -101,20 +278,6 @@
       ]
     },
     {
-      "id": "27b5e7456df6098e",
-      "title": "サカナクション山口一郎が後輩M!LKとビクター本社で記念撮影！「先輩の大きな愛を感じる」「山口さんも一員のよう」「メンカラは黒で！（笑）」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000937153/",
-      "publishedAt": "2026-12-13T09:05:58.000Z",
-      "summary": "サカナクションのボーカル山口一郎がXで、所属するビクターエンタテインメント本社を訪れた際...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
       "id": "fbe312c5902edb95",
       "title": "『稜海しました！超特急QR』2回目の公開収録公式レポート！「むせび泣きオーケストラ」？",
       "sourceName": "Edge Line",
@@ -124,42 +287,6 @@
       "summary": "ラジオ番組『稜海しました！超特急QR』（文化放送）放送2周年を記念したイベント「『稜海しました！超特急QR』がなんだかんだの放送2周年を記念して公開録音をニッショーホールで開催します。というタイトル」が12月12日に東...",
       "groups": [
         "超特急"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "302f6ff4630ffc0e",
-      "title": "ICEx 八神遼介＆SEVENIC 原田旺慈、連ドラ初主演 『睨めば恋』でW主演に",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2612282.html",
-      "publishedAt": "2026-12-13T03:00:38.000Z",
-      "summary": "2027年1月23日よりABCテレビ（関西ローカル）で放送される連続ドラマ『睨めば恋』のW主演を八神遼介（ICEx）と原田旺慈（SEVENIC）が務めることが決定した。 本作は、2013年に第1巻が出版され、全4巻で",
-      "groups": [
-        "ICEx"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "八神遼介",
-          "group": "ICEx",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "954a406d54ac41ef",
-      "title": "M!LK5人のおしゃれでかわいい“チェックコーデ”ショット！彼氏感漂うカジュアルな装いから王子様風の衣装まで厳選",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000932983/",
-      "publishedAt": "2026-12-13T01:00:34.000Z",
-      "summary": "色や柄の大きさ、アイテムによってガラリと印象が変わるチェック柄。M!LKのメンバーも、持ち前...",
-      "groups": [
-        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
@@ -201,28 +328,6 @@
       "memberMatches": []
     },
     {
-      "id": "5d86e7e5a79540be",
-      "title": "CUTIE STREET、しなこ、TAGRIGHT、VIBY、龍宮城ら『TGCしずおか2027』出演決定！小泉光咲＆もーりーしゅーとも登場！",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/fashion2/701288.html",
-      "publishedAt": "2026-12-11T09:00:17.000Z",
-      "summary": "2027年1月9日、ツインメッセ静岡 北館大展示場にて開催される『SDGs推進 TGC しずおか 2027 by TOKYO GIRLS COLLECTION』の追加出演者が発表された。今回、メインアーティストとして、第77回NHK紅白歌合戦への初出場を控えるCUTIE ... The post CUTIE STREET、しなこ、TAGRIGHT、VIBY、",
-      "groups": [
-        "原因は自分にある。"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "小泉光咲",
-          "group": "原因は自分にある。",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "c3f45bb177af6e1f",
       "title": "「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報",
       "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -250,33 +355,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "0683cf08d65064c9",
-      "title": "M!LK、USEN年間ランキングで初の2冠! 吉田仁人「ラーメン食べてたら」曽野舜太「薬局行ったら」“街鳴り”を実感",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261209-5513896/",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "summary": "「僕もラーメン食べてたら流れてきた」「薬局行ったら流れてきた」――USENが9日に発表した「USEN MUSIC AWARD 2026」で、5人組ダンスボーカルグループのM!LKが「爆裂愛してる」でJ-POP部門、「好きすぎて滅!」でSNS部門の年間1位を獲得。JOYSOUNDの年間ランキングでの3冠に続く快挙となった。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "805906d46cdbd3e3",
@@ -1056,20 +1134,6 @@
       "memberMatches": []
     },
     {
-      "id": "af949395801bb0f2",
-      "title": "SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※10月30日更新",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11696/",
-      "publishedAt": "2026-10-30T11:00:46.000Z",
-      "summary": "SUPER★DRAGON Major 2nd Album「STAR」 2026年12月9日（水）発売 SUPER★DRAGON「本能」 10月30日(金) 先行配信リリース！ […] The post SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※10月30日更新 first appeared on",
-      "groups": [
-        "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
       "id": "f551168340c70ace",
       "title": "M!LK吉田仁人が歌う切実な想い、見返りを求めない主人公を描いた新曲「愛の形」11月9日配信",
       "sourceName": "Bezzy",
@@ -1353,20 +1417,6 @@
       "groups": [
         "EBiDAN",
         "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "a36f33b2e680d504",
-      "title": "M!LK新曲「ザッツ！超常」10月26日配信、あなたとならなんでもできる！と歌うディスコチューン",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/10/92949/",
-      "publishedAt": "2026-10-06T10:00:00.000Z",
-      "summary": "5人組ダンスボーカルグループ・M!LKの新曲「ザッツ！超常」が10月26日(月)0時に配信リリースされることが決定した。 あなたとならなんでもできる！と歌う「ザッツ！超常」は、“一人ではできないこともあなたとなら乗り越えられる”というポジティブなメッセージ、デコボコな二人に生まれる化学反応、何気ない毎日の中で気がつく小さな幸せを描くハッピーなディスコチューン",
-      "groups": [
-        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
@@ -2025,42 +2075,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "9d155a894ee85ffa",
-      "title": "「SUPER★DRAGON July SCRATCH 2026」開催のお知らせ！",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11460/",
-      "publishedAt": "2026-07-26T03:00:51.000Z",
-      "summary": "7/27(月)21:00より「SUPER★DRAGON July SCRATCH 2026」の開催が決定しました！ +KIRARI完全撮り下ろしのビジュアルです！ ▼SUPER★DRAGON メンバーコミュニティ htt […] The post 「SUPER★DRAGON July SCRATCH 2026」開催のお知らせ！ first appeared ",
-      "groups": [
-        "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "5750d72b61131334",
-      "title": "SUPER★DRAGONジャン海渡 スペシャルライブ欠席のお知らせ",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11464/",
-      "publishedAt": "2026-07-26T02:29:11.000Z",
-      "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、体調を考慮し、本日開催のMajor 6th Single「Call Me Asap / NUMBER」（愛知県・L […] The post SUPER★DRAGONジャン海渡 スペシャルライブ欠席のお知らせ first appeared on SUPE",
-      "groups": [
-        "SUPER★DRAGON"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "ジャン海渡",
-          "group": "SUPER★DRAGON",
-          "status": "active"
-        }
-      ]
     }
   ]
 }

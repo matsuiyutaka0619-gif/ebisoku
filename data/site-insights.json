@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-13T21:33:00.338Z",
+  "updatedAt": "2026-12-14T14:01:47.371Z",
   "totals": {
-    "all": 126,
-    "today": 3,
-    "week": 17
+    "all": 125,
+    "today": 12,
+    "week": 19
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 8
+      "count": 10
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 5
+      "count": 7
     },
     {
-      "name": "原因は自分にある。",
+      "name": "BUDDiiS",
       "count": 2
     },
     {
       "name": "EBiDAN",
-      "count": 1
+      "count": 2
     },
     {
-      "name": "ICEx",
+      "name": "Lienel",
       "count": 1
     },
     {
@@ -33,7 +33,7 @@
   ],
   "memberRanking": [
     {
-      "name": "佐野勇斗",
+      "name": "塩﨑太智",
       "count": 3
     },
     {
@@ -41,45 +41,57 @@
       "count": 2
     },
     {
-      "name": "塩﨑太智",
-      "count": 1
-    },
-    {
-      "name": "小泉光咲",
-      "count": 1
-    },
-    {
       "name": "曽野舜太",
+      "count": 2
+    },
+    {
+      "name": "SHOW",
       "count": 1
     },
     {
-      "name": "八神遼介",
+      "name": "近藤駿太",
+      "count": 1
+    },
+    {
+      "name": "高岡ミロ",
+      "count": 1
+    },
+    {
+      "name": "高桑真之",
+      "count": 1
+    },
+    {
+      "name": "佐野勇斗",
+      "count": 1
+    },
+    {
+      "name": "森田璃空",
+      "count": 1
+    },
+    {
+      "name": "武田創世",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
+      "count": 7
+    },
+    {
+      "name": "マイナビニュース エンタメ",
       "count": 5
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 4
+      "count": 3
     },
     {
-      "name": "マイナビニュース エンタメ",
-      "count": 2
-    },
-    {
-      "name": "リアルサウンド 映画部",
-      "count": 2
-    },
-    {
-      "name": "Edge Line",
+      "name": "BARKS",
       "count": 1
     },
     {
-      "name": "WWSチャンネル",
+      "name": "Edge Line",
       "count": 1
     },
     {
@@ -87,65 +99,116 @@
       "count": 1
     },
     {
-      "name": "マイナビニュース 芸能",
+      "name": "リアルサウンド 音楽",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
+    "SUPER★DRAGON": [
+      {
+        "id": "af949395801bb0f2",
+        "title": "SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11696/",
+        "publishedAt": "2026-12-14T12:00:46.000Z",
+        "summary": "SUPER★DRAGON Major 2nd Album「STAR」 2026年12月9日（水）発売 SUPER★DRAGON「本能」 10月30日(金) 先行配信リリース！ […] The post SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新 first appeared on",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "88b0b94bf6b73bad",
+        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12168/",
+        "publishedAt": "2026-12-14T08:00:01.000Z",
+        "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "00a3daa2b8a08aca",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12182/",
+        "publishedAt": "2026-12-14T07:00:07.000Z",
+        "summary": "2027年2月10日(水)に発売が決定したEBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が、本日より予約受付を開始いたします。 商品情報 EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナロ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "f79f076b95cb2cd3",
+        "title": "SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12163/",
+        "publishedAt": "2026-12-11T09:00:57.000Z",
+        "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)追加公演にて+KIRARIブースの実施が決定いたしました！ ▼+KIRARIブース実施内容 ★12ヶ月プラン限定来場者プレゼント 「SUPER★DR […] The post SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！ first ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "c3f45bb177af6e1f",
+        "title": "「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12156/",
+        "publishedAt": "2026-12-10T09:00:41.000Z",
+        "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)豊洲PIT公演のチケットトレードが決定しました。 本日12月10日(木)18:00より開始いたします。 チケットをお持ちでご来場ができなくなってしま […] The post 「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報 first appeare",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
     "M!LK": [
       {
-        "id": "19a13d2379118cd8",
-        "title": "篠原涼子、佐野勇斗主演『ディアマミー』に出演 謎の死を遂げる“肝っ玉母ちゃん”役に",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2611908.html",
-        "publishedAt": "2026-12-13T21:00:29.000Z",
-        "summary": "佐野勇斗が主演を務める2027年1月期の日本テレビ系日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』で、主人公・十和田康二（佐野勇斗）ら6人の子どもたちの母・十和田香苗役を篠原涼子が演じることが決定した。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "ee72354daf354235",
-        "title": "篠原涼子、佐野勇斗ら6人の子どもをひとりで育てる肝っ玉母ちゃんに！新ドラマ『ディアマミー』出演決定",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000937075/",
-        "publishedAt": "2026-12-13T21:00:23.000Z",
-        "summary": "篠原涼子が、佐野勇斗が主演を務めるドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "8e0b178d6eb38851",
-        "title": "相次ぐ水害、情報漏えいで「水」「雨」「漏」、はたまたM!LK旋風で「滅」!? 本日発表「今年の漢字」を予想",
+        "id": "ed4fc2b5bb1be46a",
+        "title": "「たまには…」「難しい問題で…」M!LK塩崎太智、メンバーカラーが私生活にも与える影響を明かす",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261214-5541453/",
-        "publishedAt": "2026-12-13T21:00:00.000Z",
-        "summary": "2026年の世相を漢字一字で表現する「今年の漢字」(日本漢字能力検定協会主催)がきょう14日、京都・清水寺で発表される。この1年のニュースを振り返りながら、上位に入りそうな漢字を記者の独断で予想。さらに、その中から本命の一字を選んでみたい。",
+        "articleUrl": "https://news.mynavi.jp/article/20261214-5544736/",
+        "publishedAt": "2026-12-14T11:00:00.000Z",
+        "summary": "たまには違う色を選んでみようと思っても、最終的には手に取ってしまうという「青」。5人組ダンスボーカルグループ・M!LKの塩崎太智(※崎はたつさき)が、10日に行われた「青の洞窟 SHIBUYA 2026」の点灯式に登壇し、メンバーカラーへの愛着を語った。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "7dc626785864e0d0",
+        "title": "M!LK5人の顔面に超接近！艶やかなリップ、まっすぐな鼻筋、あご下セクシーぼくろとフェチ心くすぐるパーツのドアップに「どのパーツもみんな美しい」「需要ありすぎ」「この目が大好き」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000937988/",
+        "publishedAt": "2026-12-14T10:56:59.000Z",
+        "summary": "美容メディア『MAQUIA』の公式Xにて、M!LKのメンバー5人の“推しパーツ”に超接近した特別企画「...",
         "groups": [
           "M!LK"
         ],
@@ -153,13 +216,84 @@
         "memberMatches": []
       },
       {
-        "id": "bd60b99f5b41a694",
-        "title": "冬の北海道でM!LK塩崎太智が“激怒”…吉田仁人が明かしたその理由とは「太智がリュックで…」「真上から…」",
+        "id": "2bf90d2893a23540",
+        "title": "M!LK 曽野舜太「幸せすぎました！」明石家さんまとお揃いの衣装で“滅ポーズ” 「新メンバーだ」「無邪気な笑顔の破壊力えぐい」",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2613238.html",
+        "publishedAt": "2026-12-14T10:20:29.000Z",
+        "summary": "M!LKの曽野舜太が自身のInstagramを更新。明石家さんまと“滅ポーズ”を披露し、嬉しそうな様子に反響が寄せれている。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "43367fa8fe4ed504",
+        "title": "Lienel、メジャー3rdシングル「ラブ！ディスコティック」リリースを特報映像で発表",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1110223",
+        "publishedAt": "2026-12-14T10:00:28.000Z",
+        "summary": "Lienelがメジャー3rdシングル「ラブ！ディスコティック」を2027年2月24日(水)にリリースすることが決定した。 発表が行なわれたのは、メンバー6人による特報映像にて。 特報映像では、新曲の方向性を決めるべく、メンバーが新曲会議を開催。それぞれが自分の好きなものをテーマにした楽曲を提案するなど、自由奔放なアイデアが飛び交い、会議は収拾のつかない展開に",
+        "groups": [
+          "M!LK",
+          "BUDDiiS",
+          "Lienel"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "芳賀柊斗",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "近藤駿太",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "高岡ミロ",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "森田璃空",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "武田創世",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "高桑真之",
+            "group": "Lienel",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "0b816a295a099881",
+        "title": "「本当のおぼっちゃまだったんだ」「テーブルマナー美しすぎて…」M!LK塩崎太智の“育ちの良さ”にファンから反響 一方で高級店でも変わらぬ“初期装備”に注目も",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261213-5512485/",
-        "publishedAt": "2026-12-13T10:00:00.000Z",
-        "summary": "「絶対怒るだろうなと思ったんだけど、どれぐらい怒るかわかんなかった」――。アイドルグループ・M!LKの吉田仁人が3日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。メンバーの塩崎太智(※崎はたつさき)に怒られたエピソードを明かした。",
+        "articleUrl": "https://news.mynavi.jp/article/20261214-5520155/",
+        "publishedAt": "2026-12-14T10:00:00.000Z",
+        "summary": "ダンスボーカルグループ・M!LKの塩崎太智(※崎はたつさき)と吉田仁人が、YouTubeチャンネル『じんだいチャンネル』に出演。塩崎の振る舞いにファンから大きな反響が寄せられた。",
         "groups": [
           "M!LK"
         ],
@@ -178,58 +312,207 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "27b5e7456df6098e",
-        "title": "サカナクション山口一郎が後輩M!LKとビクター本社で記念撮影！「先輩の大きな愛を感じる」「山口さんも一員のよう」「メンカラは黒で！（笑）」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000937153/",
-        "publishedAt": "2026-12-13T09:05:58.000Z",
-        "summary": "サカナクションのボーカル山口一郎がXで、所属するビクターエンタテインメント本社を訪れた際...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
-    "原因は自分にある。": [
+    "BUDDiiS": [
       {
-        "id": "d8e025b76127ebe8",
-        "title": "原因は自分にある。が「ラブリーズン」ダンスプラクティス映像を公開！高難度ダンスを指先まで美しく揃えて魅せる",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000937219/",
-        "publishedAt": "2026-12-13T12:00:54.000Z",
-        "summary": "原因は自分にある。（通称：ゲンジブ）が、新曲「ラブリーズン」のダンスプラクティス映像を公...",
+        "id": "43367fa8fe4ed504",
+        "title": "Lienel、メジャー3rdシングル「ラブ！ディスコティック」リリースを特報映像で発表",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1110223",
+        "publishedAt": "2026-12-14T10:00:28.000Z",
+        "summary": "Lienelがメジャー3rdシングル「ラブ！ディスコティック」を2027年2月24日(水)にリリースすることが決定した。 発表が行なわれたのは、メンバー6人による特報映像にて。 特報映像では、新曲の方向性を決めるべく、メンバーが新曲会議を開催。それぞれが自分の好きなものをテーマにした楽曲を提案するなど、自由奔放なアイデアが飛び交い、会議は収拾のつかない展開に",
         "groups": [
-          "原因は自分にある。"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "5d86e7e5a79540be",
-        "title": "CUTIE STREET、しなこ、TAGRIGHT、VIBY、龍宮城ら『TGCしずおか2027』出演決定！小泉光咲＆もーりーしゅーとも登場！",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/fashion2/701288.html",
-        "publishedAt": "2026-12-11T09:00:17.000Z",
-        "summary": "2027年1月9日、ツインメッセ静岡 北館大展示場にて開催される『SDGs推進 TGC しずおか 2027 by TOKYO GIRLS COLLECTION』の追加出演者が発表された。今回、メインアーティストとして、第77回NHK紅白歌合戦への初出場を控えるCUTIE ... The post CUTIE STREET、しなこ、TAGRIGHT、VIBY、",
-        "groups": [
-          "原因は自分にある。"
+          "M!LK",
+          "BUDDiiS",
+          "Lienel"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "小泉光咲",
-            "group": "原因は自分にある。",
+            "name": "芳賀柊斗",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "近藤駿太",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "高岡ミロ",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "森田璃空",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "武田創世",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "高桑真之",
+            "group": "Lienel",
             "status": "active"
           }
         ]
+      },
+      {
+        "id": "4afb743366e23139",
+        "title": "BUDDiiS西田祥、ドラマ初出演「念願の初ドラマをこの作品で経験させていただきます!」 マナカナが約18年ぶりにW主演を務めるドラマ『サレ妻双子、復讐します。』メインキャスト発表",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261214-5543960/",
+        "publishedAt": "2026-12-14T03:00:00.000Z",
+        "summary": "テレビ大阪のドラマ『サレ妻双子、復讐します。』(2027年1月6日スタート 毎週水曜24:00～※)のメインキャストが14日に発表された。※テレビ愛知では2027年1月12日スタート 毎週火曜25:00～、テレビ東京では2027年1月14日スタート 毎週木曜27:05〜放送。",
+        "groups": [
+          "BUDDiiS"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "SHOW",
+            "group": "BUDDiiS",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "Lienel": [
+      {
+        "id": "43367fa8fe4ed504",
+        "title": "Lienel、メジャー3rdシングル「ラブ！ディスコティック」リリースを特報映像で発表",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1110223",
+        "publishedAt": "2026-12-14T10:00:28.000Z",
+        "summary": "Lienelがメジャー3rdシングル「ラブ！ディスコティック」を2027年2月24日(水)にリリースすることが決定した。 発表が行なわれたのは、メンバー6人による特報映像にて。 特報映像では、新曲の方向性を決めるべく、メンバーが新曲会議を開催。それぞれが自分の好きなものをテーマにした楽曲を提案するなど、自由奔放なアイデアが飛び交い、会議は収拾のつかない展開に",
+        "groups": [
+          "M!LK",
+          "BUDDiiS",
+          "Lienel"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "芳賀柊斗",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "近藤駿太",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "高岡ミロ",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "森田璃空",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "武田創世",
+            "group": "Lienel",
+            "status": "active"
+          },
+          {
+            "name": "高桑真之",
+            "group": "Lienel",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "EBiDAN": [
+      {
+        "id": "00a3daa2b8a08aca",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12182/",
+        "publishedAt": "2026-12-14T07:00:07.000Z",
+        "summary": "2027年2月10日(水)に発売が決定したEBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が、本日より予約受付を開始いたします。 商品情報 EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナロ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "2a6ed2dc59347eac",
+        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12158/",
+        "publishedAt": "2026-12-10T08:30:48.000Z",
+        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-11-14T11:00:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8c1bb579c42e7230",
+        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11974/",
+        "publishedAt": "2026-11-12T07:00:06.000Z",
+        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "超特急": [
@@ -322,28 +605,6 @@
     ],
     "ICEx": [
       {
-        "id": "302f6ff4630ffc0e",
-        "title": "ICEx 八神遼介＆SEVENIC 原田旺慈、連ドラ初主演 『睨めば恋』でW主演に",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2612282.html",
-        "publishedAt": "2026-12-13T03:00:38.000Z",
-        "summary": "2027年1月23日よりABCテレビ（関西ローカル）で放送される連続ドラマ『睨めば恋』のW主演を八神遼介（ICEx）と原田旺慈（SEVENIC）が務めることが決定した。 本作は、2013年に第1巻が出版され、全4巻で",
-        "groups": [
-          "ICEx"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "八神遼介",
-            "group": "ICEx",
-            "status": "active"
-          }
-        ]
-      },
-      {
         "id": "72d88a3410706483",
         "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
         "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -371,156 +632,6 @@
             "status": "active"
           }
         ]
-      }
-    ],
-    "SUPER★DRAGON": [
-      {
-        "id": "f79f076b95cb2cd3",
-        "title": "SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12163/",
-        "publishedAt": "2026-12-11T09:00:57.000Z",
-        "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)追加公演にて+KIRARIブースの実施が決定いたしました！ ▼+KIRARIブース実施内容 ★12ヶ月プラン限定来場者プレゼント 「SUPER★DR […] The post SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！ first ",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "c3f45bb177af6e1f",
-        "title": "「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12156/",
-        "publishedAt": "2026-12-10T09:00:41.000Z",
-        "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)豊洲PIT公演のチケットトレードが決定しました。 本日12月10日(木)18:00より開始いたします。 チケットをお持ちでご来場ができなくなってしま […] The post 「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報 first appeare",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2a6ed2dc59347eac",
-        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12158/",
-        "publishedAt": "2026-12-10T08:30:48.000Z",
-        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "805906d46cdbd3e3",
-        "title": "SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン開催決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12147/",
-        "publishedAt": "2026-12-08T11:30:12.000Z",
-        "summary": "LINE MUSIC再生キャンペーン SUPER★DRAGON Major 2nd Album『STAR』の配信リリースを記念して、アルバムに収録されている「STAR」をたくさん聴いていただいた方へのプレゼントキャンペー […] The post SUPER★DRAGON 2nd Album『STAR』の配信を記念して、 LINE MUSIC再生キャンペーン",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "de8308bb53a12375",
-        "title": "SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAYA地下2Fにてメンバー直筆サイン入りパネル展示＆展示パネル抽選プレゼントキャンペーン / STARスペシャルフライヤーの配布が決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12142/",
-        "publishedAt": "2026-12-07T11:00:16.000Z",
-        "summary": "■対象商品 2026年12月9日発売 SUPER★DRAGON Major 2nd Album「STAR」 初回限定盤（CD+Blu-ray） PCCA-06573 ￥9,350 (税込) 通常盤（CD only） PC […] The post SUPER★DRAGON Major 2nd Album「STAR」の発売を記念してSHIBUYA TSUTAY",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "EBiDAN": [
-      {
-        "id": "2a6ed2dc59347eac",
-        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12158/",
-        "publishedAt": "2026-12-10T08:30:48.000Z",
-        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-11-14T11:00:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "8c1bb579c42e7230",
-        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11974/",
-        "publishedAt": "2026-11-12T07:00:06.000Z",
-        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "db4ee1640310da06",
-        "title": "『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11961/",
-        "publishedAt": "2026-11-09T01:00:20.000Z",
-        "summary": "EBiDANグループくじ第3弾となる『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』が、2026年2月12日（金）より発売いたします！ 発売日：2 […] The post 『EBiDANくじvol.3 ～I feel warm inside when I’m with you.～』の発売が決定！",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "Sakurashimeji": [
