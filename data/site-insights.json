@@ -1,25 +1,21 @@
 {
-  "updatedAt": "2026-12-15T13:55:16.037Z",
+  "updatedAt": "2026-12-16T08:32:53.023Z",
   "totals": {
-    "all": 127,
-    "today": 9,
-    "week": 19
+    "all": 130,
+    "today": 10,
+    "week": 23
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 9
+      "count": 14
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 6
+      "count": 7
     },
     {
       "name": "EBiDAN",
-      "count": 2
-    },
-    {
-      "name": "超特急",
       "count": 2
     },
     {
@@ -27,29 +23,29 @@
       "count": 1
     },
     {
-      "name": "ONE N' ONLY",
-      "count": 1
-    },
-    {
-      "name": "原因は自分にある。",
+      "name": "超特急",
       "count": 1
     }
   ],
   "memberRanking": [
     {
-      "name": "佐野勇斗",
-      "count": 4
+      "name": "山中柔太朗",
+      "count": 5
     },
     {
       "name": "吉田仁人",
-      "count": 2
+      "count": 3
     },
     {
-      "name": "REI",
-      "count": 1
+      "name": "佐野勇斗",
+      "count": 3
     },
     {
       "name": "SHOW",
+      "count": 1
+    },
+    {
+      "name": "ジャン海渡",
       "count": 1
     },
     {
@@ -57,30 +53,22 @@
       "count": 1
     },
     {
-      "name": "山中柔太朗",
-      "count": 1
-    },
-    {
-      "name": "大倉空人",
-      "count": 1
-    },
-    {
-      "name": "田中洸希",
+      "name": "曽野舜太",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 5
+      "count": 6
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 4
+      "count": 5
     },
     {
       "name": "マイナビニュース エンタメ",
-      "count": 2
+      "count": 3
     },
     {
       "name": "マイナビニュース テレビ",
@@ -91,7 +79,7 @@
       "count": 2
     },
     {
-      "name": "リアルサウンド 映画部",
+      "name": "リアルサウンド 音楽",
       "count": 2
     },
     {
@@ -101,121 +89,23 @@
     {
       "name": "Edge Line",
       "count": 1
+    },
+    {
+      "name": "リアルサウンド 映画部",
+      "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
-    "超特急": [
-      {
-        "id": "481a4e6d6b0f3d28",
-        "title": "超特急がポスターと映像で渋谷を駆け巡る！「エトランス・フィーバー」発売記念ポスタージャック企画決定",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000938690/",
-        "publishedAt": "2026-12-15T12:00:42.000Z",
-        "summary": "超特急の24thシングル「エトランス・フィーバー」（12月16日リリース）の発売を記念して、渋谷...",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "fbe312c5902edb95",
-        "title": "『稜海しました！超特急QR』2回目の公開収録公式レポート！「むせび泣きオーケストラ」？",
-        "sourceName": "Edge Line",
-        "sourceUrl": "https://www.edgeline-tokyo.com/feed",
-        "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209865",
-        "publishedAt": "2026-12-13T03:23:11.000Z",
-        "summary": "ラジオ番組『稜海しました！超特急QR』（文化放送）放送2周年を記念したイベント「『稜海しました！超特急QR』がなんだかんだの放送2周年を記念して公開録音をニッショーホールで開催します。というタイトル」が12月12日に東...",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
     "M!LK": [
       {
-        "id": "a8ca84cf920cd23b",
-        "title": "音楽特番の裏で共演アーティストから「友達になりましょう」と声をかけられたM!LK吉田仁人――しかし、突然の「嘘です!」に困惑…ヘアメイクから明かされた“真相”に反省",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261215-5545185/",
-        "publishedAt": "2026-12-15T10:00:00.000Z",
-        "summary": "「俺がキョドキョドさせちゃった」――。アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。Da-iCE・花村想太との“やりとり”を明かした。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "722b87aaeb3f87bb",
-        "title": "M!LK山中柔太朗が連続首位で殿堂入り！『ViVi国宝級イケメンランキング』2026年下半期1位発表",
+        "id": "b9cd4bffe3e1092c",
+        "title": "M!LK山中柔太朗がウインク姿や“ジャージー王子”の『恋とき』オフショット公開！「早くもロス…」の声、向井康二や菊池風磨とのショットも",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000938571/",
-        "publishedAt": "2026-12-15T09:07:36.000Z",
-        "summary": "『ViVi国宝級イケメンランキング』2026年下半期1位の結果が発表された。NOW部門は山中柔太朗（...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000939283/",
+        "publishedAt": "2026-12-16T07:54:18.000Z",
+        "summary": "山中柔太朗（M!LK）が自身のInstagramを更新。ドラマ『いろはの恋は時代をかける』（TBS系）の...",
         "groups": [
           "M!LK"
         ],
@@ -231,13 +121,13 @@
         ]
       },
       {
-        "id": "e105cfb4311dd462",
-        "title": "M!LK佐野勇斗が喜びあらわ、弾ける笑顔のアップで“10年前の俺”に目標が叶ったことを報告！「破壊力ありすぎる笑顔」「太陽みたいな勇ちゃん」「歯までかわいい」とファン祝福",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000938184/",
-        "publishedAt": "2026-12-15T04:12:13.000Z",
-        "summary": "M!LKの佐野勇斗がInstagramを更新。自身が主演する2027年1月17日スタートの日本テレビ系ドラマ...",
+        "id": "f6d478391cb00dbb",
+        "title": "ミセス 大森元貴、ピースの『恋とき』オフショットに「はっちゃけ関様かわいい」「関様ロス！」 向井康二＆山中柔太朗も投稿",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2615573.html",
+        "publishedAt": "2026-12-16T07:50:10.000Z",
+        "summary": "Mrs. GREEN APPLEの大森元貴が自身のInstagramを更新。ドラマ『いろはの恋は時代をかける』最終回を終えての思いとオフショットを公開した。",
         "groups": [
           "M!LK"
         ],
@@ -246,20 +136,64 @@
         ],
         "memberMatches": [
           {
-            "name": "佐野勇斗",
+            "name": "山中柔太朗",
             "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "bf443c55cc26bfe3",
-        "title": "M!LK吉田仁人の和装やクールなスーツショットも！ギターを愛おしそうに抱く姿や、ユニフォーム姿で“トゥース”など祝福ビジュアルが続々と公開「どの写真も輝いてる」「ハッシュタグかわいい」と話題",
+        "id": "6513f88ae6fe5cef",
+        "title": "luv、新曲「ink」が山中柔太朗初単独主演のドラマ『週刊連載Fの大罪』オープニング曲に",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2615899.html",
+        "publishedAt": "2026-12-16T06:52:41.000Z",
+        "summary": "luvの新曲「ink」が、1月6日より放送されるカンテレ／フジテレビ系『水ドラ★イレブン』1月期ドラマ『週刊連載Fの大罪』のオープニング曲に決定した。 『週刊連載Fの大罪』は、山中柔太朗が初単独主演を務めるドラマ作品",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "c9e675d197e4b637",
+        "title": "M!LK曽野舜太が165cmのヒコロヒーと並んでこの身長差！共演者との集合ショットにも「誰よりも背が高い」「トリックアートみたい」「顔小さすぎ」と反響",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000938110/",
-        "publishedAt": "2026-12-15T03:51:30.000Z",
-        "summary": "M!LKの吉田仁人が12月15日に27歳の誕生日を迎えたことを、M!LK公式Xや吉田の公式Instagramで報...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000939213/",
+        "publishedAt": "2026-12-16T06:48:44.000Z",
+        "summary": "M!LKの曽野舜太が、12月15日放送の日本テレビ系『X秒後の新世界』に出演。番組公式Instagramで...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "0510202f4ea52ee8",
+        "title": "M!LK吉田仁人の“ほぼ等身大”抱き枕に大反響！「激アツ」「一緒に寝たい」「需要をわかりすぎてる」パジャマ姿で布団にすっぽりくるまるお茶目な一面から、黒スーツでベッドに腰掛ける色気たっぷりショットまで",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000939115/",
+        "publishedAt": "2026-12-16T05:24:57.000Z",
+        "summary": "M!LKの吉田仁人が12月15日に誕生日を迎えた。これを記念したバースデーグッズの販売が決定し、...",
         "groups": [
           "M!LK"
         ],
@@ -273,58 +207,44 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "2bc1ab286651788d",
-        "title": "M!LK、初のGP帯連ドラ主題歌 佐野勇斗主演『ディアマミー』で夢かなえる「点と点が線でつながった」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261215-5546356/",
-        "publishedAt": "2026-12-14T20:00:00.000Z",
-        "summary": "「今までメンバー全員で頑張ってきた点と点が線でつながったような気がして、お話をいただいた時は本当に感無量でした」――ダンスボーカルグループ・M!LKの新曲「Lie Lie Lie」が、佐野勇斗主演の日本テレビ系ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』(1月17日スタート、毎週日曜22:30～)の主題歌に決定。グループ初のゴールデン・プライム帯連",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
       }
     ],
     "SUPER★DRAGON": [
       {
-        "id": "8dd8e1a0d7761c95",
-        "title": "茅島みずきは“お得失格”？ 大倉空人、田中洸希ら『女優失格』キャストの私生活が明らかに",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2614755.html",
-        "publishedAt": "2026-12-15T09:30:02.000Z",
-        "summary": "ドラマ『女優失格』の制作発表記者会見が都内で行われ、茅島みずき、大倉空人、田中洸希、なえなの、鶴見辰吾が登壇。ドラえもんのモノマネ対決や“〇〇失格”エピソード、茅島が歌う主題歌「Trust」について語った。",
+        "id": "a91a4f0e29b847ea",
+        "title": "SUPER★DRAGONジャン海渡、ルーツは“トルコの王族の家系”!?「王族を継ぐかどうかみたいなお話もあって」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000939030/",
+        "publishedAt": "2026-12-16T04:23:31.000Z",
+        "summary": "SUPER★DRAGONのジャン海渡が、12月12日に放送されたABEMAオリジナルトークバラエティ『裏垢ウ...",
         "groups": [
-          "SUPER★DRAGON",
-          "原因は自分にある。"
+          "SUPER★DRAGON"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "田中洸希",
+            "name": "ジャン海渡",
             "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
             "status": "active"
           }
         ]
+      },
+      {
+        "id": "88b0b94bf6b73bad",
+        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12168/",
+        "publishedAt": "2026-12-15T14:00:01.000Z",
+        "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
       },
       {
         "id": "af949395801bb0f2",
@@ -342,12 +262,12 @@
       },
       {
         "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
         "sourceName": "SUPER★DRAGON 公式NEWS",
         "sourceUrl": "https://super-dragon.jp/news/feed/",
         "articleUrl": "https://super-dragon.jp/news/news12182/",
         "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "2027年2月10日(水)に発売が決定したEBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が、本日より予約受付を開始いたします。 商品情報 EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナロ",
+        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
         "groups": [
           "EBiDAN",
           "SUPER★DRAGON"
@@ -368,85 +288,17 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "c3f45bb177af6e1f",
-        "title": "「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12156/",
-        "publishedAt": "2026-12-10T09:00:41.000Z",
-        "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)豊洲PIT公演のチケットトレードが決定しました。 本日12月10日(木)18:00より開始いたします。 チケットをお持ちでご来場ができなくなってしま […] The post 「SUPER★DRAGON DRA FES 2026」追加公演 チケットトレード情報 first appeare",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "原因は自分にある。": [
-      {
-        "id": "8dd8e1a0d7761c95",
-        "title": "茅島みずきは“お得失格”？ 大倉空人、田中洸希ら『女優失格』キャストの私生活が明らかに",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2614755.html",
-        "publishedAt": "2026-12-15T09:30:02.000Z",
-        "summary": "ドラマ『女優失格』の制作発表記者会見が都内で行われ、茅島みずき、大倉空人、田中洸希、なえなの、鶴見辰吾が登壇。ドラえもんのモノマネ対決や“〇〇失格”エピソード、茅島が歌う主題歌「Trust」について語った。",
-        "groups": [
-          "SUPER★DRAGON",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "田中洸希",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "ONE N' ONLY": [
-      {
-        "id": "95f479101387187c",
-        "title": "松本大輝×朝井大智×山中健太×山中翔太×廣瀬友祐、『そんなに言うなら抱いてやる』出演へ",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2614261.html",
-        "publishedAt": "2026-12-15T09:00:52.000Z",
-        "summary": "2027年1月21日よりMBSほかで放送がスタートする、沢村玲と鬼倉龍大がW主演を務めるドラマ『そんなに言うなら抱いてやる』に、松本大輝、朝井大智、山中健太、山中翔太、廣瀬友祐が出演することが発表された。 本作は、累",
-        "groups": [
-          "ONE N' ONLY"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "REI",
-            "group": "ONE N' ONLY",
-            "status": "active"
-          }
-        ]
       }
     ],
     "EBiDAN": [
       {
         "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
         "sourceName": "SUPER★DRAGON 公式NEWS",
         "sourceUrl": "https://super-dragon.jp/news/feed/",
         "articleUrl": "https://super-dragon.jp/news/news12182/",
         "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "2027年2月10日(水)に発売が決定したEBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が、本日より予約受付を開始いたします。 商品情報 EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナロ",
+        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
         "groups": [
           "EBiDAN",
           "SUPER★DRAGON"
@@ -534,6 +386,94 @@
           {
             "name": "SHOW",
             "group": "BUDDiiS",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "超特急": [
+      {
+        "id": "fbe312c5902edb95",
+        "title": "『稜海しました！超特急QR』2回目の公開収録公式レポート！「むせび泣きオーケストラ」？",
+        "sourceName": "Edge Line",
+        "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+        "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209865",
+        "publishedAt": "2026-12-13T03:23:11.000Z",
+        "summary": "ラジオ番組『稜海しました！超特急QR』（文化放送）放送2周年を記念したイベント「『稜海しました！超特急QR』がなんだかんだの放送2周年を記念して公開録音をニッショーホールで開催します。というタイトル」が12月12日に東...",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b10e6e13c2be4a04",
+        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/11/95036/",
+        "publishedAt": "2026-11-15T03:00:00.000Z",
+        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "c9f5c5a6ee0ff870",
+        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/10/94062/",
+        "publishedAt": "2026-10-26T03:00:00.000Z",
+        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "アロハ",
+            "group": "超特急",
             "status": "active"
           }
         ]
