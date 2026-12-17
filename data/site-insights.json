@@ -1,51 +1,43 @@
 {
-  "updatedAt": "2026-12-17T13:01:11.494Z",
+  "updatedAt": "2026-12-17T22:03:58.458Z",
   "totals": {
-    "all": 128,
-    "today": 8,
-    "week": 20
+    "all": 126,
+    "today": 2,
+    "week": 18
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 9
+      "count": 10
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 6
+      "count": 5
     },
     {
       "name": "超特急",
-      "count": 3
-    },
-    {
-      "name": "EBiDAN",
       "count": 2
     },
     {
       "name": "BUDDiiS",
       "count": 1
+    },
+    {
+      "name": "EBiDAN",
+      "count": 1
     }
   ],
   "memberRanking": [
+    {
+      "name": "佐野勇斗",
+      "count": 4
+    },
     {
       "name": "山中柔太朗",
       "count": 3
     },
     {
-      "name": "佐野勇斗",
-      "count": 2
-    },
-    {
       "name": "SHOW",
-      "count": 1
-    },
-    {
-      "name": "シューヤ",
-      "count": 1
-    },
-    {
-      "name": "タカシ",
       "count": 1
     },
     {
@@ -63,12 +55,12 @@
       "count": 5
     },
     {
-      "name": "THE FIRST TIMES",
-      "count": 5
-    },
-    {
       "name": "マイナビニュース テレビ",
       "count": 4
+    },
+    {
+      "name": "THE FIRST TIMES",
+      "count": 3
     },
     {
       "name": "マイナビニュース 芸能",
@@ -87,40 +79,198 @@
       "count": 1
     },
     {
-      "name": "日刊スポーツ 芸能",
+      "name": "リアルサウンド 映画部",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
-    "超特急": [
+    "M!LK": [
       {
-        "id": "f4ae422a6e27a38d",
-        "title": "超特急７年ぶり新作「アベンジャーズ」に大興奮、シューヤ「僕の時は止まっている」",
-        "sourceName": "日刊スポーツ 芸能",
-        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612170002092.html",
-        "publishedAt": "2026-12-17T11:28:10.000Z",
-        "summary": "米映画「アベンジャーズ／ドゥームズデイ」（ジョー＆アンソニー・ルッソ、18日公開）開催前夜祭が17日、都内で行われた。 超特急のタカシ（30）は、19年の前作「エンドゲーム」から7年ぶりの新作に「7年の時を超え、早く見たい。ワクワクが止…",
+        "id": "6154fa7ff29ce603",
+        "title": "佐野勇斗主演『ディアマミー』キービジュアル公開 総勢16名がカーネーションとともに集結",
+        "sourceName": "リアルサウンド 映画部",
+        "sourceUrl": "https://realsound.jp/movie/feed",
+        "articleUrl": "https://realsound.jp/movie/2026/12/post-2617332.html",
+        "publishedAt": "2026-12-17T21:00:40.000Z",
+        "summary": "2027年1月17日より日本テレビ系で放送がスタートする佐野勇斗主演の日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』のキービジュアルが公開された。 本作は、日本テレビの連続ドラマ『大病院占拠』『新空港占拠",
         "groups": [
-          "超特急"
+          "M!LK"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "タカシ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "シューヤ",
-            "group": "超特急",
+            "name": "佐野勇斗",
+            "group": "M!LK",
             "status": "active"
           }
         ]
       },
+      {
+        "id": "5fd8e50e0039dbf7",
+        "title": "M!LK佐野勇斗主演ドラマ『ディアマミー』16名のキャストが集結した謎多きキービジュアル解禁",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000940069/",
+        "publishedAt": "2026-12-17T21:00:32.000Z",
+        "summary": "M!LKの佐野勇斗が主演を務める日本テレビ系2027年1月期日曜ドラマ『ディアマミー 俺たちの母ち...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "3fc94dc884529d16",
+        "title": "M!LK山中柔太朗モードメイク×ボリューム襟フリルの“貴族の肖像画”ような佇まいを披露！「さすが国宝級の美しさ」「絵画のように美しい」「芸術的で麗しい」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000940266/",
+        "publishedAt": "2026-12-17T09:50:56.000Z",
+        "summary": "M!LKの山中柔太朗が、12月23日発売のファッション誌『ViVi』2月号増刊の表紙を飾ることが発表...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "9baefc3061860e3b",
+        "title": "『恋とき』ロスを癒す！向井康二・山中柔太朗・大森元貴の魅力が大渋滞！コスプレ、防災頭巾、凛々しい和装姿から仲良し3ショットまでオフショットを厳選",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000939819/",
+        "publishedAt": "2026-12-17T08:06:49.000Z",
+        "summary": "12月15日、ドラマ『いろはの恋は時代をかける』（TBS系）の最終回が放送された。300年の時を越...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "bd552889383dcb33",
+        "title": "M!LK・山中柔太朗、狂気と繊細さが交錯するダークな役柄に挑戦 初単独主演ドラマ『週刊連載Fの大罪』のティザー映像解禁",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261216-5550253/",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "summary": "M!LKの山中柔太朗が初単独主演を務めるカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(2027年1月6日スタート、毎週水曜23:00～)のティザー映像と第1話の場面写真が16日、公開された。また、オープニング曲が5人組フューチャーソウルバンド・luvの新曲「ink」に決定した。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "SUPER★DRAGON": [
+      {
+        "id": "9600962e5cef10f0",
+        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12207/",
+        "publishedAt": "2026-12-17T10:00:48.000Z",
+        "summary": "SOLD OUTとなっておりました「SUPER★DRAGON DRA FES 2026」12月19日(土)東京公演につきまして、 機材席の一部開放に伴い、若干数ではございますが、追加販売が決定いたしました。 12月18日 […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報 first appeared o",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "88b0b94bf6b73bad",
+        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12168/",
+        "publishedAt": "2026-12-15T14:00:01.000Z",
+        "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "af949395801bb0f2",
+        "title": "SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11696/",
+        "publishedAt": "2026-12-14T12:00:46.000Z",
+        "summary": "SUPER★DRAGON Major 2nd Album「STAR」 2026年12月9日（水）発売 SUPER★DRAGON「本能」 10月30日(金) 先行配信リリース！ […] The post SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新 first appeared on",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "00a3daa2b8a08aca",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12182/",
+        "publishedAt": "2026-12-14T07:00:07.000Z",
+        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "f79f076b95cb2cd3",
+        "title": "SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12163/",
+        "publishedAt": "2026-12-11T09:00:57.000Z",
+        "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)追加公演にて+KIRARIブースの実施が決定いたしました！ ▼+KIRARIブース実施内容 ★12ヶ月プラン限定来場者プレゼント 「SUPER★DR […] The post SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！ first ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "超特急": [
       {
         "id": "de823a192aba6e11",
         "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
@@ -184,200 +334,23 @@
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "SUPER★DRAGON": [
+      },
       {
-        "id": "9600962e5cef10f0",
-        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12207/",
-        "publishedAt": "2026-12-17T10:00:48.000Z",
-        "summary": "SOLD OUTとなっておりました「SUPER★DRAGON DRA FES 2026」12月19日(土)東京公演につきまして、 機材席の一部開放に伴い、若干数ではございますが、追加販売が決定いたしました。 12月18日 […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報 first appeared o",
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
         "groups": [
-          "SUPER★DRAGON"
+          "超特急"
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "c8eadc0408d23267",
-        "title": "Number_i、SUPER★DRAGONら出演！北山宏光＆原菜乃華がMCを務める音楽番組『Music Genes』がスタート",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000939813/",
-        "publishedAt": "2026-12-17T04:30:44.000Z",
-        "summary": "音楽の歴史を辿りながら、その“遺伝子＝Genes”を受け継ぎ進化させる、あらたな才能を紹介する...",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "88b0b94bf6b73bad",
-        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12168/",
-        "publishedAt": "2026-12-15T14:00:01.000Z",
-        "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "af949395801bb0f2",
-        "title": "SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11696/",
-        "publishedAt": "2026-12-14T12:00:46.000Z",
-        "summary": "SUPER★DRAGON Major 2nd Album「STAR」 2026年12月9日（水）発売 SUPER★DRAGON「本能」 10月30日(金) 先行配信リリース！ […] The post SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新 first appeared on",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12182/",
-        "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "M!LK": [
-      {
-        "id": "3fc94dc884529d16",
-        "title": "M!LK山中柔太朗モードメイク×ボリューム襟フリルの“貴族の肖像画”ような佇まいを披露！「さすが国宝級の美しさ」「絵画のように美しい」「芸術的で麗しい」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000940266/",
-        "publishedAt": "2026-12-17T09:50:56.000Z",
-        "summary": "M!LKの山中柔太朗が、12月23日発売のファッション誌『ViVi』2月号増刊の表紙を飾ることが発表...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "9baefc3061860e3b",
-        "title": "『恋とき』ロスを癒す！向井康二・山中柔太朗・大森元貴の魅力が大渋滞！コスプレ、防災頭巾、凛々しい和装姿から仲良し3ショットまでオフショットを厳選",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000939819/",
-        "publishedAt": "2026-12-17T08:06:49.000Z",
-        "summary": "12月15日、ドラマ『いろはの恋は時代をかける』（TBS系）の最終回が放送された。300年の時を越...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "c2ac3e747e87d111",
-        "title": "M!LK5人がスーツ姿で肩を組んでぴょんぴょん！仲良くはしゃぐ姿とクールに決めたソロショットのギャップに「全員メロい」「スーツまじでかっこいい」「個性大爆発」と反響",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000939934/",
-        "publishedAt": "2026-12-17T05:28:37.000Z",
-        "summary": "M!LKが出演するフジテレビ初の冠総合バラエティー特番『M!LKしようぜ！』（12月30日23時～放送...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "bd552889383dcb33",
-        "title": "M!LK・山中柔太朗、狂気と繊細さが交錯するダークな役柄に挑戦 初単独主演ドラマ『週刊連載Fの大罪』のティザー映像解禁",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261216-5550253/",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "summary": "M!LKの山中柔太朗が初単独主演を務めるカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(2027年1月6日スタート、毎週水曜23:00～)のティザー映像と第1話の場面写真が16日、公開された。また、オープニング曲が5人組フューチャーソウルバンド・luvの新曲「ink」に決定した。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "d5bd08e6b21ef7d3",
-        "title": "吉田仁人、M!LKを続けることへの思いと覚悟「求めていただける限り」「結果を残さないといけない」",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261216-5549217/",
-        "publishedAt": "2026-12-15T20:00:00.000Z",
-        "summary": "東海テレビ・フジテレビ系土ドラ『いま「余生」って言いました?』(1月9日スタート、毎週土曜23:40～)で、磯山さやか演じる主人公に真っすぐ思いをぶつける年下の男性・緑川を演じるM!LKの吉田仁人。年齢や立場にとらわれずに生きるという作品のテーマを入り口に、アイドルとしての活動への考え方、俳優としての役への向き合い方、磯山の座長ぶりなどを聞いた。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
       }
     ],
     "EBiDAN": [
-      {
-        "id": "db6c4c5225077cd5",
-        "title": "EBiDAN「Yes! 東京」をマスコット達がダンス！キレッキレな“ハローキティ”やイケメンすぎる“しまじろう”に短い手足で機敏に踊るベイスターズマスコットなどを紹介",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000939488/",
-        "publishedAt": "2026-12-17T05:33:48.000Z",
-        "summary": "EBiDAN（恵比寿学園男子部）が初出場の『第77回NHK紅白歌合戦』で披露する「Yes! 東京」を、各...",
-        "groups": [
-          "EBiDAN"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
       {
         "id": "00a3daa2b8a08aca",
         "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
@@ -431,6 +404,21 @@
         "articleUrl": "https://super-dragon.jp/news/news11875/",
         "publishedAt": "2026-11-14T11:00:39.000Z",
         "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8c1bb579c42e7230",
+        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11974/",
+        "publishedAt": "2026-11-12T07:00:06.000Z",
+        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
         "groups": [
           "EBiDAN",
           "SUPER★DRAGON"
