@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T22:03:58.455Z",
+  "updatedAt": "2026-12-18T05:21:05.137Z",
   "articles": [
     {
-      "id": "6154fa7ff29ce603",
-      "title": "佐野勇斗主演『ディアマミー』キービジュアル公開 総勢16名がカーネーションとともに集結",
-      "sourceName": "リアルサウンド 映画部",
-      "sourceUrl": "https://realsound.jp/movie/feed",
-      "articleUrl": "https://realsound.jp/movie/2026/12/post-2617332.html",
-      "publishedAt": "2026-12-17T21:00:40.000Z",
-      "summary": "2027年1月17日より日本テレビ系で放送がスタートする佐野勇斗主演の日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』のキービジュアルが公開された。 本作は、日本テレビの連続ドラマ『大病院占拠』『新空港占拠",
+      "id": "0290790b02c78a00",
+      "title": "M!LK5人が個性あふれる私服姿でダンス！佐野勇斗は色っぽくウインク、吉田仁人は曽野舜太のおちゃめな動きに大笑い「全員イケメン」「最後のキメ顔たまらん」「あいかわらず年下組がうるさすぎるw」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000940636/",
+      "publishedAt": "2026-12-18T04:39:06.000Z",
+      "summary": "M!LKの公式TikTokが更新され、メンバー5人が個性あふれる私服姿でダンスを披露する動画が公開...",
       "groups": [
         "M!LK"
       ],
@@ -18,6 +18,157 @@
       "memberMatches": [
         {
           "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "45ca383aae28f085",
+      "title": "M!LK吉田仁人『GIANNA HOMMES』表紙ビジュアル解禁！ビハインドをおさめたリール動画も話題",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000940483/",
+      "publishedAt": "2026-12-18T03:00:34.000Z",
+      "summary": "M!LKの吉田仁人が、12月24日発売のメンズハイファッション誌『GIANNA HOMMES ISSUE06』の表紙...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "623cb039b282b65d",
+      "title": "『第68回 輝く！日本レコード大賞』「特別賞」を受賞したEBiDAN、&TEAM、ハロー！プロジェクトの出演が決定！歌唱曲も解禁",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000940597/",
+      "publishedAt": "2026-12-18T03:00:04.000Z",
+      "summary": "『第68回 輝く！日本レコード大賞』が、12月30日17時30分から4時間半にわたって東京・渋谷の...",
+      "groups": [
+        "EBiDAN"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "6ade91fb473c2594",
+      "title": "『第68回 輝く！日本レコード大賞』、「特別賞」受賞のEBiDAN、&TEAM、ハロー！プロジェクトの出演決定",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1110933",
+      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "summary": "TBSでは『第68回 輝く！日本レコード大賞』を、2026年12月30日（水）午後5時30分より4時間半にわたって東京・渋谷の新国立劇場より生放送でお届けする。 このたび、「特別賞」を受賞したEBiDAN、&TEAM、ハロー！プロジェクトの出演が決定した。今年の音楽シーンを大いに盛り上げた3組が、『日本レコード大賞』のステージでパフォーマンスを披露する。 今",
+      "groups": [
+        "EBiDAN",
+        "超特急",
+        "M!LK",
+        "Lienel"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "48e279e7d8262ef4",
+      "title": "M!LK吉田仁人の“甘い微笑み”頬杖ショットにファン悶絶！柔らかな眼差しでじっとこちらを見つめる姿に「目合った全員が恋に落ちる」「俺が好きなんでしょ？って言ってそう」「え、髪型かっこいい」の声",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000940543/",
+      "publishedAt": "2026-12-18T02:33:49.000Z",
+      "summary": "文化放送『M!LK 吉田仁人のレコメン！』の公式Xが更新され、12月17日放送回のオフショットが公...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "4c160caf7d14c214",
+      "title": "M!LK吉田仁人『BAILA』特別版表紙に登場！テーマは「好きな人と過ごした何気ないあの日のこと」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000940425/",
+      "publishedAt": "2026-12-18T01:00:38.000Z",
+      "summary": "M!LKの吉田仁人が、8月28日発売の女性ファッション誌『BAILA』（バイラ）2027年2・3月合併号特...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "7f46cbd7412107b6",
+      "title": "M!LK山中柔太朗が大西礼芳（160cm）と並ぶ身長差際立つ2ショット！「頭ひとつ分くらい身長高いのメロい」「結構身長差あってやばい」と反響",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000940383/",
+      "publishedAt": "2026-12-17T23:15:26.000Z",
+      "summary": "M!LK山中柔太朗が大西礼芳と並ぶ2ショットが、TBS系ドラマ『いろはの恋は時代をかける』の公式...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "cf2e5ca0c3d4c49c",
+      "title": "満面の笑みを浮かべる磯山さやかの両脇に吉田仁人と小池徹平 ドラマ『いま「余生」って言いました?』メインビジュアル公開",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261218-5559345/",
+      "publishedAt": "2026-12-17T23:00:00.000Z",
+      "summary": "東海テレビ・フジテレビ系ドラマ『いま「余生」って言いました?』(2027年1月9日スタート 毎週土曜23:40〜)のメインビジュアルが公開された。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
           "group": "M!LK",
           "status": "active"
         }
@@ -60,54 +211,10 @@
       "memberMatches": []
     },
     {
-      "id": "3fc94dc884529d16",
-      "title": "M!LK山中柔太朗モードメイク×ボリューム襟フリルの“貴族の肖像画”ような佇まいを披露！「さすが国宝級の美しさ」「絵画のように美しい」「芸術的で麗しい」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000940266/",
-      "publishedAt": "2026-12-17T09:50:56.000Z",
-      "summary": "M!LKの山中柔太朗が、12月23日発売のファッション誌『ViVi』2月号増刊の表紙を飾ることが発表...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "9baefc3061860e3b",
-      "title": "『恋とき』ロスを癒す！向井康二・山中柔太朗・大森元貴の魅力が大渋滞！コスプレ、防災頭巾、凛々しい和装姿から仲良し3ショットまでオフショットを厳選",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000939819/",
-      "publishedAt": "2026-12-17T08:06:49.000Z",
-      "summary": "12月15日、ドラマ『いろはの恋は時代をかける』（TBS系）の最終回が放送された。300年の時を越...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "de823a192aba6e11",
       "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
       "publishedAt": "2026-12-16T20:00:00.000Z",
       "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
@@ -302,20 +409,6 @@
       "summary": "2026年の世相を漢字一字で表現する「今年の漢字」(日本漢字能力検定協会主催)がきょう14日、京都・清水寺で発表される。この1年のニュースを振り返りながら、上位に入りそうな漢字を記者の独断で予想。さらに、その中から本命の一字を選んでみたい。",
       "groups": [
         "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "fbe312c5902edb95",
-      "title": "『稜海しました！超特急QR』2回目の公開収録公式レポート！「むせび泣きオーケストラ」？",
-      "sourceName": "Edge Line",
-      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
-      "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209865",
-      "publishedAt": "2026-12-13T03:23:11.000Z",
-      "summary": "ラジオ番組『稜海しました！超特急QR』（文化放送）放送2周年を記念したイベント「『稜海しました！超特急QR』がなんだかんだの放送2周年を記念して公開録音をニッショーホールで開催します。というタイトル」が12月12日に東...",
-      "groups": [
-        "超特急"
       ],
       "statuses": [],
       "memberMatches": []
@@ -1361,20 +1454,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "b33204e5b8b18e79",
-      "title": "超特急「エトランス・フィーバー」配信開始、“誰もが主役になれる”と前向きなメッセージを込める",
-      "sourceName": "Bezzy",
-      "sourceUrl": "https://bezzy.jp/feed/",
-      "articleUrl": "https://bezzy.jp/2026/10/93396/",
-      "publishedAt": "2026-10-11T15:00:00.000Z",
-      "summary": "9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24枚目シングルの表題曲「エトランス・フィーバー」の先行配信をスタートさせた。 11月に待望の東京ドーム2Days公演を控える超特急の新曲「エトランス・フィーバー」は、干支をモチーフにしたユーロビート調の新たなトンチキソング。疾走感あふれるビートに乗せて「生まれ持ったキャラク",
-      "groups": [
-        "超特急"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "3dfe0e3569fcc191",

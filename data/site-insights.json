@@ -1,18 +1,22 @@
 {
-  "updatedAt": "2026-12-17T22:03:58.458Z",
+  "updatedAt": "2026-12-18T05:21:05.139Z",
   "totals": {
-    "all": 126,
-    "today": 2,
-    "week": 18
+    "all": 129,
+    "today": 9,
+    "week": 22
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 10
+      "count": 14
     },
     {
       "name": "SUPER★DRAGON",
       "count": 5
+    },
+    {
+      "name": "EBiDAN",
+      "count": 3
     },
     {
       "name": "超特急",
@@ -23,18 +27,22 @@
       "count": 1
     },
     {
-      "name": "EBiDAN",
+      "name": "Lienel",
       "count": 1
     }
   ],
   "memberRanking": [
+    {
+      "name": "吉田仁人",
+      "count": 6
+    },
     {
       "name": "佐野勇斗",
       "count": 4
     },
     {
       "name": "山中柔太朗",
-      "count": 3
+      "count": 2
     },
     {
       "name": "SHOW",
@@ -45,11 +53,15 @@
       "count": 1
     },
     {
-      "name": "吉田仁人",
+      "name": "曽野舜太",
       "count": 1
     }
   ],
   "sourceRanking": [
+    {
+      "name": "THE FIRST TIMES",
+      "count": 7
+    },
     {
       "name": "SUPER★DRAGON 公式NEWS",
       "count": 5
@@ -59,27 +71,19 @@
       "count": 4
     },
     {
-      "name": "THE FIRST TIMES",
+      "name": "マイナビニュース 芸能",
       "count": 3
     },
     {
-      "name": "マイナビニュース 芸能",
-      "count": 2
+      "name": "BARKS",
+      "count": 1
     },
     {
       "name": "Bezzy",
       "count": 1
     },
     {
-      "name": "Edge Line",
-      "count": 1
-    },
-    {
       "name": "マイナビニュース エンタメ",
-      "count": 1
-    },
-    {
-      "name": "リアルサウンド 映画部",
       "count": 1
     }
   ],
@@ -87,13 +91,13 @@
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "6154fa7ff29ce603",
-        "title": "佐野勇斗主演『ディアマミー』キービジュアル公開 総勢16名がカーネーションとともに集結",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2617332.html",
-        "publishedAt": "2026-12-17T21:00:40.000Z",
-        "summary": "2027年1月17日より日本テレビ系で放送がスタートする佐野勇斗主演の日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』のキービジュアルが公開された。 本作は、日本テレビの連続ドラマ『大病院占拠』『新空港占拠",
+        "id": "0290790b02c78a00",
+        "title": "M!LK5人が個性あふれる私服姿でダンス！佐野勇斗は色っぽくウインク、吉田仁人は曽野舜太のおちゃめな動きに大笑い「全員イケメン」「最後のキメ顔たまらん」「あいかわらず年下組がうるさすぎるw」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000940636/",
+        "publishedAt": "2026-12-18T04:39:06.000Z",
+        "summary": "M!LKの公式TikTokが更新され、メンバー5人が個性あふれる私服姿でダンスを披露する動画が公開...",
         "groups": [
           "M!LK"
         ],
@@ -105,17 +109,27 @@
             "name": "佐野勇斗",
             "group": "M!LK",
             "status": "active"
+          },
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
           }
         ]
       },
       {
-        "id": "5fd8e50e0039dbf7",
-        "title": "M!LK佐野勇斗主演ドラマ『ディアマミー』16名のキャストが集結した謎多きキービジュアル解禁",
+        "id": "45ca383aae28f085",
+        "title": "M!LK吉田仁人『GIANNA HOMMES』表紙ビジュアル解禁！ビハインドをおさめたリール動画も話題",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000940069/",
-        "publishedAt": "2026-12-17T21:00:32.000Z",
-        "summary": "M!LKの佐野勇斗が主演を務める日本テレビ系2027年1月期日曜ドラマ『ディアマミー 俺たちの母ち...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000940483/",
+        "publishedAt": "2026-12-18T03:00:34.000Z",
+        "summary": "M!LKの吉田仁人が、12月24日発売のメンズハイファッション誌『GIANNA HOMMES ISSUE06』の表紙...",
         "groups": [
           "M!LK"
         ],
@@ -124,20 +138,37 @@
         ],
         "memberMatches": [
           {
-            "name": "佐野勇斗",
+            "name": "吉田仁人",
             "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "3fc94dc884529d16",
-        "title": "M!LK山中柔太朗モードメイク×ボリューム襟フリルの“貴族の肖像画”ような佇まいを披露！「さすが国宝級の美しさ」「絵画のように美しい」「芸術的で麗しい」",
+        "id": "6ade91fb473c2594",
+        "title": "『第68回 輝く！日本レコード大賞』、「特別賞」受賞のEBiDAN、&TEAM、ハロー！プロジェクトの出演決定",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1110933",
+        "publishedAt": "2026-12-18T03:00:00.000Z",
+        "summary": "TBSでは『第68回 輝く！日本レコード大賞』を、2026年12月30日（水）午後5時30分より4時間半にわたって東京・渋谷の新国立劇場より生放送でお届けする。 このたび、「特別賞」を受賞したEBiDAN、&TEAM、ハロー！プロジェクトの出演が決定した。今年の音楽シーンを大いに盛り上げた3組が、『日本レコード大賞』のステージでパフォーマンスを披露する。 今",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK",
+          "Lienel"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "48e279e7d8262ef4",
+        "title": "M!LK吉田仁人の“甘い微笑み”頬杖ショットにファン悶絶！柔らかな眼差しでじっとこちらを見つめる姿に「目合った全員が恋に落ちる」「俺が好きなんでしょ？って言ってそう」「え、髪型かっこいい」の声",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000940266/",
-        "publishedAt": "2026-12-17T09:50:56.000Z",
-        "summary": "M!LKの山中柔太朗が、12月23日発売のファッション誌『ViVi』2月号増刊の表紙を飾ることが発表...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000940543/",
+        "publishedAt": "2026-12-18T02:33:49.000Z",
+        "summary": "文化放送『M!LK 吉田仁人のレコメン！』の公式Xが更新され、12月17日放送回のオフショットが公...",
         "groups": [
           "M!LK"
         ],
@@ -146,20 +177,20 @@
         ],
         "memberMatches": [
           {
-            "name": "山中柔太朗",
+            "name": "吉田仁人",
             "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "9baefc3061860e3b",
-        "title": "『恋とき』ロスを癒す！向井康二・山中柔太朗・大森元貴の魅力が大渋滞！コスプレ、防災頭巾、凛々しい和装姿から仲良し3ショットまでオフショットを厳選",
+        "id": "4c160caf7d14c214",
+        "title": "M!LK吉田仁人『BAILA』特別版表紙に登場！テーマは「好きな人と過ごした何気ないあの日のこと」",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000939819/",
-        "publishedAt": "2026-12-17T08:06:49.000Z",
-        "summary": "12月15日、ドラマ『いろはの恋は時代をかける』（TBS系）の最終回が放送された。300年の時を越...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000940425/",
+        "publishedAt": "2026-12-18T01:00:38.000Z",
+        "summary": "M!LKの吉田仁人が、8月28日発売の女性ファッション誌『BAILA』（バイラ）2027年2・3月合併号特...",
         "groups": [
           "M!LK"
         ],
@@ -168,33 +199,191 @@
         ],
         "memberMatches": [
           {
-            "name": "山中柔太朗",
+            "name": "吉田仁人",
             "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "EBiDAN": [
+      {
+        "id": "623cb039b282b65d",
+        "title": "『第68回 輝く！日本レコード大賞』「特別賞」を受賞したEBiDAN、&TEAM、ハロー！プロジェクトの出演が決定！歌唱曲も解禁",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000940597/",
+        "publishedAt": "2026-12-18T03:00:04.000Z",
+        "summary": "『第68回 輝く！日本レコード大賞』が、12月30日17時30分から4時間半にわたって東京・渋谷の...",
+        "groups": [
+          "EBiDAN"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "6ade91fb473c2594",
+        "title": "『第68回 輝く！日本レコード大賞』、「特別賞」受賞のEBiDAN、&TEAM、ハロー！プロジェクトの出演決定",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1110933",
+        "publishedAt": "2026-12-18T03:00:00.000Z",
+        "summary": "TBSでは『第68回 輝く！日本レコード大賞』を、2026年12月30日（水）午後5時30分より4時間半にわたって東京・渋谷の新国立劇場より生放送でお届けする。 このたび、「特別賞」を受賞したEBiDAN、&TEAM、ハロー！プロジェクトの出演が決定した。今年の音楽シーンを大いに盛り上げた3組が、『日本レコード大賞』のステージでパフォーマンスを披露する。 今",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK",
+          "Lienel"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "00a3daa2b8a08aca",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12182/",
+        "publishedAt": "2026-12-14T07:00:07.000Z",
+        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "2a6ed2dc59347eac",
+        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12158/",
+        "publishedAt": "2026-12-10T08:30:48.000Z",
+        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "超特急": [
+      {
+        "id": "6ade91fb473c2594",
+        "title": "『第68回 輝く！日本レコード大賞』、「特別賞」受賞のEBiDAN、&TEAM、ハロー！プロジェクトの出演決定",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1110933",
+        "publishedAt": "2026-12-18T03:00:00.000Z",
+        "summary": "TBSでは『第68回 輝く！日本レコード大賞』を、2026年12月30日（水）午後5時30分より4時間半にわたって東京・渋谷の新国立劇場より生放送でお届けする。 このたび、「特別賞」を受賞したEBiDAN、&TEAM、ハロー！プロジェクトの出演が決定した。今年の音楽シーンを大いに盛り上げた3組が、『日本レコード大賞』のステージでパフォーマンスを披露する。 今",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK",
+          "Lienel"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "de823a192aba6e11",
+        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
+        "publishedAt": "2026-12-16T20:00:00.000Z",
+        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
             "status": "active"
           }
         ]
       },
       {
-        "id": "bd552889383dcb33",
-        "title": "M!LK・山中柔太朗、狂気と繊細さが交錯するダークな役柄に挑戦 初単独主演ドラマ『週刊連載Fの大罪』のティザー映像解禁",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261216-5550253/",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "summary": "M!LKの山中柔太朗が初単独主演を務めるカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(2027年1月6日スタート、毎週水曜23:00～)のティザー映像と第1話の場面写真が16日、公開された。また、オープニング曲が5人組フューチャーソウルバンド・luvの新曲「ink」に決定した。",
+        "id": "b10e6e13c2be4a04",
+        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/11/95036/",
+        "publishedAt": "2026-11-15T03:00:00.000Z",
+        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
         "groups": [
-          "M!LK"
+          "超特急"
         ],
-        "statuses": [
-          "active"
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
+        "groups": [
+          "超特急"
         ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "Lienel": [
+      {
+        "id": "6ade91fb473c2594",
+        "title": "『第68回 輝く！日本レコード大賞』、「特別賞」受賞のEBiDAN、&TEAM、ハロー！プロジェクトの出演決定",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1110933",
+        "publishedAt": "2026-12-18T03:00:00.000Z",
+        "summary": "TBSでは『第68回 輝く！日本レコード大賞』を、2026年12月30日（水）午後5時30分より4時間半にわたって東京・渋谷の新国立劇場より生放送でお届けする。 このたび、「特別賞」を受賞したEBiDAN、&TEAM、ハロー！プロジェクトの出演が決定した。今年の音楽シーンを大いに盛り上げた3組が、『日本レコード大賞』のステージでパフォーマンスを披露する。 今",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK",
+          "Lienel"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "SUPER★DRAGON": [
@@ -264,163 +453,6 @@
         "publishedAt": "2026-12-11T09:00:57.000Z",
         "summary": "「SUPER★DRAGON DRA FES 2026」12月19日(土)追加公演にて+KIRARIブースの実施が決定いたしました！ ▼+KIRARIブース実施内容 ★12ヶ月プラン限定来場者プレゼント 「SUPER★DR […] The post SUPER★DRAGON DRA FES 2026 追加公演 +KIRARIブース実施のお知らせ！ first ",
         "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "超特急": [
-      {
-        "id": "de823a192aba6e11",
-        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
-        "publishedAt": "2026-12-16T20:00:00.000Z",
-        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "fbe312c5902edb95",
-        "title": "『稜海しました！超特急QR』2回目の公開収録公式レポート！「むせび泣きオーケストラ」？",
-        "sourceName": "Edge Line",
-        "sourceUrl": "https://www.edgeline-tokyo.com/feed",
-        "articleUrl": "https://www.edgeline-tokyo.com/entertainment/209865",
-        "publishedAt": "2026-12-13T03:23:11.000Z",
-        "summary": "ラジオ番組『稜海しました！超特急QR』（文化放送）放送2周年を記念したイベント「『稜海しました！超特急QR』がなんだかんだの放送2周年を記念して公開録音をニッショーホールで開催します。というタイトル」が12月12日に東...",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "EBiDAN": [
-      {
-        "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12182/",
-        "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2a6ed2dc59347eac",
-        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12158/",
-        "publishedAt": "2026-12-10T08:30:48.000Z",
-        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-11-14T11:00:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "8c1bb579c42e7230",
-        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11974/",
-        "publishedAt": "2026-11-12T07:00:06.000Z",
-        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
-        "groups": [
-          "EBiDAN",
           "SUPER★DRAGON"
         ],
         "statuses": [],
