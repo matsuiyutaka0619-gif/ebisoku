@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-18T12:43:57.419Z",
+  "updatedAt": "2026-12-18T21:58:24.508Z",
   "totals": {
-    "all": 128,
-    "today": 12,
-    "week": 22
+    "all": 126,
+    "today": 0,
+    "week": 20
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 15
+      "count": 13
     },
     {
       "name": "SUPER★DRAGON",
       "count": 5
     },
     {
-      "name": "超特急",
-      "count": 3
+      "name": "EBiDAN",
+      "count": 2
     },
     {
-      "name": "EBiDAN",
+      "name": "超特急",
       "count": 2
     }
   ],
@@ -30,11 +30,7 @@
     },
     {
       "name": "塩﨑太智",
-      "count": 4
-    },
-    {
-      "name": "タクヤ",
-      "count": 1
+      "count": 3
     },
     {
       "name": "リョウガ",
@@ -55,11 +51,11 @@
   ],
   "sourceRanking": [
     {
-      "name": "THE FIRST TIMES",
-      "count": 6
+      "name": "SUPER★DRAGON 公式NEWS",
+      "count": 5
     },
     {
-      "name": "SUPER★DRAGON 公式NEWS",
+      "name": "THE FIRST TIMES",
       "count": 5
     },
     {
@@ -77,15 +73,33 @@
     {
       "name": "Bezzy",
       "count": 1
-    },
-    {
-      "name": "リアルサウンド 音楽",
-      "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "f4a66c4ba24a40b9",
+        "title": "M!LK吉田仁人主演ドラマ『溺愛』最終話で真白（吉田）と皐月（桃月なしこ）が週末に初デート！あらすじ＆場面写真15点公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000941126/",
+        "publishedAt": "2026-12-18T14:30:11.000Z",
+        "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～ 実は、最強ヒーロー ～』より、第9話（12月25...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "f862a9081c495383",
         "title": "吉田仁人が身長156cm＆161cm女優と並んだドラマオフショットに「身長差メロい」「えくぼがかわいい」「スーツかっこいい」と歓喜の声",
@@ -153,20 +167,6 @@
         ]
       },
       {
-        "id": "dc3d21e584e9d8d4",
-        "title": "『第77回NHK紅白歌合戦』曲目決定 Ado、Mrs. GREEN APPLE、M!LK、きゃりーぱみゅぱみゅらメドレー披露",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2620473.html",
-        "publishedAt": "2026-12-18T09:18:35.000Z",
-        "summary": "『第77回NHK紅白歌合戦』（NHK総合）の曲目が発表となった。 Adoは、1979年に松原みきが発表した「真夜中のドア～Stay With Me」を歌唱。自身初の世界ツアーでも披露した同曲を紅白で届ける。また、キタ",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
         "id": "189767372ba57fca",
         "title": "「どうしても出たいとマネージャーに」M!LK塩崎太智、出演志願で『ミリオネア』参戦 地元・和歌山の“ガチ友達”と家族旅行の資金1000万円獲得目指す",
         "sourceName": "マイナビニュース エンタメ",
@@ -208,34 +208,6 @@
           {
             "name": "リョウガ",
             "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "e63f164444740ac2",
-        "title": "M!LK吉田仁人＆超特急・草川拓弥がパーカー姿でお揃いポーズ！クールな眼差しを向ける“兄弟”2ショットに「本当の兄弟みたい」「雰囲気が似てる」「この兄弟の幼なじみになりたい」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000940698/",
-        "publishedAt": "2026-12-18T08:24:31.000Z",
-        "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～実は、最強ヒーロー～』の公式Instagramが更新さ...",
-        "groups": [
-          "超特急",
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
             "status": "active"
           }
         ]
@@ -284,6 +256,20 @@
         "articleUrl": "https://bezzy.jp/2026/11/95036/",
         "publishedAt": "2026-11-15T03:00:00.000Z",
         "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
         "groups": [
           "超特急"
         ],
