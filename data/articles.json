@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-18T21:58:24.506Z",
+  "updatedAt": "2026-12-19T05:10:00.764Z",
   "articles": [
+    {
+      "id": "a4f20988b454f012",
+      "title": "M!LK曽野舜太、イタリアで「実は飲める」と言われ…まさかの体験「イタリアの方が大笑いしていて…」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261219-5569580/",
+      "publishedAt": "2026-12-19T05:00:00.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKの曽野舜太が、1st写真集『曽野まんま』(SDP)の発売記念囲み取材に出席し、写真集の撮影で訪れたイタリアでの思わぬハプニングを明かした。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "882aeaedb763a18c",
+      "title": "M!LK5人の破壊力抜群な“前髪ありビジュ”を厳選！王子様感溢れる甘めヘアから色気漂う長めバングまで",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000937385/",
+      "publishedAt": "2026-12-19T02:00:41.000Z",
+      "summary": "前髪を下ろすことで、かわいらしさが増したり、色っぽさが際立ったりと、ヘアスタイルからもさ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "1939fa38499236ce",
+      "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
+      "publishedAt": "2026-12-19T01:00:00.000Z",
+      "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
+      "groups": [
+        "超特急"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "84bb85db7ee251cd",
+      "title": "SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12217/",
+      "publishedAt": "2026-12-19T00:00:29.000Z",
+      "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、腰の負傷の為、本日開催の「SUPER★DRAGON DRA FES 2026 追加公演」(東京都：豊洲PIT)に関 […] The post SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ first appeared on ",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "ジャン海渡",
+          "group": "SUPER★DRAGON",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "f4a66c4ba24a40b9",
       "title": "M!LK吉田仁人主演ドラマ『溺愛』最終話で真白（吉田）と皐月（桃月なしこ）が週末に初デート！あらすじ＆場面写真15点公開",
@@ -90,28 +162,6 @@
       ]
     },
     {
-      "id": "16574910178b6984",
-      "title": "超特急リョウガ、新曲「エトランス・フィーバー」の振り付けに驚愕！「どうやったらこんなの思いつくんだ」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941003/",
-      "publishedAt": "2026-12-18T09:30:19.000Z",
-      "summary": "超特急が、12⽉22⽇発売の『JUNON』2⽉号に登場。臨時増刊版（※）では、彼らが表紙（※メイン写...",
-      "groups": [
-        "超特急"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "リョウガ",
-          "group": "超特急",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "189767372ba57fca",
       "title": "「どうしても出たいとマネージャーに」M!LK塩崎太智、出演志願で『ミリオネア』参戦 地元・和歌山の“ガチ友達”と家族旅行の資金1000万円獲得目指す",
       "sourceName": "マイナビニュース エンタメ",
@@ -119,28 +169,6 @@
       "articleUrl": "https://news.mynavi.jp/article/20261218-5565587/",
       "publishedAt": "2026-12-18T09:00:00.000Z",
       "summary": "「前回の放送を見て、どうしても出たいとマネージャーに伝えた」――二宮和也が司会を務めるフジテレビ系クイズ特番『クイズ＄ミリオネア』(1月1日17:00～21:30)に、M!LKの塩崎太智が参戦。地元・和歌山の同級生という“ガチ友達”をブレインに迎え、家族旅行の資金獲得を目指す。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "塩﨑太智",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "b983a483bed6d132",
-      "title": "塩﨑太智＆小芝風花カップルのおうちデート！メガネ×パーカーの彼氏感に「大ちゃんオフ感あってたまらない」「メロすぎる」「かわいいふたり」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000940960/",
-      "publishedAt": "2026-12-18T08:47:27.000Z",
-      "summary": "2027年1月スタートのTBS系火曜ドラマ『焼肉の女 綾門寺赤奈』（毎週火曜よる10時放送）の公式I...",
       "groups": [
         "M!LK"
       ],
@@ -187,8 +215,8 @@
     {
       "id": "cf2e5ca0c3d4c49c",
       "title": "満面の笑みを浮かべる磯山さやかの両脇に吉田仁人と小池徹平 ドラマ『いま「余生」って言いました?』メインビジュアル公開",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261218-5559345/",
       "publishedAt": "2026-12-17T23:00:00.000Z",
       "summary": "東海テレビ・フジテレビ系ドラマ『いま「余生」って言いました?』(2027年1月9日スタート 毎週土曜23:40〜)のメインビジュアルが公開された。",
@@ -2062,21 +2090,6 @@
       "articleUrl": "https://super-dragon.jp/news/news11490/",
       "publishedAt": "2026-08-04T01:31:46.000Z",
       "summary": "8月13日(木)〜8月16日(日) 開催「EBiDAN THE LIVE 2026 15th Anniversary」にて、ファンクラブブースの実施が決定！ EBiDANオフィシャルサイトと、ご入会中のグループファンクラ […] The post 「EBiDAN THE LIVE 2026 15th Anniversary」にてファンクラブブース実施決定！ ",
-      "groups": [
-        "EBiDAN",
-        "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "758b89a7e6c56198",
-      "title": "【+KIRARI】「EBiDAN THE LIVE 2026 15th Anniversary」スクラッチ開催のお知らせ!!!",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11484/",
-      "publishedAt": "2026-08-04T01:30:18.000Z",
-      "summary": "「EBiDAN THE LIVE 2026 15th Anniversary」の開催を記念して、+KIRARI会員の方であればどなたでもご参加いただけるスクラッチを開催！ 開催期間を2回に分け、「EBiDAN Style […] The post 【+KIRARI】「EBiDAN THE LIVE 2026 15th Anniversary」スクラッチ開催の",
       "groups": [
         "EBiDAN",
         "SUPER★DRAGON"

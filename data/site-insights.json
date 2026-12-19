@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-18T21:58:24.508Z",
+  "updatedAt": "2026-12-19T05:10:00.766Z",
   "totals": {
-    "all": 126,
-    "today": 0,
-    "week": 20
+    "all": 127,
+    "today": 4,
+    "week": 22
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 13
+      "count": 14
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 5
+      "count": 6
     },
     {
       "name": "EBiDAN",
@@ -30,10 +30,14 @@
     },
     {
       "name": "塩﨑太智",
-      "count": 3
+      "count": 2
     },
     {
-      "name": "リョウガ",
+      "name": "曽野舜太",
+      "count": 2
+    },
+    {
+      "name": "ジャン海渡",
       "count": 1
     },
     {
@@ -43,32 +47,28 @@
     {
       "name": "山中柔太朗",
       "count": 1
-    },
-    {
-      "name": "曽野舜太",
-      "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
+      "count": 6
+    },
+    {
+      "name": "マイナビニュース エンタメ",
       "count": 5
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 5
+      "count": 4
     },
     {
-      "name": "マイナビニュース エンタメ",
-      "count": 4
+      "name": "マイナビニュース テレビ",
+      "count": 3
     },
     {
       "name": "マイナビニュース 芸能",
       "count": 3
-    },
-    {
-      "name": "マイナビニュース テレビ",
-      "count": 2
     },
     {
       "name": "Bezzy",
@@ -78,6 +78,42 @@
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "a4f20988b454f012",
+        "title": "M!LK曽野舜太、イタリアで「実は飲める」と言われ…まさかの体験「イタリアの方が大笑いしていて…」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261219-5569580/",
+        "publishedAt": "2026-12-19T05:00:00.000Z",
+        "summary": "5人組ダンスボーカルグループ・M!LKの曽野舜太が、1st写真集『曽野まんま』(SDP)の発売記念囲み取材に出席し、写真集の撮影で訪れたイタリアでの思わぬハプニングを明かした。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "882aeaedb763a18c",
+        "title": "M!LK5人の破壊力抜群な“前髪ありビジュ”を厳選！王子様感溢れる甘めヘアから色気漂う長めバングまで",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000937385/",
+        "publishedAt": "2026-12-19T02:00:41.000Z",
+        "summary": "前髪を下ろすことで、かわいらしさが増したり、色っぽさが際立ったりと、ヘアスタイルからもさ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "f4a66c4ba24a40b9",
         "title": "M!LK吉田仁人主演ドラマ『溺愛』最終話で真白（吉田）と皐月（桃月なしこ）が週末に初デート！あらすじ＆場面写真15点公開",
@@ -143,74 +179,22 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "98ce2d0109bd38d2",
-        "title": "M!LK曽野舜太、冠特番『M!LKしようぜ！』の見せ場を予告！「ぜひ僕の推理力に注目してほしいです。カットされてなければ（笑）」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941036/",
-        "publishedAt": "2026-12-18T09:50:40.000Z",
-        "summary": "M!LKが『JUNON』2⽉号（12⽉22⽇発売）に登場。誌面では、12月30日に放送される冠特番『M!LKし...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "189767372ba57fca",
-        "title": "「どうしても出たいとマネージャーに」M!LK塩崎太智、出演志願で『ミリオネア』参戦 地元・和歌山の“ガチ友達”と家族旅行の資金1000万円獲得目指す",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261218-5565587/",
-        "publishedAt": "2026-12-18T09:00:00.000Z",
-        "summary": "「前回の放送を見て、どうしても出たいとマネージャーに伝えた」――二宮和也が司会を務めるフジテレビ系クイズ特番『クイズ＄ミリオネア』(1月1日17:00～21:30)に、M!LKの塩崎太智が参戦。地元・和歌山の同級生という“ガチ友達”をブレインに迎え、家族旅行の資金獲得を目指す。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "塩﨑太智",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
       }
     ],
     "超特急": [
       {
-        "id": "16574910178b6984",
-        "title": "超特急リョウガ、新曲「エトランス・フィーバー」の振り付けに驚愕！「どうやったらこんなの思いつくんだ」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941003/",
-        "publishedAt": "2026-12-18T09:30:19.000Z",
-        "summary": "超特急が、12⽉22⽇発売の『JUNON』2⽉号に登場。臨時増刊版（※）では、彼らが表紙（※メイン写...",
+        "id": "1939fa38499236ce",
+        "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
+        "publishedAt": "2026-12-19T01:00:00.000Z",
+        "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
         "groups": [
           "超特急"
         ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "リョウガ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
       },
       {
         "id": "de823a192aba6e11",
@@ -272,6 +256,87 @@
         "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
         "groups": [
           "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "SUPER★DRAGON": [
+      {
+        "id": "84bb85db7ee251cd",
+        "title": "SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12217/",
+        "publishedAt": "2026-12-19T00:00:29.000Z",
+        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、腰の負傷の為、本日開催の「SUPER★DRAGON DRA FES 2026 追加公演」(東京都：豊洲PIT)に関 […] The post SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ first appeared on ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "ジャン海渡",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-12-18T08:30:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "9600962e5cef10f0",
+        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12207/",
+        "publishedAt": "2026-12-17T10:00:48.000Z",
+        "summary": "SOLD OUTとなっておりました「SUPER★DRAGON DRA FES 2026」12月19日(土)東京公演につきまして、 機材席の一部開放に伴い、若干数ではございますが、追加販売が決定いたしました。 12月18日 […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報 first appeared o",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "88b0b94bf6b73bad",
+        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12168/",
+        "publishedAt": "2026-12-15T14:00:01.000Z",
+        "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "af949395801bb0f2",
+        "title": "SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11696/",
+        "publishedAt": "2026-12-14T12:00:46.000Z",
+        "summary": "SUPER★DRAGON Major 2nd Album「STAR」 2026年12月9日（水）発売 SUPER★DRAGON「本能」 10月30日(金) 先行配信リリース！ […] The post SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新 first appeared on",
+        "groups": [
+          "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []
@@ -346,80 +411,6 @@
         "articleUrl": "https://super-dragon.jp/news/news11974/",
         "publishedAt": "2026-11-12T07:00:06.000Z",
         "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "SUPER★DRAGON": [
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-12-18T08:30:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "9600962e5cef10f0",
-        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12207/",
-        "publishedAt": "2026-12-17T10:00:48.000Z",
-        "summary": "SOLD OUTとなっておりました「SUPER★DRAGON DRA FES 2026」12月19日(土)東京公演につきまして、 機材席の一部開放に伴い、若干数ではございますが、追加販売が決定いたしました。 12月18日 […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報 first appeared o",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "88b0b94bf6b73bad",
-        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12168/",
-        "publishedAt": "2026-12-15T14:00:01.000Z",
-        "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "af949395801bb0f2",
-        "title": "SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11696/",
-        "publishedAt": "2026-12-14T12:00:46.000Z",
-        "summary": "SUPER★DRAGON Major 2nd Album「STAR」 2026年12月9日（水）発売 SUPER★DRAGON「本能」 10月30日(金) 先行配信リリース！ […] The post SUPER★DRAGON Major 2nd Album「STAR」2026年12月9日（水）発売決定！※12月14日更新 first appeared on",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12182/",
-        "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
         "groups": [
           "EBiDAN",
           "SUPER★DRAGON"
