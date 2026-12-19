@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:02:51.790Z",
+  "updatedAt": "2026-12-19T21:16:40.384Z",
   "articles": [
     {
       "id": "e0577309d80cfbc1",
@@ -344,28 +344,6 @@
       "memberMatches": [
         {
           "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "d5bd08e6b21ef7d3",
-      "title": "吉田仁人、M!LKを続けることへの思いと覚悟「求めていただける限り」「結果を残さないといけない」",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261216-5549217/",
-      "publishedAt": "2026-12-15T20:00:00.000Z",
-      "summary": "東海テレビ・フジテレビ系土ドラ『いま「余生」って言いました?』(1月9日スタート、毎週土曜23:40～)で、磯山さやか演じる主人公に真っすぐ思いをぶつける年下の男性・緑川を演じるM!LKの吉田仁人。年齢や立場にとらわれずに生きるという作品のテーマを入り口に、アイドルとしての活動への考え方、俳優としての役への向き合い方、磯山の座長ぶりなどを聞いた。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
           "group": "M!LK",
           "status": "active"
         }
