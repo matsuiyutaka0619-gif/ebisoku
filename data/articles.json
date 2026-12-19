@@ -1,6 +1,130 @@
 {
-  "updatedAt": "2026-12-19T05:10:00.764Z",
+  "updatedAt": "2026-12-19T12:04:09.175Z",
   "articles": [
+    {
+      "id": "1a926106fe2e38fc",
+      "title": "佐野勇斗『Oggi』特別版で初表紙＆8ページ大特集！俳優として、M!LKとして、ふたつの夢が重なる新年へ",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000941550/",
+      "publishedAt": "2026-12-19T12:00:02.000Z",
+      "summary": "12月25日発売の『Oggi』2月号特別版で、M!LKの佐野勇斗がOggiで初めて表紙を飾る。 ■飾らない...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "f53b324863a48b22",
+      "title": "「真面目に聞いてるくせに、たいしてできてないよね(笑)」クラスメイトにバカにされて怒りあらわ…リスナーの“決意表明”にM!LK吉田仁人も共感「一番強いパワーかも」「絶対ある」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261219-5545341/",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "summary": "「物理の授業を真面目に聞いてるくせに、たいしてできてないよね(笑)」――アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。クラスメイトに陰口を叩かれた受験生リスナーにエールを送った。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "f1793bcf5ad5b2df",
+      "title": "【レポート】M!LK曽野舜太、1st写真集発売記念イベントでイタリア語でメッセージするも会場の反応に「この空気になりますよね（笑）」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/report/0000941479/",
+      "publishedAt": "2026-12-19T08:15:29.000Z",
+      "summary": "M!LKの曽野舜太が、1st写真集『曽野まんま』の発売を記念して、12月19日に東京・ベルサール渋...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "5cc172807c5811f6",
+      "title": "吉田仁人のアンニュイで色気漂う振り向きショットに「ない記憶蘇った」「その目に見透かされたい」「“掴めそうで掴めない彼”設定良すぎる」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000941474/",
+      "publishedAt": "2026-12-19T07:27:43.000Z",
+      "summary": "M!LK吉田仁人がアンニュイな振り向きショットを雑誌『BAILA』で披露した。 ■無造作に乱れた前...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "992b63916d61984d",
+      "title": "M!LKモードで高貴なモノクロコーデでクールな視線を向けた姿に「黒髪の佐野さん最強すぎる」「圧倒的オーラ」「無限に見ていられるビジュの良さ」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000941378/",
+      "publishedAt": "2026-12-19T05:34:21.000Z",
+      "summary": "ファッション誌『GIANNA BOYFRIEND』の公式Xで、2027年2月10日に発売されるアニバーサリーブッ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "cb600beeea736459",
+      "title": "吉田仁人が机に腰をかけた不意打ちショットに「猫背＆足プラプラかわいい」の声！頭ひとつ分の身長＆体格差目立つオフィスオフショットも「スーツ姿かっこいい」「ニコニコで撮影してくれるのメロい」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000941338/",
+      "publishedAt": "2026-12-19T05:15:33.000Z",
+      "summary": "■女性キャスト4人をニコニコと撮影する吉田の後ろ姿も ダークスーツをスマートに着こなした吉...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "a4f20988b454f012",
       "title": "M!LK曽野舜太、イタリアで「実は飲める」と言われ…まさかの体験「イタリアの方が大笑いしていて…」",
@@ -74,98 +198,10 @@
       ]
     },
     {
-      "id": "f4a66c4ba24a40b9",
-      "title": "M!LK吉田仁人主演ドラマ『溺愛』最終話で真白（吉田）と皐月（桃月なしこ）が週末に初デート！あらすじ＆場面写真15点公開",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941126/",
-      "publishedAt": "2026-12-18T14:30:11.000Z",
-      "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～ 実は、最強ヒーロー ～』より、第9話（12月25...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "f862a9081c495383",
-      "title": "吉田仁人が身長156cm＆161cm女優と並んだドラマオフショットに「身長差メロい」「えくぼがかわいい」「スーツかっこいい」と歓喜の声",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941112/",
-      "publishedAt": "2026-12-18T10:26:45.000Z",
-      "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 ～実は、最強ヒーロー～』（TOKYO MX）の公式Xが12...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "fd1bce277c24eb8a",
-      "title": "同じ大学を目指す友人が指定校推薦で合格…自分は模試の判定が思うように上がらず焦る高3リスナー M!LK吉田仁人、受験生の深刻な悩みも真剣回答「僕も受験は…」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261218-5545295/",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "summary": "「模試の判定も上がらず、どんどん追い詰められている」――アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。大学受験を控える高校3年生のリスナーにアドバイスを送った。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "98ce2d0109bd38d2",
-      "title": "M!LK曽野舜太、冠特番『M!LKしようぜ！』の見せ場を予告！「ぜひ僕の推理力に注目してほしいです。カットされてなければ（笑）」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941036/",
-      "publishedAt": "2026-12-18T09:50:40.000Z",
-      "summary": "M!LKが『JUNON』2⽉号（12⽉22⽇発売）に登場。誌面では、12月30日に放送される冠特番『M!LKし...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "189767372ba57fca",
       "title": "「どうしても出たいとマネージャーに」M!LK塩崎太智、出演志願で『ミリオネア』参戦 地元・和歌山の“ガチ友達”と家族旅行の資金1000万円獲得目指す",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261218-5565587/",
       "publishedAt": "2026-12-18T09:00:00.000Z",
       "summary": "「前回の放送を見て、どうしても出たいとマネージャーに伝えた」――二宮和也が司会を務めるフジテレビ系クイズ特番『クイズ＄ミリオネア』(1月1日17:00～21:30)に、M!LKの塩崎太智が参戦。地元・和歌山の同級生という“ガチ友達”をブレインに迎え、家族旅行の資金獲得を目指す。",
@@ -201,8 +237,8 @@
     {
       "id": "267a95c87e5c7911",
       "title": "『紅白歌合戦』曲目発表【一覧】 M!LK＆ミセスはスペシャルメドレー、BE:FIRSTはジャクソン5の名曲をカバー",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261218-5565508/",
       "publishedAt": "2026-12-18T08:14:55.000Z",
       "summary": "NHKは18日、大みそかに放送する『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)の出場歌手の曲目を発表した。",
