@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-20T12:13:43.458Z",
+  "updatedAt": "2026-12-20T17:20:49.000Z",
   "totals": {
-    "all": 127,
-    "today": 5,
-    "week": 23
+    "all": 130,
+    "today": 3,
+    "week": 27
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 13
+      "count": 15
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 7
+      "count": 9
     },
     {
       "name": "超特急",
@@ -25,34 +25,38 @@
   ],
   "memberRanking": [
     {
+      "name": "佐野勇斗",
+      "count": 6
+    },
+    {
       "name": "塩﨑太智",
-      "count": 3
+      "count": 4
     },
     {
       "name": "吉田仁人",
       "count": 3
     },
     {
-      "name": "佐野勇斗",
+      "name": "山中柔太朗",
       "count": 3
     },
     {
-      "name": "ジャン海渡",
-      "count": 1
-    },
-    {
-      "name": "山中柔太朗",
-      "count": 1
-    },
-    {
       "name": "曽野舜太",
+      "count": 2
+    },
+    {
+      "name": "ジャン海渡",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 7
+      "count": 8
+    },
+    {
+      "name": "THE FIRST TIMES",
+      "count": 5
     },
     {
       "name": "マイナビニュース エンタメ",
@@ -64,14 +68,18 @@
     },
     {
       "name": "マイナビニュース 芸能",
-      "count": 4
-    },
-    {
-      "name": "THE FIRST TIMES",
       "count": 3
     },
     {
       "name": "Bezzy",
+      "count": 1
+    },
+    {
+      "name": "Edge Line",
+      "count": 1
+    },
+    {
+      "name": "リアルサウンド 音楽",
       "count": 1
     }
   ],
@@ -79,49 +87,13 @@
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "f93a2627dda0f6d3",
-        "title": "M!LKやCORTISらが集結した授賞式、ヒコロヒーが「めっちゃかっこいい人」を目撃 受賞者かと思いきや、その正体に「抜かりないの?」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261220-5559719/",
-        "publishedAt": "2026-12-20T12:00:00.000Z",
-        "summary": "お笑い芸人のヒコロヒーが、3日に放送されたTOKYO FMのラジオ番組『喋るズ「トーキョー・エフエムロヒー」』(毎週木曜20:00～20:55)で、「GQ MEN OF THE YEAR 2026」の授賞式で遭遇した男性について語った。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "ed2953b1eebb995b",
-        "title": "日曜トライアル 第56回 なぜ、M!LK塩崎太智のお辞儀はいつもより短かったのか? 雨が降りしきる中の取材でも記憶に残った“人柄と気遣い”",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/sunday_trial-56/",
-        "publishedAt": "2026-12-20T10:00:00.000Z",
-        "summary": "M!LKのメンバーを取材していると、たびたび印象に残るのが、お辞儀の深さと丁寧さだ。しかし、10日に東京・渋谷で行われたイルミネーションイベント「青の洞窟 SHIBUYA」の点灯式で、塩崎太智(※崎はたつさき)を取材した際に、ある光景が目に留まった。イベント中の何気ない振る舞いを振り返ると、そこには塩崎の人柄を感じさせる、いつもとは少し違った形の心遣いがあっ",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "塩﨑太智",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "a74b612c4240bf7b",
-        "title": "M!LK5人の“王子様サンタ”や粉まみれのサンタ姿も！私服ペアルックの佐野勇斗＆吉田仁人やプレゼントボックスを手に笑顔の佐野に寄り添う山中柔太朗などのクリスマスショットを紹介",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941793/",
-        "publishedAt": "2026-12-20T06:27:15.000Z",
-        "summary": "サンタ帽を合わせた華やかな衣装から、真っ赤なサンタ衣装で粉まみれになった姿など、クリスマ...",
+        "id": "54d004e9ac101cad",
+        "title": "M!LK Spotify10周年イベント歌唱披露で「熱すぎて“滅”」！会場先行でCM公開で裏話も",
+        "sourceName": "Edge Line",
+        "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+        "articleUrl": "https://www.edgeline-tokyo.com/entertainment/210167",
+        "publishedAt": "2026-12-20T15:04:14.000Z",
+        "summary": "アイドルグループ『M!LK』佐野勇斗、吉田仁人、塩﨑太智、山中柔太朗、曽野舜太が12月20日に東京・有明の東京ガーデンシアターでライブイベント『Spotify On Stage Tokyo 2026 -10th Ann...",
         "groups": [
           "M!LK"
         ],
@@ -131,6 +103,16 @@
         "memberMatches": [
           {
             "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "曽野舜太",
             "group": "M!LK",
             "status": "active"
           },
@@ -147,27 +129,13 @@
         ]
       },
       {
-        "id": "adb75e64e77c945c",
-        "title": "M!LK5人の“白シャツショット”が反則級のかっこよさ！爽やかな制服姿から色気たっぷりの胸元チラ見せまで、個性溢れる着こなしを厳選",
+        "id": "d8395629de78ae1f",
+        "title": "M!LK佐野勇斗、楽天モバイル新CMキャラクターに！“好きなことに没頭する瞬間”を体現したTVCM公開",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000937465/",
-        "publishedAt": "2026-12-20T02:00:57.000Z",
-        "summary": "シンプルなアイテムながら、着こなし次第でガラリと印象が変わる白シャツ。本稿では、M!LKのメ...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1a926106fe2e38fc",
-        "title": "佐野勇斗『Oggi』特別版で初表紙＆8ページ大特集！俳優として、M!LKとして、ふたつの夢が重なる新年へ",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941550/",
-        "publishedAt": "2026-12-19T12:00:02.000Z",
-        "summary": "12月25日発売の『Oggi』2月号特別版で、M!LKの佐野勇斗がOggiで初めて表紙を飾る。 ■飾らない...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000941794/",
+        "publishedAt": "2026-12-20T15:00:59.000Z",
+        "summary": "M!LK佐野勇斗が、楽天モバイルの新CMキャラクターに起用され、新TVCM「やっぱ楽モバ ギガ無制...",
         "groups": [
           "M!LK"
         ],
@@ -181,6 +149,145 @@
             "status": "active"
           }
         ]
+      },
+      {
+        "id": "3e789694975bbb23",
+        "title": "M!LK佐野勇斗のクールな表情に注目「ふざけてる僕のことが好きなファンの方も多いと思うんですけど、今回はふざけ一切なしでやってます」 楽天モバイル新CM「やっぱ楽モバ ギガ無制限最安」編が12月21日より放送",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261221-5569781/",
+        "publishedAt": "2026-12-20T15:00:00.000Z",
+        "summary": "M!LKの佐野勇斗が出演する、楽天モバイルの新CM「やっぱ楽モバ ギガ無制限最安」編が21日より放送される。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "60aa029be0afe4c9",
+        "title": "M!LK山中柔太朗が茶畑での笠を被った“かわいすぎる”茶娘姿！ベッドに寝転ぶセクシーショットやリムレスメガネでホワイトタイガーとの2ショットも",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000941960/",
+        "publishedAt": "2026-12-20T12:45:57.000Z",
+        "summary": "M!LK山中柔太朗の個人YouTubeチャンネル「劇場版 じゅうたろう」の名場面をYouTube Japanの公...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "f93a2627dda0f6d3",
+        "title": "M!LKやCORTISらが集結した授賞式、ヒコロヒーが「めっちゃかっこいい人」を目撃 受賞者かと思いきや、その正体に「抜かりないの?」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261220-5559719/",
+        "publishedAt": "2026-12-20T12:00:00.000Z",
+        "summary": "お笑い芸人のヒコロヒーが、3日に放送されたTOKYO FMのラジオ番組『喋るズ「トーキョー・エフエムロヒー」』(毎週木曜20:00～20:55)で、「GQ MEN OF THE YEAR 2026」の授賞式で遭遇した男性について語った。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "SUPER★DRAGON": [
+      {
+        "id": "6e8e53f91dcad051",
+        "title": "Spotify Canvasシェアキャンペーン 12月20日(日)より日替わりでここでしか見られない各メンバーのオリジナル動画を公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12237/",
+        "publishedAt": "2026-12-20T13:30:46.000Z",
+        "summary": "Canvasをストーリーにシェアしてくださった方全員に 【Spotify Canvasシェアありがとう動画】をプレゼント！ ＜応募期間＞ 2026年12月20日(日)〜2026年12月31日(木)23:59 ＜ご参加方法 […] The post Spotify Canvasシェアキャンペーン 12月20日(日)より日替わりでここでしか見られない各メンバーの",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "afbc179e4ab33008",
+        "title": "SUPER★DRAGONが再定義する“スター”像 ボーイズグループの固定観念を崩す9人の遊び心とクリエイティブ",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2585835.html",
+        "publishedAt": "2026-12-20T13:00:14.000Z",
+        "summary": "SUPER★DRAGONがメジャー2ndアルバム『STAR』をリリースする。テーマは“ファミリー”、そして9人が描くのは“ファニーで超かっこいいスター”。メンバー自身が制作に深く関わり、歌割りさえも固定観念から解放していく本作はどのように生まれたのか。制作の裏側から2027年の『house』ツアーまで、9人に迫る。",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "7a4b19fd264e3cd7",
+        "title": "SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12220/",
+        "publishedAt": "2026-12-19T12:30:22.000Z",
+        "summary": "SUPER★DRAGON LIVE TOUR 2027「house」の追加公演が決定しました！ 本日12月19日(土)21:30よりオフィシャルファンクラブ『AREA SD』会員先行が受付開始。 会場で皆さんとお会いでき […] The post SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！ first appea",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "84bb85db7ee251cd",
+        "title": "SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12217/",
+        "publishedAt": "2026-12-19T00:00:29.000Z",
+        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、腰の負傷の為、本日開催の「SUPER★DRAGON DRA FES 2026 追加公演」(東京都：豊洲PIT)に関 […] The post SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ first appeared on ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "ジャン海渡",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-12-18T08:30:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "超特急": [
@@ -258,87 +365,6 @@
         "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
         "groups": [
           "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "SUPER★DRAGON": [
-      {
-        "id": "7a4b19fd264e3cd7",
-        "title": "SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12220/",
-        "publishedAt": "2026-12-19T12:30:22.000Z",
-        "summary": "SUPER★DRAGON LIVE TOUR 2027「house」の追加公演が決定しました！ 本日12月19日(土)21:30よりオフィシャルファンクラブ『AREA SD』会員先行が受付開始。 会場で皆さんとお会いでき […] The post SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！ first appea",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "84bb85db7ee251cd",
-        "title": "SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12217/",
-        "publishedAt": "2026-12-19T00:00:29.000Z",
-        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、腰の負傷の為、本日開催の「SUPER★DRAGON DRA FES 2026 追加公演」(東京都：豊洲PIT)に関 […] The post SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ first appeared on ",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "ジャン海渡",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-12-18T08:30:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "9600962e5cef10f0",
-        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12207/",
-        "publishedAt": "2026-12-17T10:00:48.000Z",
-        "summary": "SOLD OUTとなっておりました「SUPER★DRAGON DRA FES 2026」12月19日(土)東京公演につきまして、 機材席の一部開放に伴い、若干数ではございますが、追加販売が決定いたしました。 12月18日 […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報 first appeared o",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "88b0b94bf6b73bad",
-        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12168/",
-        "publishedAt": "2026-12-15T14:00:01.000Z",
-        "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
-        "groups": [
-          "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []

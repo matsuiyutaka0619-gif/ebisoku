@@ -1,6 +1,142 @@
 {
-  "updatedAt": "2026-12-20T12:13:43.455Z",
+  "updatedAt": "2026-12-20T17:20:48.998Z",
   "articles": [
+    {
+      "id": "54d004e9ac101cad",
+      "title": "M!LK Spotify10周年イベント歌唱披露で「熱すぎて“滅”」！会場先行でCM公開で裏話も",
+      "sourceName": "Edge Line",
+      "sourceUrl": "https://www.edgeline-tokyo.com/feed",
+      "articleUrl": "https://www.edgeline-tokyo.com/entertainment/210167",
+      "publishedAt": "2026-12-20T15:04:14.000Z",
+      "summary": "アイドルグループ『M!LK』佐野勇斗、吉田仁人、塩﨑太智、山中柔太朗、曽野舜太が12月20日に東京・有明の東京ガーデンシアターでライブイベント『Spotify On Stage Tokyo 2026 -10th Ann...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "塩﨑太智",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "d8395629de78ae1f",
+      "title": "M!LK佐野勇斗、楽天モバイル新CMキャラクターに！“好きなことに没頭する瞬間”を体現したTVCM公開",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000941794/",
+      "publishedAt": "2026-12-20T15:00:59.000Z",
+      "summary": "M!LK佐野勇斗が、楽天モバイルの新CMキャラクターに起用され、新TVCM「やっぱ楽モバ ギガ無制...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "3e789694975bbb23",
+      "title": "M!LK佐野勇斗のクールな表情に注目「ふざけてる僕のことが好きなファンの方も多いと思うんですけど、今回はふざけ一切なしでやってます」 楽天モバイル新CM「やっぱ楽モバ ギガ無制限最安」編が12月21日より放送",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261221-5569781/",
+      "publishedAt": "2026-12-20T15:00:00.000Z",
+      "summary": "M!LKの佐野勇斗が出演する、楽天モバイルの新CM「やっぱ楽モバ ギガ無制限最安」編が21日より放送される。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "6e8e53f91dcad051",
+      "title": "Spotify Canvasシェアキャンペーン 12月20日(日)より日替わりでここでしか見られない各メンバーのオリジナル動画を公開！",
+      "sourceName": "SUPER★DRAGON 公式NEWS",
+      "sourceUrl": "https://super-dragon.jp/news/feed/",
+      "articleUrl": "https://super-dragon.jp/news/news12237/",
+      "publishedAt": "2026-12-20T13:30:46.000Z",
+      "summary": "Canvasをストーリーにシェアしてくださった方全員に 【Spotify Canvasシェアありがとう動画】をプレゼント！ ＜応募期間＞ 2026年12月20日(日)〜2026年12月31日(木)23:59 ＜ご参加方法 […] The post Spotify Canvasシェアキャンペーン 12月20日(日)より日替わりでここでしか見られない各メンバーの",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "afbc179e4ab33008",
+      "title": "SUPER★DRAGONが再定義する“スター”像 ボーイズグループの固定観念を崩す9人の遊び心とクリエイティブ",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2585835.html",
+      "publishedAt": "2026-12-20T13:00:14.000Z",
+      "summary": "SUPER★DRAGONがメジャー2ndアルバム『STAR』をリリースする。テーマは“ファミリー”、そして9人が描くのは“ファニーで超かっこいいスター”。メンバー自身が制作に深く関わり、歌割りさえも固定観念から解放していく本作はどのように生まれたのか。制作の裏側から2027年の『house』ツアーまで、9人に迫る。",
+      "groups": [
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "60aa029be0afe4c9",
+      "title": "M!LK山中柔太朗が茶畑での笠を被った“かわいすぎる”茶娘姿！ベッドに寝転ぶセクシーショットやリムレスメガネでホワイトタイガーとの2ショットも",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000941960/",
+      "publishedAt": "2026-12-20T12:45:57.000Z",
+      "summary": "M!LK山中柔太朗の個人YouTubeチャンネル「劇場版 じゅうたろう」の名場面をYouTube Japanの公...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "f93a2627dda0f6d3",
       "title": "M!LKやCORTISらが集結した授賞式、ヒコロヒーが「めっちゃかっこいい人」を目撃 受賞者かと思いきや、その正体に「抜かりないの?」",
@@ -128,28 +264,6 @@
       "memberMatches": [
         {
           "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "f53b324863a48b22",
-      "title": "「真面目に聞いてるくせに、たいしてできてないよね(笑)」クラスメイトにバカにされて怒りあらわ…リスナーの“決意表明”にM!LK吉田仁人も共感「一番強いパワーかも」「絶対ある」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261219-5545341/",
-      "publishedAt": "2026-12-19T10:00:00.000Z",
-      "summary": "「物理の授業を真面目に聞いてるくせに、たいしてできてないよね(笑)」――アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。クラスメイトに陰口を叩かれた受験生リスナーにエールを送った。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
           "group": "M!LK",
           "status": "active"
         }
@@ -397,20 +511,6 @@
       "groups": [
         "EBiDAN",
         "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "8e0b178d6eb38851",
-      "title": "相次ぐ水害、情報漏えいで「水」「雨」「漏」、はたまたM!LK旋風で「滅」!? 本日発表「今年の漢字」を予想",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261214-5541453/",
-      "publishedAt": "2026-12-13T21:00:00.000Z",
-      "summary": "2026年の世相を漢字一字で表現する「今年の漢字」(日本漢字能力検定協会主催)がきょう14日、京都・清水寺で発表される。この1年のニュースを振り返りながら、上位に入りそうな漢字を記者の独断で予想。さらに、その中から本命の一字を選んでみたい。",
-      "groups": [
-        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
@@ -2068,21 +2168,6 @@
       "articleUrl": "https://super-dragon.jp/news/news11500/",
       "publishedAt": "2026-08-05T03:59:07.000Z",
       "summary": "8月13日(木)～8月16日(日)に開催される『EBiDAN THE LIVE 2026 15th Anniversary』公演会場にて該当公演のチケットをお持ちの方を対象に、会場で受け取り可能なオフィシャルグッズ・生写 […] The post 『EBiDAN THE LIVE 2026 15th Anniversary』オフィシャルグッズ＆生写真セット ",
-      "groups": [
-        "EBiDAN",
-        "SUPER★DRAGON"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "ab2d8ee93a167bf9",
-      "title": "EBiDAN THE LIVE 2026 15th Anniversary 定価トレード情報",
-      "sourceName": "SUPER★DRAGON 公式NEWS",
-      "sourceUrl": "https://super-dragon.jp/news/feed/",
-      "articleUrl": "https://super-dragon.jp/news/news11497/",
-      "publishedAt": "2026-08-04T02:59:36.000Z",
-      "summary": "「EBiDAN THE LIVE 2026 15th Anniversary」のチケットをお持ちで、 ご都合が悪くなったお客様のために8月5日(水)21:00より先着順にてチケットトレードの実施が決定いたしました。 トレ […] The post EBiDAN THE LIVE 2026 15th Anniversary 定価トレード情報 first app",
       "groups": [
         "EBiDAN",
         "SUPER★DRAGON"
