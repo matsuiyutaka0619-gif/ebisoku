@@ -1,6 +1,74 @@
 {
-  "updatedAt": "2026-12-20T04:58:30.373Z",
+  "updatedAt": "2026-12-20T12:13:43.455Z",
   "articles": [
+    {
+      "id": "f93a2627dda0f6d3",
+      "title": "M!LKやCORTISらが集結した授賞式、ヒコロヒーが「めっちゃかっこいい人」を目撃 受賞者かと思いきや、その正体に「抜かりないの?」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261220-5559719/",
+      "publishedAt": "2026-12-20T12:00:00.000Z",
+      "summary": "お笑い芸人のヒコロヒーが、3日に放送されたTOKYO FMのラジオ番組『喋るズ「トーキョー・エフエムロヒー」』(毎週木曜20:00～20:55)で、「GQ MEN OF THE YEAR 2026」の授賞式で遭遇した男性について語った。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "ed2953b1eebb995b",
+      "title": "日曜トライアル 第56回 なぜ、M!LK塩崎太智のお辞儀はいつもより短かったのか? 雨が降りしきる中の取材でも記憶に残った“人柄と気遣い”",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/sunday_trial-56/",
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "summary": "M!LKのメンバーを取材していると、たびたび印象に残るのが、お辞儀の深さと丁寧さだ。しかし、10日に東京・渋谷で行われたイルミネーションイベント「青の洞窟 SHIBUYA」の点灯式で、塩崎太智(※崎はたつさき)を取材した際に、ある光景が目に留まった。イベント中の何気ない振る舞いを振り返ると、そこには塩崎の人柄を感じさせる、いつもとは少し違った形の心遣いがあっ",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "塩﨑太智",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "a74b612c4240bf7b",
+      "title": "M!LK5人の“王子様サンタ”や粉まみれのサンタ姿も！私服ペアルックの佐野勇斗＆吉田仁人やプレゼントボックスを手に笑顔の佐野に寄り添う山中柔太朗などのクリスマスショットを紹介",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000941793/",
+      "publishedAt": "2026-12-20T06:27:15.000Z",
+      "summary": "サンタ帽を合わせた華やかな衣装から、真っ赤なサンタ衣装で粉まみれになった姿など、クリスマ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "adb75e64e77c945c",
       "title": "M!LK5人の“白シャツショット”が反則級のかっこよさ！爽やかな制服姿から色気たっぷりの胸元チラ見せまで、個性溢れる着こなしを厳選",
@@ -25,21 +93,6 @@
       "summary": "FODドラマ『アクアマン』(25日20時から配信)で、複雑な友情や恋愛、心の揺れを抱える大学生を演じた柏木悠(超特急)、濱尾ノリタカ、大友花恋。仲のいい友人グループでの立ち位置から、悩んでいる友人への接し方、自分の弱さを見せることへの考え方、一緒に仕事をする相手との関係の築き方まで、時に真剣に、時に笑いを交えながら語る3人の素顔が垣間見えた。",
       "groups": [
         "超特急"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "e0577309d80cfbc1",
-      "title": "SUPER★DRAGON、メジャー2ndアルバムからリード曲「STAR」MV公開＋2027年春ツアー追加公演を発表",
-      "sourceName": "BARKS",
-      "sourceUrl": "https://www.barks.jp/feed/",
-      "articleUrl": "https://barks.jp/news/1111204",
-      "publishedAt": "2026-12-19T13:00:46.000Z",
-      "summary": "SUPER★DRAGONが、メジャー2ndアルバム『STAR』のリード曲「STAR」のミュージックビデオを公開した。 本作は“Family”をテーマに「超龍」と書かれた表札が特徴的な古民家で暮らす、超能力を持った個性的なメンバーたちの不思議な世界観が描かれている。 同楽曲が収録されているメジャー2ndアルバム『STAR』は、オリコン週間アルバムランキングで自",
-      "groups": [
-        "EBiDAN",
-        "SUPER★DRAGON"
       ],
       "statuses": [],
       "memberMatches": []
@@ -103,90 +156,10 @@
       ]
     },
     {
-      "id": "f1793bcf5ad5b2df",
-      "title": "【レポート】M!LK曽野舜太、1st写真集発売記念イベントでイタリア語でメッセージするも会場の反応に「この空気になりますよね（笑）」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/report/0000941479/",
-      "publishedAt": "2026-12-19T08:15:29.000Z",
-      "summary": "M!LKの曽野舜太が、1st写真集『曽野まんま』の発売を記念して、12月19日に東京・ベルサール渋...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "5cc172807c5811f6",
-      "title": "吉田仁人のアンニュイで色気漂う振り向きショットに「ない記憶蘇った」「その目に見透かされたい」「“掴めそうで掴めない彼”設定良すぎる」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941474/",
-      "publishedAt": "2026-12-19T07:27:43.000Z",
-      "summary": "M!LK吉田仁人がアンニュイな振り向きショットを雑誌『BAILA』で披露した。 ■無造作に乱れた前...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "992b63916d61984d",
-      "title": "M!LKモードで高貴なモノクロコーデでクールな視線を向けた姿に「黒髪の佐野さん最強すぎる」「圧倒的オーラ」「無限に見ていられるビジュの良さ」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941378/",
-      "publishedAt": "2026-12-19T05:34:21.000Z",
-      "summary": "ファッション誌『GIANNA BOYFRIEND』の公式Xで、2027年2月10日に発売されるアニバーサリーブッ...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "cb600beeea736459",
-      "title": "吉田仁人が机に腰をかけた不意打ちショットに「猫背＆足プラプラかわいい」の声！頭ひとつ分の身長＆体格差目立つオフィスオフショットも「スーツ姿かっこいい」「ニコニコで撮影してくれるのメロい」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941338/",
-      "publishedAt": "2026-12-19T05:15:33.000Z",
-      "summary": "■女性キャスト4人をニコニコと撮影する吉田の後ろ姿も ダークスーツをスマートに着こなした吉...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "a4f20988b454f012",
       "title": "M!LK曽野舜太、イタリアで「実は飲める」と言われ…まさかの体験「イタリアの方が大笑いしていて…」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース 芸能",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
       "articleUrl": "https://news.mynavi.jp/article/20261219-5569580/",
       "publishedAt": "2026-12-19T05:00:00.000Z",
       "summary": "5人組ダンスボーカルグループ・M!LKの曽野舜太が、1st写真集『曽野まんま』(SDP)の発売記念囲み取材に出席し、写真集の撮影で訪れたイタリアでの思わぬハプニングを明かした。",
@@ -207,8 +180,8 @@
     {
       "id": "1939fa38499236ce",
       "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
       "publishedAt": "2026-12-19T01:00:00.000Z",
       "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
@@ -340,28 +313,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "bd552889383dcb33",
-      "title": "M!LK・山中柔太朗、狂気と繊細さが交錯するダークな役柄に挑戦 初単独主演ドラマ『週刊連載Fの大罪』のティザー映像解禁",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261216-5550253/",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "summary": "M!LKの山中柔太朗が初単独主演を務めるカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(2027年1月6日スタート、毎週水曜23:00～)のティザー映像と第1話の場面写真が16日、公開された。また、オープニング曲が5人組フューチャーソウルバンド・luvの新曲「ink」に決定した。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "88b0b94bf6b73bad",

@@ -1,44 +1,40 @@
 {
-  "updatedAt": "2026-12-20T04:58:30.375Z",
+  "updatedAt": "2026-12-20T12:13:43.458Z",
   "totals": {
-    "all": 130,
-    "today": 2,
-    "week": 26
+    "all": 127,
+    "today": 5,
+    "week": 23
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 15
+      "count": 13
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 8
-    },
-    {
-      "name": "EBiDAN",
-      "count": 3
+      "count": 7
     },
     {
       "name": "超特急",
       "count": 3
+    },
+    {
+      "name": "EBiDAN",
+      "count": 2
     }
   ],
   "memberRanking": [
     {
-      "name": "吉田仁人",
-      "count": 4
+      "name": "塩﨑太智",
+      "count": 3
     },
     {
-      "name": "塩﨑太智",
-      "count": 2
+      "name": "吉田仁人",
+      "count": 3
     },
     {
       "name": "佐野勇斗",
-      "count": 2
-    },
-    {
-      "name": "曽野舜太",
-      "count": 2
+      "count": 3
     },
     {
       "name": "ジャン海渡",
@@ -47,16 +43,16 @@
     {
       "name": "山中柔太朗",
       "count": 1
+    },
+    {
+      "name": "曽野舜太",
+      "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "SUPER★DRAGON 公式NEWS",
       "count": 7
-    },
-    {
-      "name": "THE FIRST TIMES",
-      "count": 6
     },
     {
       "name": "マイナビニュース エンタメ",
@@ -68,11 +64,11 @@
     },
     {
       "name": "マイナビニュース 芸能",
-      "count": 3
+      "count": 4
     },
     {
-      "name": "BARKS",
-      "count": 1
+      "name": "THE FIRST TIMES",
+      "count": 3
     },
     {
       "name": "Bezzy",
@@ -82,6 +78,74 @@
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "f93a2627dda0f6d3",
+        "title": "M!LKやCORTISらが集結した授賞式、ヒコロヒーが「めっちゃかっこいい人」を目撃 受賞者かと思いきや、その正体に「抜かりないの?」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261220-5559719/",
+        "publishedAt": "2026-12-20T12:00:00.000Z",
+        "summary": "お笑い芸人のヒコロヒーが、3日に放送されたTOKYO FMのラジオ番組『喋るズ「トーキョー・エフエムロヒー」』(毎週木曜20:00～20:55)で、「GQ MEN OF THE YEAR 2026」の授賞式で遭遇した男性について語った。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "ed2953b1eebb995b",
+        "title": "日曜トライアル 第56回 なぜ、M!LK塩崎太智のお辞儀はいつもより短かったのか? 雨が降りしきる中の取材でも記憶に残った“人柄と気遣い”",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/sunday_trial-56/",
+        "publishedAt": "2026-12-20T10:00:00.000Z",
+        "summary": "M!LKのメンバーを取材していると、たびたび印象に残るのが、お辞儀の深さと丁寧さだ。しかし、10日に東京・渋谷で行われたイルミネーションイベント「青の洞窟 SHIBUYA」の点灯式で、塩崎太智(※崎はたつさき)を取材した際に、ある光景が目に留まった。イベント中の何気ない振る舞いを振り返ると、そこには塩崎の人柄を感じさせる、いつもとは少し違った形の心遣いがあっ",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "a74b612c4240bf7b",
+        "title": "M!LK5人の“王子様サンタ”や粉まみれのサンタ姿も！私服ペアルックの佐野勇斗＆吉田仁人やプレゼントボックスを手に笑顔の佐野に寄り添う山中柔太朗などのクリスマスショットを紹介",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000941793/",
+        "publishedAt": "2026-12-20T06:27:15.000Z",
+        "summary": "サンタ帽を合わせた華やかな衣装から、真っ赤なサンタ衣装で粉まみれになった姿など、クリスマ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "adb75e64e77c945c",
         "title": "M!LK5人の“白シャツショット”が反則級のかっこよさ！爽やかな制服姿から色気たっぷりの胸元チラ見せまで、個性溢れる着こなしを厳選",
@@ -117,72 +181,6 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "f53b324863a48b22",
-        "title": "「真面目に聞いてるくせに、たいしてできてないよね(笑)」クラスメイトにバカにされて怒りあらわ…リスナーの“決意表明”にM!LK吉田仁人も共感「一番強いパワーかも」「絶対ある」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261219-5545341/",
-        "publishedAt": "2026-12-19T10:00:00.000Z",
-        "summary": "「物理の授業を真面目に聞いてるくせに、たいしてできてないよね(笑)」――アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。クラスメイトに陰口を叩かれた受験生リスナーにエールを送った。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "f1793bcf5ad5b2df",
-        "title": "【レポート】M!LK曽野舜太、1st写真集発売記念イベントでイタリア語でメッセージするも会場の反応に「この空気になりますよね（笑）」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/report/0000941479/",
-        "publishedAt": "2026-12-19T08:15:29.000Z",
-        "summary": "M!LKの曽野舜太が、1st写真集『曽野まんま』の発売を記念して、12月19日に東京・ベルサール渋...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "5cc172807c5811f6",
-        "title": "吉田仁人のアンニュイで色気漂う振り向きショットに「ない記憶蘇った」「その目に見透かされたい」「“掴めそうで掴めない彼”設定良すぎる」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941474/",
-        "publishedAt": "2026-12-19T07:27:43.000Z",
-        "summary": "M!LK吉田仁人がアンニュイな振り向きショットを雑誌『BAILA』で披露した。 ■無造作に乱れた前...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
       }
     ],
     "超特急": [
@@ -203,8 +201,8 @@
       {
         "id": "1939fa38499236ce",
         "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
         "publishedAt": "2026-12-19T01:00:00.000Z",
         "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
@@ -265,99 +263,7 @@
         "memberMatches": []
       }
     ],
-    "EBiDAN": [
-      {
-        "id": "e0577309d80cfbc1",
-        "title": "SUPER★DRAGON、メジャー2ndアルバムからリード曲「STAR」MV公開＋2027年春ツアー追加公演を発表",
-        "sourceName": "BARKS",
-        "sourceUrl": "https://www.barks.jp/feed/",
-        "articleUrl": "https://barks.jp/news/1111204",
-        "publishedAt": "2026-12-19T13:00:46.000Z",
-        "summary": "SUPER★DRAGONが、メジャー2ndアルバム『STAR』のリード曲「STAR」のミュージックビデオを公開した。 本作は“Family”をテーマに「超龍」と書かれた表札が特徴的な古民家で暮らす、超能力を持った個性的なメンバーたちの不思議な世界観が描かれている。 同楽曲が収録されているメジャー2ndアルバム『STAR』は、オリコン週間アルバムランキングで自",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-12-18T08:30:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12182/",
-        "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2a6ed2dc59347eac",
-        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12158/",
-        "publishedAt": "2026-12-10T08:30:48.000Z",
-        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
     "SUPER★DRAGON": [
-      {
-        "id": "e0577309d80cfbc1",
-        "title": "SUPER★DRAGON、メジャー2ndアルバムからリード曲「STAR」MV公開＋2027年春ツアー追加公演を発表",
-        "sourceName": "BARKS",
-        "sourceUrl": "https://www.barks.jp/feed/",
-        "articleUrl": "https://barks.jp/news/1111204",
-        "publishedAt": "2026-12-19T13:00:46.000Z",
-        "summary": "SUPER★DRAGONが、メジャー2ndアルバム『STAR』のリード曲「STAR」のミュージックビデオを公開した。 本作は“Family”をテーマに「超龍」と書かれた表札が特徴的な古民家で暮らす、超能力を持った個性的なメンバーたちの不思議な世界観が描かれている。 同楽曲が収録されているメジャー2ndアルバム『STAR』は、オリコン週間アルバムランキングで自",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
       {
         "id": "7a4b19fd264e3cd7",
         "title": "SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！",
@@ -418,6 +324,97 @@
         "publishedAt": "2026-12-17T10:00:48.000Z",
         "summary": "SOLD OUTとなっておりました「SUPER★DRAGON DRA FES 2026」12月19日(土)東京公演につきまして、 機材席の一部開放に伴い、若干数ではございますが、追加販売が決定いたしました。 12月18日 […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報 first appeared o",
         "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "88b0b94bf6b73bad",
+        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャルグッズ、ミニ生写真セット 会場販売＆オンライン整理券配布のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12168/",
+        "publishedAt": "2026-12-15T14:00:01.000Z",
+        "summary": "SUPER★DRAGON DRA FES 2026 追加公演にて、オフィシャルグッズ＆生写真セットの会場販売が決定いたしました。 「会場別ラメアクリルキーホルダー」が新登場！ 当日は、一部既存グッズも販売予定です！ また […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 【12/19(土)東京・豊洲PIT】オフィシャ",
+        "groups": [
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "EBiDAN": [
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-12-18T08:30:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "00a3daa2b8a08aca",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12182/",
+        "publishedAt": "2026-12-14T07:00:07.000Z",
+        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "2a6ed2dc59347eac",
+        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12158/",
+        "publishedAt": "2026-12-10T08:30:48.000Z",
+        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8c1bb579c42e7230",
+        "title": "＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナルグッズ発売決定！2026年11月13日(金)10:00より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11974/",
+        "publishedAt": "2026-11-12T07:00:06.000Z",
+        "summary": "このたび、2027年2月10日に発売されるEBiDANメンバーの撮り下ろしショットや各メンバーの15年年表、15周年への思いなどが掲載される書籍『EBiDAN Visual Dictionary 2027～15th An […] The post ＜EBiDAN スペシャルブック＆Blu-rayの2作品発売記念＞＠Loppi・HMV限定 EBiDANオリジナ",
+        "groups": [
+          "EBiDAN",
           "SUPER★DRAGON"
         ],
         "statuses": [],
