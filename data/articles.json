@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:20:48.998Z",
+  "updatedAt": "2026-12-20T21:35:54.072Z",
   "articles": [
     {
       "id": "54d004e9ac101cad",
@@ -246,28 +246,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "1a926106fe2e38fc",
-      "title": "佐野勇斗『Oggi』特別版で初表紙＆8ページ大特集！俳優として、M!LKとして、ふたつの夢が重なる新年へ",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941550/",
-      "publishedAt": "2026-12-19T12:00:02.000Z",
-      "summary": "12月25日発売の『Oggi』2月号特別版で、M!LKの佐野勇斗がOggiで初めて表紙を飾る。 ■飾らない...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "a4f20988b454f012",
