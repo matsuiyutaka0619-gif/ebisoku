@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T21:16:40.386Z",
+  "updatedAt": "2026-12-20T04:58:30.375Z",
   "totals": {
-    "all": 129,
-    "today": 0,
-    "week": 25
+    "all": 130,
+    "today": 2,
+    "week": 26
   },
   "groupRanking": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "超特急",
-      "count": 2
+      "count": 3
     }
   ],
   "memberRanking": [
@@ -59,12 +59,12 @@
       "count": 6
     },
     {
-      "name": "マイナビニュース テレビ",
+      "name": "マイナビニュース エンタメ",
       "count": 4
     },
     {
-      "name": "マイナビニュース エンタメ",
-      "count": 3
+      "name": "マイナビニュース テレビ",
+      "count": 4
     },
     {
       "name": "マイナビニュース 芸能",
@@ -81,6 +81,190 @@
   ],
   "topics": [],
   "recentByGroup": {
+    "M!LK": [
+      {
+        "id": "adb75e64e77c945c",
+        "title": "M!LK5人の“白シャツショット”が反則級のかっこよさ！爽やかな制服姿から色気たっぷりの胸元チラ見せまで、個性溢れる着こなしを厳選",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000937465/",
+        "publishedAt": "2026-12-20T02:00:57.000Z",
+        "summary": "シンプルなアイテムながら、着こなし次第でガラリと印象が変わる白シャツ。本稿では、M!LKのメ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1a926106fe2e38fc",
+        "title": "佐野勇斗『Oggi』特別版で初表紙＆8ページ大特集！俳優として、M!LKとして、ふたつの夢が重なる新年へ",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000941550/",
+        "publishedAt": "2026-12-19T12:00:02.000Z",
+        "summary": "12月25日発売の『Oggi』2月号特別版で、M!LKの佐野勇斗がOggiで初めて表紙を飾る。 ■飾らない...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "f53b324863a48b22",
+        "title": "「真面目に聞いてるくせに、たいしてできてないよね(笑)」クラスメイトにバカにされて怒りあらわ…リスナーの“決意表明”にM!LK吉田仁人も共感「一番強いパワーかも」「絶対ある」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261219-5545341/",
+        "publishedAt": "2026-12-19T10:00:00.000Z",
+        "summary": "「物理の授業を真面目に聞いてるくせに、たいしてできてないよね(笑)」――アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。クラスメイトに陰口を叩かれた受験生リスナーにエールを送った。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "f1793bcf5ad5b2df",
+        "title": "【レポート】M!LK曽野舜太、1st写真集発売記念イベントでイタリア語でメッセージするも会場の反応に「この空気になりますよね（笑）」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/report/0000941479/",
+        "publishedAt": "2026-12-19T08:15:29.000Z",
+        "summary": "M!LKの曽野舜太が、1st写真集『曽野まんま』の発売を記念して、12月19日に東京・ベルサール渋...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "5cc172807c5811f6",
+        "title": "吉田仁人のアンニュイで色気漂う振り向きショットに「ない記憶蘇った」「その目に見透かされたい」「“掴めそうで掴めない彼”設定良すぎる」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000941474/",
+        "publishedAt": "2026-12-19T07:27:43.000Z",
+        "summary": "M!LK吉田仁人がアンニュイな振り向きショットを雑誌『BAILA』で披露した。 ■無造作に乱れた前...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "超特急": [
+      {
+        "id": "967d9e09e5f9e82a",
+        "title": "超特急・柏木悠は弱音を吐くのが苦手、濱尾ノリタカ＆大友花恋は…3人それぞれの「弱さ」の見せ方",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261220-5565169/",
+        "publishedAt": "2026-12-20T01:00:00.000Z",
+        "summary": "FODドラマ『アクアマン』(25日20時から配信)で、複雑な友情や恋愛、心の揺れを抱える大学生を演じた柏木悠(超特急)、濱尾ノリタカ、大友花恋。仲のいい友人グループでの立ち位置から、悩んでいる友人への接し方、自分の弱さを見せることへの考え方、一緒に仕事をする相手との関係の築き方まで、時に真剣に、時に笑いを交えながら語る3人の素顔が垣間見えた。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1939fa38499236ce",
+        "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
+        "publishedAt": "2026-12-19T01:00:00.000Z",
+        "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "de823a192aba6e11",
+        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
+        "publishedAt": "2026-12-16T20:00:00.000Z",
+        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b10e6e13c2be4a04",
+        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/11/95036/",
+        "publishedAt": "2026-11-15T03:00:00.000Z",
+        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
     "EBiDAN": [
       {
         "id": "e0577309d80cfbc1",
@@ -235,190 +419,6 @@
         "summary": "SOLD OUTとなっておりました「SUPER★DRAGON DRA FES 2026」12月19日(土)東京公演につきまして、 機材席の一部開放に伴い、若干数ではございますが、追加販売が決定いたしました。 12月18日 […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報 first appeared o",
         "groups": [
           "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "M!LK": [
-      {
-        "id": "1a926106fe2e38fc",
-        "title": "佐野勇斗『Oggi』特別版で初表紙＆8ページ大特集！俳優として、M!LKとして、ふたつの夢が重なる新年へ",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941550/",
-        "publishedAt": "2026-12-19T12:00:02.000Z",
-        "summary": "12月25日発売の『Oggi』2月号特別版で、M!LKの佐野勇斗がOggiで初めて表紙を飾る。 ■飾らない...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "f53b324863a48b22",
-        "title": "「真面目に聞いてるくせに、たいしてできてないよね(笑)」クラスメイトにバカにされて怒りあらわ…リスナーの“決意表明”にM!LK吉田仁人も共感「一番強いパワーかも」「絶対ある」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261219-5545341/",
-        "publishedAt": "2026-12-19T10:00:00.000Z",
-        "summary": "「物理の授業を真面目に聞いてるくせに、たいしてできてないよね(笑)」――アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。クラスメイトに陰口を叩かれた受験生リスナーにエールを送った。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "f1793bcf5ad5b2df",
-        "title": "【レポート】M!LK曽野舜太、1st写真集発売記念イベントでイタリア語でメッセージするも会場の反応に「この空気になりますよね（笑）」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/report/0000941479/",
-        "publishedAt": "2026-12-19T08:15:29.000Z",
-        "summary": "M!LKの曽野舜太が、1st写真集『曽野まんま』の発売を記念して、12月19日に東京・ベルサール渋...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "5cc172807c5811f6",
-        "title": "吉田仁人のアンニュイで色気漂う振り向きショットに「ない記憶蘇った」「その目に見透かされたい」「“掴めそうで掴めない彼”設定良すぎる」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941474/",
-        "publishedAt": "2026-12-19T07:27:43.000Z",
-        "summary": "M!LK吉田仁人がアンニュイな振り向きショットを雑誌『BAILA』で披露した。 ■無造作に乱れた前...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "992b63916d61984d",
-        "title": "M!LKモードで高貴なモノクロコーデでクールな視線を向けた姿に「黒髪の佐野さん最強すぎる」「圧倒的オーラ」「無限に見ていられるビジュの良さ」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941378/",
-        "publishedAt": "2026-12-19T05:34:21.000Z",
-        "summary": "ファッション誌『GIANNA BOYFRIEND』の公式Xで、2027年2月10日に発売されるアニバーサリーブッ...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "超特急": [
-      {
-        "id": "1939fa38499236ce",
-        "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
-        "publishedAt": "2026-12-19T01:00:00.000Z",
-        "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "de823a192aba6e11",
-        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
-        "sourceName": "マイナビニュース 芸能",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
-        "publishedAt": "2026-12-16T20:00:00.000Z",
-        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
         ],
         "statuses": [],
         "memberMatches": []
