@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T21:35:54.074Z",
+  "updatedAt": "2026-12-21T05:39:13.744Z",
   "totals": {
     "all": 129,
-    "today": 3,
+    "today": 7,
     "week": 26
   },
   "groupRanking": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 9
+      "count": 8
     },
     {
       "name": "超特急",
@@ -21,28 +21,36 @@
     {
       "name": "EBiDAN",
       "count": 2
+    },
+    {
+      "name": "ONE N' ONLY",
+      "count": 1
     }
   ],
   "memberRanking": [
     {
       "name": "佐野勇斗",
-      "count": 5
+      "count": 6
     },
     {
       "name": "塩﨑太智",
       "count": 4
     },
     {
-      "name": "吉田仁人",
+      "name": "曽野舜太",
       "count": 3
+    },
+    {
+      "name": "吉田仁人",
+      "count": 2
     },
     {
       "name": "山中柔太朗",
-      "count": 3
+      "count": 2
     },
     {
-      "name": "曽野舜太",
-      "count": 2
+      "name": "NAOYA",
+      "count": 1
     },
     {
       "name": "ジャン海渡",
@@ -79,13 +87,106 @@
       "count": 1
     },
     {
-      "name": "リアルサウンド 音楽",
+      "name": "リアルサウンド 映画部",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "56e14aaa76330941",
+        "title": "M!LK山中柔太朗の前髪までふわふわなウェーブヘアに「トイプーみたい」「かわいすぎる」「色も少し明るくなってる！」と反響！メンバーカラー衣装で肩を寄せ合う5人に「恐ろしいほどビジュが良い」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000942260/",
+        "publishedAt": "2026-12-21T05:05:32.000Z",
+        "summary": "M!LKの公式Xが更新され、12月20日に開催された『Spotify On Stage Tokyo 2026 -10th Anniversa...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "fedadcfd8cb66922",
+        "title": "M!LK5人が“季節感バラバラ”な私服で笑顔全開のリレーダンス！佐野勇斗のアウターを着る曽野舜太にも反響「イケメン回転寿司」「さのそのかわいい」「この季節に半袖が2人!?」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000942204/",
+        "publishedAt": "2026-12-21T03:04:42.000Z",
+        "summary": "M!LKの公式TikTokが更新され、メンバー5人が「You!Joy!Parade!」に合わせてダンスを披露する動...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "8a106bff54261054",
+        "title": "佐野勇斗演じる熱き刑事が叫ぶ！ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』本編映像公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000942034/",
+        "publishedAt": "2026-12-21T03:00:49.000Z",
+        "summary": "佐野勇斗が主演を務める日本テレビ系2027年1月期日曜ドラマ『ディアマミー 俺たちの母ちゃんは...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b6851770aa2599b2",
+        "title": "佐野勇斗が「俺が絶対に捕まえる！」と熱き叫び 『ディアマミー』本編映像公開",
+        "sourceName": "リアルサウンド 映画部",
+        "sourceUrl": "https://realsound.jp/movie/feed",
+        "articleUrl": "https://realsound.jp/movie/2026/12/post-2622068.html",
+        "publishedAt": "2026-12-21T03:00:36.000Z",
+        "summary": "2027年1月17日より日本テレビ系で放送がスタートする佐野勇斗主演の日曜ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』の本編映像が公開された。 本作は、日本テレビの連続ドラマ『大病院占拠』『新空港占拠』『放",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "54d004e9ac101cad",
         "title": "M!LK Spotify10周年イベント歌唱披露で「熱すぎて“滅”」！会場先行でCM公開で裏話も",
@@ -127,86 +228,30 @@
             "status": "active"
           }
         ]
-      },
+      }
+    ],
+    "ONE N' ONLY": [
       {
-        "id": "d8395629de78ae1f",
-        "title": "M!LK佐野勇斗、楽天モバイル新CMキャラクターに！“好きなことに没頭する瞬間”を体現したTVCM公開",
+        "id": "7b54efdf5fe5db0a",
+        "title": "草川直弥、肥後克広が剛力彩芽主演ドラマNEXT『逆襲シンデレラ』に出演決定！OPに名誉伝説、EDにMOXYMILL決定",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941794/",
-        "publishedAt": "2026-12-20T15:00:59.000Z",
-        "summary": "M!LK佐野勇斗が、楽天モバイルの新CMキャラクターに起用され、新TVCM「やっぱ楽モバ ギガ無制...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000941949/",
+        "publishedAt": "2026-12-20T22:00:27.000Z",
+        "summary": "ONE N’ ONLYの草川直弥と肥後克広が、2027年1月6日からテレ東ほかにて放送が開始される...",
         "groups": [
-          "M!LK"
+          "ONE N' ONLY"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "佐野勇斗",
-            "group": "M!LK",
+            "name": "NAOYA",
+            "group": "ONE N' ONLY",
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "3e789694975bbb23",
-        "title": "M!LK佐野勇斗のクールな表情に注目「ふざけてる僕のことが好きなファンの方も多いと思うんですけど、今回はふざけ一切なしでやってます」 楽天モバイル新CM「やっぱ楽モバ ギガ無制限最安」編が12月21日より放送",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261221-5569781/",
-        "publishedAt": "2026-12-20T15:00:00.000Z",
-        "summary": "M!LKの佐野勇斗が出演する、楽天モバイルの新CM「やっぱ楽モバ ギガ無制限最安」編が21日より放送される。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "60aa029be0afe4c9",
-        "title": "M!LK山中柔太朗が茶畑での笠を被った“かわいすぎる”茶娘姿！ベッドに寝転ぶセクシーショットやリムレスメガネでホワイトタイガーとの2ショットも",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000941960/",
-        "publishedAt": "2026-12-20T12:45:57.000Z",
-        "summary": "M!LK山中柔太朗の個人YouTubeチャンネル「劇場版 じゅうたろう」の名場面をYouTube Japanの公...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "f93a2627dda0f6d3",
-        "title": "M!LKやCORTISらが集結した授賞式、ヒコロヒーが「めっちゃかっこいい人」を目撃 受賞者かと思いきや、その正体に「抜かりないの?」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261220-5559719/",
-        "publishedAt": "2026-12-20T12:00:00.000Z",
-        "summary": "お笑い芸人のヒコロヒーが、3日に放送されたTOKYO FMのラジオ番組『喋るズ「トーキョー・エフエムロヒー」』(毎週木曜20:00～20:55)で、「GQ MEN OF THE YEAR 2026」の授賞式で遭遇した男性について語った。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "SUPER★DRAGON": [
@@ -218,20 +263,6 @@
         "articleUrl": "https://super-dragon.jp/news/news12237/",
         "publishedAt": "2026-12-20T13:30:46.000Z",
         "summary": "Canvasをストーリーにシェアしてくださった方全員に 【Spotify Canvasシェアありがとう動画】をプレゼント！ ＜応募期間＞ 2026年12月20日(日)〜2026年12月31日(木)23:59 ＜ご参加方法 […] The post Spotify Canvasシェアキャンペーン 12月20日(日)より日替わりでここでしか見られない各メンバーの",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "afbc179e4ab33008",
-        "title": "SUPER★DRAGONが再定義する“スター”像 ボーイズグループの固定観念を崩す9人の遊び心とクリエイティブ",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2585835.html",
-        "publishedAt": "2026-12-20T13:00:14.000Z",
-        "summary": "SUPER★DRAGONがメジャー2ndアルバム『STAR』をリリースする。テーマは“ファミリー”、そして9人が描くのは“ファニーで超かっこいいスター”。メンバー自身が制作に深く関わり、歌割りさえも固定観念から解放していく本作はどのように生まれたのか。制作の裏側から2027年の『house』ツアーまで、9人に迫る。",
         "groups": [
           "SUPER★DRAGON"
         ],
@@ -284,6 +315,20 @@
         "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
         "groups": [
           "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "9600962e5cef10f0",
+        "title": "「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12207/",
+        "publishedAt": "2026-12-17T10:00:48.000Z",
+        "summary": "SOLD OUTとなっておりました「SUPER★DRAGON DRA FES 2026」12月19日(土)東京公演につきまして、 機材席の一部開放に伴い、若干数ではございますが、追加販売が決定いたしました。 12月18日 […] The post 「SUPER★DRAGON DRA FES 2026 追加公演」 追加販売情報 first appeared o",
+        "groups": [
           "SUPER★DRAGON"
         ],
         "statuses": [],
