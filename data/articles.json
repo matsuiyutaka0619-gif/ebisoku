@@ -1,14 +1,28 @@
 {
-  "updatedAt": "2026-12-21T05:39:13.741Z",
+  "updatedAt": "2026-12-21T15:17:22.226Z",
   "articles": [
     {
-      "id": "56e14aaa76330941",
-      "title": "M!LK山中柔太朗の前髪までふわふわなウェーブヘアに「トイプーみたい」「かわいすぎる」「色も少し明るくなってる！」と反響！メンバーカラー衣装で肩を寄せ合う5人に「恐ろしいほどビジュが良い」",
+      "id": "fe45637c57e1e84a",
+      "title": "『CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027』M!LK、BE:FIRSTら75組の出演アーティスト発表",
       "sourceName": "THE FIRST TIMES",
       "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000942260/",
-      "publishedAt": "2026-12-21T05:05:32.000Z",
-      "summary": "M!LKの公式Xが更新され、12月20日に開催された『Spotify On Stage Tokyo 2026 -10th Anniversa...",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000942901/",
+      "publishedAt": "2026-12-21T13:00:06.000Z",
+      "summary": "12月31日23時45分からTBSで放送される『CDTVライブ！ライブ！年越しカウントダウンFes.2026→20...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "b4ff2f2d5d75e3dc",
+      "title": "「当事者じゃないから言えることですけど…」数学に恋する男子に片思い中のリスナー M!LK吉田仁人が寄せたアドバイスとは",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261221-5545370/",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "summary": "「どうして君は女の子よりも数学を愛しているの? カッコいいし、モテると思うのにどうして?」――アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。リスナーの“恋心”に対して思いを語った。",
       "groups": [
         "M!LK"
       ],
@@ -17,20 +31,36 @@
       ],
       "memberMatches": [
         {
-          "name": "山中柔太朗",
+          "name": "吉田仁人",
           "group": "M!LK",
           "status": "active"
         }
       ]
     },
     {
-      "id": "fedadcfd8cb66922",
-      "title": "M!LK5人が“季節感バラバラ”な私服で笑顔全開のリレーダンス！佐野勇斗のアウターを着る曽野舜太にも反響「イケメン回転寿司」「さのそのかわいい」「この季節に半袖が2人!?」",
+      "id": "ccd8f0656d25d6c8",
+      "title": "M!LK＆超特急らEBiDAN10組の豪華ビジュアルを一挙公開！シックなジャケット姿からワイルドなレザーコーデまで、個性派ファッションで魅了。クールな眼差しやぎゅっと身を寄せ合う姿も",
       "sourceName": "THE FIRST TIMES",
       "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000942204/",
-      "publishedAt": "2026-12-21T03:04:42.000Z",
-      "summary": "M!LKの公式TikTokが更新され、メンバー5人が「You!Joy!Parade!」に合わせてダンスを披露する動...",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000942753/",
+      "publishedAt": "2026-12-21T09:33:38.000Z",
+      "summary": "『GIANNA BOYFRIEND』の公式Instagramが更新され、EBiDANの15周年を記念した『EBiDAN Visual D...",
+      "groups": [
+        "EBiDAN",
+        "超特急",
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "ecb767967379cfa3",
+      "title": "吉田仁人と161cm桃月なしこ身長差が理想的な“若き日のオフィスショット”に「前髪下ろしてるの幼く見える」「営業部時代若くてかわいい」「雰囲気違ってメロい」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000942748/",
+      "publishedAt": "2026-12-21T09:29:18.000Z",
+      "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 〜 実は、最強ヒーロー 〜』（TOKYO MXほか）の公...",
       "groups": [
         "M!LK"
       ],
@@ -39,35 +69,79 @@
       ],
       "memberMatches": [
         {
-          "name": "佐野勇斗",
+          "name": "吉田仁人",
           "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "fe161d9c8758122c",
+      "title": "M!LK5人が抜群のスタイルを生かしたデニムコーデを披露！美しい顔立ちが際立つドアップも「みんなビジュが強すぎる」「なにこの激メロ集団」「塩レモンのシャツお揃いだ」と反響",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000942555/",
+      "publishedAt": "2026-12-21T06:55:17.000Z",
+      "summary": "『GIANNA BOYFRIEND』の公式Instagramが更新され、M!LKの撮影ビハインド映像が公開された。 ■M...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "f981be069a73cade",
+      "title": "なえなの「今までクレジットカード持ってる男性とお付き合いしたことがなくて」 気になる男性が宝くじに当選したと聞くも…",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261221-5579793/",
+      "publishedAt": "2026-12-21T05:56:10.000Z",
+      "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。なえなのが、気になっていた男性とのエピソードを披露し、自身の恋愛事情を赤裸々に明かした。",
+      "groups": [
+        "SUPER★DRAGON",
+        "原因は自分にある。"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "田中洸希",
+          "group": "SUPER★DRAGON",
           "status": "active"
         },
         {
-          "name": "曽野舜太",
-          "group": "M!LK",
+          "name": "大倉空人",
+          "group": "原因は自分にある。",
           "status": "active"
         }
       ]
     },
     {
-      "id": "8a106bff54261054",
-      "title": "佐野勇斗演じる熱き刑事が叫ぶ！ドラマ『ディアマミー 俺たちの母ちゃんは、殺された。』本編映像公開",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000942034/",
-      "publishedAt": "2026-12-21T03:00:49.000Z",
-      "summary": "佐野勇斗が主演を務める日本テレビ系2027年1月期日曜ドラマ『ディアマミー 俺たちの母ちゃんは...",
+      "id": "22e981cd342d6d3a",
+      "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
+      "publishedAt": "2026-12-21T05:53:43.000Z",
+      "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
       "groups": [
-        "M!LK"
+        "EBiDAN",
+        "SUPER★DRAGON",
+        "原因は自分にある。"
       ],
       "statuses": [
         "active"
       ],
       "memberMatches": [
         {
-          "name": "佐野勇斗",
-          "group": "M!LK",
+          "name": "田中洸希",
+          "group": "SUPER★DRAGON",
+          "status": "active"
+        },
+        {
+          "name": "大倉空人",
+          "group": "原因は自分にある。",
           "status": "active"
         }
       ]
@@ -90,28 +164,6 @@
         {
           "name": "佐野勇斗",
           "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "7b54efdf5fe5db0a",
-      "title": "草川直弥、肥後克広が剛力彩芽主演ドラマNEXT『逆襲シンデレラ』に出演決定！OPに名誉伝説、EDにMOXYMILL決定",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000941949/",
-      "publishedAt": "2026-12-20T22:00:27.000Z",
-      "summary": "ONE N’ ONLYの草川直弥と肥後克広が、2027年1月6日からテレ東ほかにて放送が開始される...",
-      "groups": [
-        "ONE N' ONLY"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "NAOYA",
-          "group": "ONE N' ONLY",
           "status": "active"
         }
       ]
@@ -233,8 +285,8 @@
     {
       "id": "967d9e09e5f9e82a",
       "title": "超特急・柏木悠は弱音を吐くのが苦手、濱尾ノリタカ＆大友花恋は…3人それぞれの「弱さ」の見せ方",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261220-5565169/",
       "publishedAt": "2026-12-20T01:00:00.000Z",
       "summary": "FODドラマ『アクアマン』(25日20時から配信)で、複雑な友情や恋愛、心の揺れを抱える大学生を演じた柏木悠(超特急)、濱尾ノリタカ、大友花恋。仲のいい友人グループでの立ち位置から、悩んでいる友人への接し方、自分の弱さを見せることへの考え方、一緒に仕事をする相手との関係の築き方まで、時に真剣に、時に笑いを交えながら語る3人の素顔が垣間見えた。",
@@ -466,28 +518,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "ed4fc2b5bb1be46a",
-      "title": "「たまには…」「難しい問題で…」M!LK塩崎太智、メンバーカラーが私生活にも与える影響を明かす",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261214-5544736/",
-      "publishedAt": "2026-12-14T11:00:00.000Z",
-      "summary": "たまには違う色を選んでみようと思っても、最終的には手に取ってしまうという「青」。5人組ダンスボーカルグループ・M!LKの塩崎太智(※崎はたつさき)が、10日に行われた「青の洞窟 SHIBUYA 2026」の点灯式に登壇し、メンバーカラーへの愛着を語った。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "塩﨑太智",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "00a3daa2b8a08aca",
