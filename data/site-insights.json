@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T00:34:04.147Z",
+  "updatedAt": "2026-12-22T13:59:03.721Z",
   "totals": {
     "all": 131,
-    "today": 3,
+    "today": 8,
     "week": 25
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 12
+      "count": 13
     },
     {
       "name": "SUPER★DRAGON",
@@ -16,7 +16,7 @@
     },
     {
       "name": "超特急",
-      "count": 5
+      "count": 4
     },
     {
       "name": "EBiDAN",
@@ -25,16 +25,12 @@
     {
       "name": "原因は自分にある。",
       "count": 2
-    },
-    {
-      "name": "ICEx",
-      "count": 1
     }
   ],
   "memberRanking": [
     {
       "name": "塩﨑太智",
-      "count": 4
+      "count": 7
     },
     {
       "name": "吉田仁人",
@@ -42,11 +38,15 @@
     },
     {
       "name": "佐野勇斗",
-      "count": 2
+      "count": 3
+    },
+    {
+      "name": "山中柔太朗",
+      "count": 3
     },
     {
       "name": "曽野舜太",
-      "count": 2
+      "count": 3
     },
     {
       "name": "大倉空人",
@@ -57,15 +57,11 @@
       "count": 2
     },
     {
+      "name": "カイ",
+      "count": 1
+    },
+    {
       "name": "ジャン海渡",
-      "count": 1
-    },
-    {
-      "name": "山中柔太朗",
-      "count": 1
-    },
-    {
-      "name": "山本龍人",
       "count": 1
     }
   ],
@@ -76,14 +72,10 @@
     },
     {
       "name": "マイナビニュース テレビ",
-      "count": 5
+      "count": 6
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 4
-    },
-    {
-      "name": "マイナビニュース エンタメ",
       "count": 4
     },
     {
@@ -91,78 +83,29 @@
       "count": 4
     },
     {
+      "name": "マイナビニュース エンタメ",
+      "count": 3
+    },
+    {
       "name": "Edge Line",
       "count": 1
     },
     {
-      "name": "リアルサウンド 映画部",
+      "name": "リアルサウンド 音楽",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
-    "ICEx": [
-      {
-        "id": "0e7bdf911de16208",
-        "title": "葉山侑樹＆樋之津琳太郎、山本龍人×小方蒼介W主演ドラマ『ノイジールームメイト』に出演",
-        "sourceName": "リアルサウンド 映画部",
-        "sourceUrl": "https://realsound.jp/movie/feed",
-        "articleUrl": "https://realsound.jp/movie/2026/12/post-2622884.html",
-        "publishedAt": "2026-12-21T23:00:34.000Z",
-        "summary": "2027年1月24日よりABCテレビ（関西ローカル）で放送されるICExの山本龍人と小方蒼介のW主演ドラマ『ノイジールームメイト』の追加キャストとして、葉山侑樹と樋之津琳太郎の出演が発表された。 本作は、発行部数30",
-        "groups": [
-          "ICEx"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山本龍人",
-            "group": "ICEx",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "72d88a3410706483",
-        "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11722/",
-        "publishedAt": "2026-10-02T07:00:30.000Z",
-        "summary": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！ また、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。 チケットをお持 […] The post 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報 first app",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON",
-          "ICEx"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "志賀李玖",
-            "group": "ICEx",
-            "status": "active"
-          },
-          {
-            "name": "阿久根温世",
-            "group": "ICEx",
-            "status": "active"
-          }
-        ]
-      }
-    ],
     "M!LK": [
       {
-        "id": "d56e0b11787b3fe8",
-        "title": "M!LK塩崎太智、大ブレイクで「隠語を使うようになった」 明石家さんまからは「ダ滅!」",
+        "id": "cf991e63c0a865ca",
+        "title": "「度肝抜かれた」「さすがのメンタル」ソロ曲で吉田仁人を感嘆させたM!LKメンバーとは",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261222-5580547/",
-        "publishedAt": "2026-12-21T21:00:00.000Z",
-        "summary": "ダンスボーカルグループ・M!LKの塩崎太智が、きょう22日に放送される日本テレビ系バラエティ番組『踊る!さんま御殿!! 激レア名字＆2世親子 30年目突入!大感謝祭』(19:00～22:54)に出演。昔と比べて変わったという自身の言動を明かす。",
+        "articleUrl": "https://news.mynavi.jp/article/20261222-5580254/",
+        "publishedAt": "2026-12-22T11:05:24.000Z",
+        "summary": "「イントロで度肝抜かれたのは、多分、俺たちが一番だよ(笑)」――。アイドルグループ・M!LKの吉田仁人が17日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。メンバー・塩崎太智(「崎」は「たつさき」)のソロ曲「しおざきわんだーらんど」について語った。",
         "groups": [
           "M!LK"
         ],
@@ -174,17 +117,22 @@
             "name": "塩﨑太智",
             "group": "M!LK",
             "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
           }
         ]
       },
       {
-        "id": "fe45637c57e1e84a",
-        "title": "『CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027』M!LK、BE:FIRSTら75組の出演アーティスト発表",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000942901/",
-        "publishedAt": "2026-12-21T13:00:06.000Z",
-        "summary": "12月31日23時45分からTBSで放送される『CDTVライブ！ライブ！年越しカウントダウンFes.2026→20...",
+        "id": "86162d9321444a6e",
+        "title": "XG、マカロニえんぴつ、M!LK、アイナ・ジ・エンド、STUTSが集結 Spotify10周年記念『Spotify On Stage Tokyo 2026』レポ",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2624539.html",
+        "publishedAt": "2026-12-22T11:00:39.000Z",
+        "summary": "『Spotify On Stage Tokyo 2026 -10th Anniversary Special-』の模様をレポートする。",
         "groups": [
           "M!LK"
         ],
@@ -192,13 +140,13 @@
         "memberMatches": []
       },
       {
-        "id": "b4ff2f2d5d75e3dc",
-        "title": "「当事者じゃないから言えることですけど…」数学に恋する男子に片思い中のリスナー M!LK吉田仁人が寄せたアドバイスとは",
+        "id": "a5de57cfd7045377",
+        "title": "「子供の頃から一緒に活動してる2人が…」「うれしそうな太ちゃんと…」M!LK吉田仁人の誕生日当日にアップされた動画で塩崎太智が喜んだ理由にファン歓喜",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261221-5545370/",
-        "publishedAt": "2026-12-21T10:00:00.000Z",
-        "summary": "「どうして君は女の子よりも数学を愛しているの? カッコいいし、モテると思うのにどうして?」――アイドルグループ・M!LKの吉田仁人が10日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。リスナーの“恋心”に対して思いを語った。",
+        "articleUrl": "https://news.mynavi.jp/article/20261222-5565058/",
+        "publishedAt": "2026-12-22T10:00:00.000Z",
+        "summary": "ダンスボーカルグループ・M!LKの吉田仁人と塩崎太智(※崎はたつさき)が15日、YouTubeチャンネル『じんだいチャンネル』を更新。吉田が自身の誕生日企画として、念願だったオーダースーツを作りに出かけた。",
         "groups": [
           "M!LK"
         ],
@@ -207,6 +155,11 @@
         ],
         "memberMatches": [
           {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
             "name": "吉田仁人",
             "group": "M!LK",
             "status": "active"
@@ -214,29 +167,13 @@
         ]
       },
       {
-        "id": "ccd8f0656d25d6c8",
-        "title": "M!LK＆超特急らEBiDAN10組の豪華ビジュアルを一挙公開！シックなジャケット姿からワイルドなレザーコーデまで、個性派ファッションで魅了。クールな眼差しやぎゅっと身を寄せ合う姿も",
+        "id": "51401b5b26360e90",
+        "title": "M!LK山中柔太朗がふんわり前髪で上目遣い！頬を包み込むすらりとした指＆艶やかなコーラルリップも目を引く美麗ドアップに「女性かと思った」「高貴な猫ちゃんみたい」「瞳に吸い込まれそう」",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000942753/",
-        "publishedAt": "2026-12-21T09:33:38.000Z",
-        "summary": "『GIANNA BOYFRIEND』の公式Instagramが更新され、EBiDANの15周年を記念した『EBiDAN Visual D...",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "ecb767967379cfa3",
-        "title": "吉田仁人と161cm桃月なしこ身長差が理想的な“若き日のオフィスショット”に「前髪下ろしてるの幼く見える」「営業部時代若くてかわいい」「雰囲気違ってメロい」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000942748/",
-        "publishedAt": "2026-12-21T09:29:18.000Z",
-        "summary": "M!LKの吉田仁人が主演を務めるドラマ『溺愛 〜 実は、最強ヒーロー 〜』（TOKYO MXほか）の公...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000943406/",
+        "publishedAt": "2026-12-22T06:52:05.000Z",
+        "summary": "『CLASSY.』の公式Instagramで、M!LKの山中柔太朗が表紙を飾る2月号増刊〈Special Edition〉（...",
         "groups": [
           "M!LK"
         ],
@@ -245,82 +182,22 @@
         ],
         "memberMatches": [
           {
-            "name": "吉田仁人",
+            "name": "山中柔太朗",
             "group": "M!LK",
             "status": "active"
           }
         ]
-      }
-    ],
-    "超特急": [
-      {
-        "id": "d345580a2eefbed7",
-        "title": "超特急「エトランス・フィーバー」が自己最高＆自身初の初週50万枚超えでオリコン週間シングルランキング1位！アルバム首位はTravis Japan",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000942876/",
-        "publishedAt": "2026-12-21T19:00:58.000Z",
-        "summary": "2026年12月28日付オリコン週間CDランキングが発表された。 ■オリコン週間シングルランキング：...",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
       },
       {
-        "id": "ccd8f0656d25d6c8",
-        "title": "M!LK＆超特急らEBiDAN10組の豪華ビジュアルを一挙公開！シックなジャケット姿からワイルドなレザーコーデまで、個性派ファッションで魅了。クールな眼差しやぎゅっと身を寄せ合う姿も",
+        "id": "98f600a9b2f1730c",
+        "title": "M!LKギャラクシーなスカーフを纏ったカラフル王子衣装を披露！スペシャルライブ密着ショットに「めざましくんの持ち方かわいい」「キラキラ衣装ステキ」",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000942753/",
-        "publishedAt": "2026-12-21T09:33:38.000Z",
-        "summary": "『GIANNA BOYFRIEND』の公式Instagramが更新され、EBiDANの15周年を記念した『EBiDAN Visual D...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000943288/",
+        "publishedAt": "2026-12-22T06:08:04.000Z",
+        "summary": "M!LKが、フジテレビ系『めざましテレビ』の公式Xに登場した。結成12周年を迎えた彼らの特別独...",
         "groups": [
-          "EBiDAN",
-          "超特急",
           "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "967d9e09e5f9e82a",
-        "title": "超特急・柏木悠は弱音を吐くのが苦手、濱尾ノリタカ＆大友花恋は…3人それぞれの「弱さ」の見せ方",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261220-5565169/",
-        "publishedAt": "2026-12-20T01:00:00.000Z",
-        "summary": "FODドラマ『アクアマン』(25日20時から配信)で、複雑な友情や恋愛、心の揺れを抱える大学生を演じた柏木悠(超特急)、濱尾ノリタカ、大友花恋。仲のいい友人グループでの立ち位置から、悩んでいる友人への接し方、自分の弱さを見せることへの考え方、一緒に仕事をする相手との関係の築き方まで、時に真剣に、時に笑いを交えながら語る3人の素顔が垣間見えた。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1939fa38499236ce",
-        "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
-        "publishedAt": "2026-12-19T01:00:00.000Z",
-        "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "de823a192aba6e11",
-        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
-        "sourceName": "マイナビニュース 芸能",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
-        "publishedAt": "2026-12-16T20:00:00.000Z",
-        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
-        "groups": [
-          "超特急"
         ],
         "statuses": [],
         "memberMatches": []
@@ -328,26 +205,33 @@
     ],
     "EBiDAN": [
       {
-        "id": "ccd8f0656d25d6c8",
-        "title": "M!LK＆超特急らEBiDAN10組の豪華ビジュアルを一挙公開！シックなジャケット姿からワイルドなレザーコーデまで、個性派ファッションで魅了。クールな眼差しやぎゅっと身を寄せ合う姿も",
+        "id": "74efa2c033d6faaf",
+        "title": "超特急、ONE N’ ONLYらEBiDAN 7組がサンタやトナカイに変身！『CDTV』クリスマスムード満載のオフショットまとめ。肩組み＆密着ショットやグループの垣根を越えたコラボも",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000942753/",
-        "publishedAt": "2026-12-21T09:33:38.000Z",
-        "summary": "『GIANNA BOYFRIEND』の公式Instagramが更新され、EBiDANの15周年を記念した『EBiDAN Visual D...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000943185/",
+        "publishedAt": "2026-12-22T03:31:14.000Z",
+        "summary": "12月21日に放送されたTBS系『CDTVライブ！ライブ！クリスマス年間ランキングFes.』に、EBiDAN...",
         "groups": [
           "EBiDAN",
-          "超特急",
-          "M!LK"
+          "超特急"
         ],
-        "statuses": [],
-        "memberMatches": []
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "カイ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
       },
       {
         "id": "22e981cd342d6d3a",
         "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
         "publishedAt": "2026-12-21T05:53:43.000Z",
         "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
@@ -418,12 +302,101 @@
         "memberMatches": []
       }
     ],
+    "超特急": [
+      {
+        "id": "74efa2c033d6faaf",
+        "title": "超特急、ONE N’ ONLYらEBiDAN 7組がサンタやトナカイに変身！『CDTV』クリスマスムード満載のオフショットまとめ。肩組み＆密着ショットやグループの垣根を越えたコラボも",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000943185/",
+        "publishedAt": "2026-12-22T03:31:14.000Z",
+        "summary": "12月21日に放送されたTBS系『CDTVライブ！ライブ！クリスマス年間ランキングFes.』に、EBiDAN...",
+        "groups": [
+          "EBiDAN",
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "カイ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "967d9e09e5f9e82a",
+        "title": "超特急・柏木悠は弱音を吐くのが苦手、濱尾ノリタカ＆大友花恋は…3人それぞれの「弱さ」の見せ方",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261220-5565169/",
+        "publishedAt": "2026-12-20T01:00:00.000Z",
+        "summary": "FODドラマ『アクアマン』(25日20時から配信)で、複雑な友情や恋愛、心の揺れを抱える大学生を演じた柏木悠(超特急)、濱尾ノリタカ、大友花恋。仲のいい友人グループでの立ち位置から、悩んでいる友人への接し方、自分の弱さを見せることへの考え方、一緒に仕事をする相手との関係の築き方まで、時に真剣に、時に笑いを交えながら語る3人の素顔が垣間見えた。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1939fa38499236ce",
+        "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
+        "publishedAt": "2026-12-19T01:00:00.000Z",
+        "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "de823a192aba6e11",
+        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
+        "publishedAt": "2026-12-16T20:00:00.000Z",
+        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      }
+    ],
     "SUPER★DRAGON": [
       {
         "id": "f981be069a73cade",
         "title": "なえなの「今までクレジットカード持ってる男性とお付き合いしたことがなくて」 気になる男性が宝くじに当選したと聞くも…",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261221-5579793/",
         "publishedAt": "2026-12-21T05:56:10.000Z",
         "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。なえなのが、気になっていた男性とのエピソードを披露し、自身の恋愛事情を赤裸々に明かした。",
@@ -450,8 +423,8 @@
       {
         "id": "22e981cd342d6d3a",
         "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
         "publishedAt": "2026-12-21T05:53:43.000Z",
         "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
@@ -531,8 +504,8 @@
       {
         "id": "f981be069a73cade",
         "title": "なえなの「今までクレジットカード持ってる男性とお付き合いしたことがなくて」 気になる男性が宝くじに当選したと聞くも…",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261221-5579793/",
         "publishedAt": "2026-12-21T05:56:10.000Z",
         "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。なえなのが、気になっていた男性とのエピソードを披露し、自身の恋愛事情を赤裸々に明かした。",
@@ -559,8 +532,8 @@
       {
         "id": "22e981cd342d6d3a",
         "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
         "publishedAt": "2026-12-21T05:53:43.000Z",
         "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
@@ -581,6 +554,37 @@
           {
             "name": "大倉空人",
             "group": "原因は自分にある。",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "ICEx": [
+      {
+        "id": "72d88a3410706483",
+        "title": "第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11722/",
+        "publishedAt": "2026-10-02T07:00:30.000Z",
+        "summary": "第6回EBiDAN大運動会『スポーツマンヒップ！』につきまして、ICEx志賀李玖・阿久根温世の追加出演が決定いたしました！ また、10月7日(水) 18:00よりチケットトレードの実施が決定いたしました。 チケットをお持 […] The post 第6回EBiDAN大運動会『スポーツマンヒップ！』追加出演者のお知らせ/チケットトレード情報 first app",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON",
+          "ICEx"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "志賀李玖",
+            "group": "ICEx",
+            "status": "active"
+          },
+          {
+            "name": "阿久根温世",
+            "group": "ICEx",
             "status": "active"
           }
         ]
