@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-12-23T13:47:17.047Z",
+  "updatedAt": "2026-12-23T22:55:29.723Z",
   "articles": [
+    {
+      "id": "ba03d19b4a6ff36f",
+      "title": "「ゴチ」今夜クビ最大3人発表 自腹36万円超の最終戦、現在1位の佐野勇斗にもクビの可能性",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261224-5592001/",
+      "publishedAt": "2026-12-23T22:00:00.000Z",
+      "summary": "日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SPが、きょう24日(18:30～)に放送される。「ゴチになります!27」の最終戦では、最大3人のクビを生発表。現在1位の佐野勇斗を含め、全メンバーにクビの可能性がある中、運命の一戦に臨む。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "91218460d9717e51",
+      "title": "『Mステ SUPER LIVE 2026』にボーイズグループ大集合！ Snow Man、SixTONES、M!LK、BE:FIRST、JO1……活躍を振り返る",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2626059.html",
+      "publishedAt": "2026-12-23T20:50:09.000Z",
+      "summary": "12月25日に生放送される『ミュージックステーション SUPER LIVE 2026』（テレビ朝日系）。Snow Man、SixTONES、M!LK、BE:FIRST、JO1ら出演予定のボーイズグループの活躍を振り返る。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "58383c86553cec06",
+      "title": "日テレ『今年イチバン聴いた歌2026』タイムテーブル M!LK、HANA、Number_iらの出演時間は?",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261224-5591960/",
+      "publishedAt": "2026-12-23T20:00:00.000Z",
+      "summary": "日本テレビ系音楽特番『発表!今年イチバン聴いた歌 ～年間ミュージックアワード2026～』(28日17:30～23:00)のタイムテーブルが24日、公開された。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "62f24233f92d4e7d",
+      "title": "『第59回 オリコン年間ランキング 2026』の「作品別売上数部門」発表！「年間合算シングルランキング」1位はM!LK、Snow Manが5冠獲得",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000944325/",
+      "publishedAt": "2026-12-23T19:00:34.000Z",
+      "summary": "『第59回 オリコン年間ランキング 2026』（集計期間>2025年12月22日付～2026年12月21日付 ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "0b0c32cb342d0a80",
+      "title": "M!LK、富士フイルムのTVCM『お正月を写そう♪』シリーズに参戦！「そのCM、僕たちに手伝わせてください！」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000944258/",
+      "publishedAt": "2026-12-23T15:00:50.000Z",
+      "summary": "広瀬すず、横浜流星、池端杏慈、M!LKが豪華共演する富士フイルムの新TVCM『お正月を写そう♪202...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
     {
       "id": "8620e483a8f5bdad",
       "title": "M!LKがお正月料理のレシピを聞き出して再現に挑戦！料理が得意な吉田仁人は予想外の展開に顔面蒼白",
@@ -106,55 +184,6 @@
       "memberMatches": [
         {
           "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "d54b8a7ae055de5e",
-      "title": "M!LK5人が白スーツ＆サングラスで揃えてぎゅっと身を寄せ合う！サングラスをずらして見せる表情にも「ビジュ爆発してる」「顔強い集団すぎる」「治安悪い吉田仁人が刺さりすぎる」と反響",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000944197/",
-      "publishedAt": "2026-12-23T06:20:05.000Z",
-      "summary": "M!LKの冠総合バラエティ番組『M!LKしようぜ！』（フジテレビ系）の公式Instagramが更新され、...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "32a84fe0aabd7c85",
-      "title": "M!LK山中柔太朗と吉田仁人の誕生日2ショット！“食べかけ”クッキーが乗ったケーキに「かじったの戻して記念撮影するのかわいい笑」「食べ方にも個性あって最高」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000944101/",
-      "publishedAt": "2026-12-23T05:58:34.000Z",
-      "summary": "M!LKの公式Xが更新され、12月に誕生日を迎えた山中柔太朗と吉田仁人の誕生日を祝う2ショットが...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "吉田仁人",
           "group": "M!LK",
           "status": "active"
         }

@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T13:47:17.049Z",
+  "updatedAt": "2026-12-23T22:55:29.725Z",
   "totals": {
-    "all": 129,
-    "today": 9,
-    "week": 22
+    "all": 132,
+    "today": 5,
+    "week": 24
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 13
+      "count": 16
     },
     {
       "name": "SUPER★DRAGON",
@@ -24,16 +24,12 @@
     },
     {
       "name": "超特急",
-      "count": 2
+      "count": 1
     }
   ],
   "memberRanking": [
     {
-      "name": "吉田仁人",
-      "count": 4
-    },
-    {
-      "name": "山中柔太朗",
+      "name": "佐野勇斗",
       "count": 3
     },
     {
@@ -41,7 +37,11 @@
       "count": 2
     },
     {
-      "name": "佐野勇斗",
+      "name": "吉田仁人",
+      "count": 2
+    },
+    {
+      "name": "山中柔太朗",
       "count": 2
     },
     {
@@ -63,6 +63,10 @@
   ],
   "sourceRanking": [
     {
+      "name": "マイナビニュース エンタメ",
+      "count": 6
+    },
+    {
       "name": "SUPER★DRAGON 公式NEWS",
       "count": 5
     },
@@ -71,73 +75,29 @@
       "count": 5
     },
     {
-      "name": "マイナビニュース エンタメ",
-      "count": 4
-    },
-    {
       "name": "マイナビニュース テレビ",
       "count": 4
     },
     {
       "name": "マイナビニュース 芸能",
-      "count": 4
+      "count": 3
+    },
+    {
+      "name": "リアルサウンド 音楽",
+      "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "8620e483a8f5bdad",
-        "title": "M!LKがお正月料理のレシピを聞き出して再現に挑戦！料理が得意な吉田仁人は予想外の展開に顔面蒼白",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944235/",
-        "publishedAt": "2026-12-23T11:00:10.000Z",
-        "summary": "M!LKの冠バラエティ『M!LKの爆裂ミッション』が、2027年1月1日16時よりTBSにて放送される（※一...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "eb24bdc4756f7bd3",
-        "title": "M!LK山中柔太朗、部屋着風のニットスタイルで『CLASSY.』に登場！主演ドラマ『週刊連載Fの大罪』について語る",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944444/",
-        "publishedAt": "2026-12-23T10:48:42.000Z",
-        "summary": "M!LKの山中柔太朗が、12月25日に発売される『CLASSY.』2027年2月号増刊＜Special Edition＞の...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "76a670870022b39d",
-        "title": "「このクビ制度やめません?」現在1位・佐野勇斗、ゴチ最終戦前日に台本を読んで「寂しくて泣きそうになっちゃって」",
+        "id": "ba03d19b4a6ff36f",
+        "title": "「ゴチ」今夜クビ最大3人発表 自腹36万円超の最終戦、現在1位の佐野勇斗にもクビの可能性",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261223-5590997/",
-        "publishedAt": "2026-12-23T10:11:45.000Z",
-        "summary": "「このクビ制度やめません?」――日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SP(24日18:30～22:54)で行われるゴチ最終戦を前に、年間自腹額で現在1位の佐野勇斗(M!LK)が、ゴチメンバーへの思いを語った。",
+        "articleUrl": "https://news.mynavi.jp/article/20261224-5592001/",
+        "publishedAt": "2026-12-23T22:00:00.000Z",
+        "summary": "日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SPが、きょう24日(18:30～)に放送される。「ゴチになります!27」の最終戦では、最大3人のクビを生発表。現在1位の佐野勇斗を含め、全メンバーにクビの可能性がある中、運命の一戦に臨む。",
         "groups": [
           "M!LK"
         ],
@@ -153,48 +113,60 @@
         ]
       },
       {
-        "id": "892cfaca84438097",
-        "title": "M!LK吉田仁人、『好きすぎて滅!』衣装の第一印象とは? リスナーからのメールでも大ヒットを実感「僕らの手をいい意味で離れて…」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261223-5580586/",
-        "publishedAt": "2026-12-23T10:00:00.000Z",
-        "summary": "「当時、“好きすぎて死ぬ”っていう言葉が流行ってたんですよ」――。アイドルグループ・M!LKの吉田仁人が17日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。MV再生回数1億回、SNS総再生回数49億回を突破した大ヒット曲「好きすぎて滅!」の誕生秘話を明かした。",
+        "id": "91218460d9717e51",
+        "title": "『Mステ SUPER LIVE 2026』にボーイズグループ大集合！ Snow Man、SixTONES、M!LK、BE:FIRST、JO1……活躍を振り返る",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2626059.html",
+        "publishedAt": "2026-12-23T20:50:09.000Z",
+        "summary": "12月25日に生放送される『ミュージックステーション SUPER LIVE 2026』（テレビ朝日系）。Snow Man、SixTONES、M!LK、BE:FIRST、JO1ら出演予定のボーイズグループの活躍を振り返る。",
         "groups": [
           "M!LK"
         ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
       },
       {
-        "id": "9aaeefdebae1e2d9",
-        "title": "M!LK曽野舜太＆野村康太、“180cm超え”のふたりが並ぶ姿に「舜ちゃんの方が背が低いってなかなかレア」「スタイル良い」の声！モデルさながらのポージング、くしゃっと笑い合う仲良しショットも",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944263/",
-        "publishedAt": "2026-12-23T08:08:37.000Z",
-        "summary": "映画『不可抗力のI LOVE YOU』（2027年3月5日公開）の公式Instagramが更新され、出演するM!LK...",
+        "id": "58383c86553cec06",
+        "title": "日テレ『今年イチバン聴いた歌2026』タイムテーブル M!LK、HANA、Number_iらの出演時間は?",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261224-5591960/",
+        "publishedAt": "2026-12-23T20:00:00.000Z",
+        "summary": "日本テレビ系音楽特番『発表!今年イチバン聴いた歌 ～年間ミュージックアワード2026～』(28日17:30～23:00)のタイムテーブルが24日、公開された。",
         "groups": [
           "M!LK"
         ],
-        "statuses": [
-          "active"
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "62f24233f92d4e7d",
+        "title": "『第59回 オリコン年間ランキング 2026』の「作品別売上数部門」発表！「年間合算シングルランキング」1位はM!LK、Snow Manが5冠獲得",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944325/",
+        "publishedAt": "2026-12-23T19:00:34.000Z",
+        "summary": "『第59回 オリコン年間ランキング 2026』（集計期間>2025年12月22日付～2026年12月21日付 ...",
+        "groups": [
+          "M!LK"
         ],
-        "memberMatches": [
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "0b0c32cb342d0a80",
+        "title": "M!LK、富士フイルムのTVCM『お正月を写そう♪』シリーズに参戦！「そのCM、僕たちに手伝わせてください！」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944258/",
+        "publishedAt": "2026-12-23T15:00:50.000Z",
+        "summary": "広瀬すず、横浜流星、池端杏慈、M!LKが豪華共演する富士フイルムの新TVCM『お正月を写そう♪202...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "SUPER★DRAGON": [
