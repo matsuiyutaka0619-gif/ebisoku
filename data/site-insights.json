@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T05:59:19.516Z",
+  "updatedAt": "2026-12-23T13:47:17.049Z",
   "totals": {
-    "all": 132,
+    "all": 129,
     "today": 9,
-    "week": 25
+    "week": 22
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 16
+      "count": 13
     },
     {
       "name": "SUPER★DRAGON",
@@ -16,7 +16,7 @@
     },
     {
       "name": "EBiDAN",
-      "count": 3
+      "count": 2
     },
     {
       "name": "原因は自分にある。",
@@ -29,23 +29,23 @@
   ],
   "memberRanking": [
     {
-      "name": "塩﨑太智",
-      "count": 5
-    },
-    {
-      "name": "山中柔太朗",
-      "count": 5
-    },
-    {
       "name": "吉田仁人",
       "count": 4
     },
     {
-      "name": "曽野舜太",
-      "count": 4
+      "name": "山中柔太朗",
+      "count": 3
+    },
+    {
+      "name": "塩﨑太智",
+      "count": 2
     },
     {
       "name": "佐野勇斗",
+      "count": 2
+    },
+    {
+      "name": "曽野舜太",
       "count": 2
     },
     {
@@ -63,11 +63,11 @@
   ],
   "sourceRanking": [
     {
-      "name": "THE FIRST TIMES",
-      "count": 6
+      "name": "SUPER★DRAGON 公式NEWS",
+      "count": 5
     },
     {
-      "name": "SUPER★DRAGON 公式NEWS",
+      "name": "THE FIRST TIMES",
       "count": 5
     },
     {
@@ -81,27 +81,41 @@
     {
       "name": "マイナビニュース 芸能",
       "count": 4
-    },
-    {
-      "name": "Edge Line",
-      "count": 1
-    },
-    {
-      "name": "リアルサウンド 音楽",
-      "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "M!LK": [
       {
-        "id": "32a84fe0aabd7c85",
-        "title": "M!LK山中柔太朗と吉田仁人の誕生日2ショット！“食べかけ”クッキーが乗ったケーキに「かじったの戻して記念撮影するのかわいい笑」「食べ方にも個性あって最高」",
+        "id": "8620e483a8f5bdad",
+        "title": "M!LKがお正月料理のレシピを聞き出して再現に挑戦！料理が得意な吉田仁人は予想外の展開に顔面蒼白",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944101/",
-        "publishedAt": "2026-12-23T05:58:34.000Z",
-        "summary": "M!LKの公式Xが更新され、12月に誕生日を迎えた山中柔太朗と吉田仁人の誕生日を祝う2ショットが...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944235/",
+        "publishedAt": "2026-12-23T11:00:10.000Z",
+        "summary": "M!LKの冠バラエティ『M!LKの爆裂ミッション』が、2027年1月1日16時よりTBSにて放送される（※一...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "eb24bdc4756f7bd3",
+        "title": "M!LK山中柔太朗、部屋着風のニットスタイルで『CLASSY.』に登場！主演ドラマ『週刊連載Fの大罪』について語る",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944444/",
+        "publishedAt": "2026-12-23T10:48:42.000Z",
+        "summary": "M!LKの山中柔太朗が、12月25日に発売される『CLASSY.』2027年2月号増刊＜Special Edition＞の...",
         "groups": [
           "M!LK"
         ],
@@ -113,7 +127,46 @@
             "name": "山中柔太朗",
             "group": "M!LK",
             "status": "active"
-          },
+          }
+        ]
+      },
+      {
+        "id": "76a670870022b39d",
+        "title": "「このクビ制度やめません?」現在1位・佐野勇斗、ゴチ最終戦前日に台本を読んで「寂しくて泣きそうになっちゃって」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261223-5590997/",
+        "publishedAt": "2026-12-23T10:11:45.000Z",
+        "summary": "「このクビ制度やめません?」――日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SP(24日18:30～22:54)で行われるゴチ最終戦を前に、年間自腹額で現在1位の佐野勇斗(M!LK)が、ゴチメンバーへの思いを語った。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "892cfaca84438097",
+        "title": "M!LK吉田仁人、『好きすぎて滅!』衣装の第一印象とは? リスナーからのメールでも大ヒットを実感「僕らの手をいい意味で離れて…」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261223-5580586/",
+        "publishedAt": "2026-12-23T10:00:00.000Z",
+        "summary": "「当時、“好きすぎて死ぬ”っていう言葉が流行ってたんですよ」――。アイドルグループ・M!LKの吉田仁人が17日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。MV再生回数1億回、SNS総再生回数49億回を突破した大ヒット曲「好きすぎて滅!」の誕生秘話を明かした。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
           {
             "name": "吉田仁人",
             "group": "M!LK",
@@ -122,13 +175,13 @@
         ]
       },
       {
-        "id": "deb911f931603de3",
-        "title": "M!LK曽野舜太が表紙を飾る『25ans』特別版に予約殺到！本人直筆抱負入りで2バージョン同時発売",
+        "id": "9aaeefdebae1e2d9",
+        "title": "M!LK曽野舜太＆野村康太、“180cm超え”のふたりが並ぶ姿に「舜ちゃんの方が背が低いってなかなかレア」「スタイル良い」の声！モデルさながらのポージング、くしゃっと笑い合う仲良しショットも",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000943921/",
-        "publishedAt": "2026-12-23T03:38:28.000Z",
-        "summary": "M!LKの曽野舜太が表紙を飾る『25ans（ヴァンサンカン）』2月号特別版（12月25日発売）に予約が...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944263/",
+        "publishedAt": "2026-12-23T08:08:37.000Z",
+        "summary": "映画『不可抗力のI LOVE YOU』（2027年3月5日公開）の公式Instagramが更新され、出演するM!LK...",
         "groups": [
           "M!LK"
         ],
@@ -142,148 +195,6 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "50f72572abcd2811",
-        "title": "『第77回NHK紅白歌合戦』オープニング企画発表 Mrs. GREEN APPLEら出演者が名曲を歌いつなぐ",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2625210.html",
-        "publishedAt": "2026-12-23T03:30:14.000Z",
-        "summary": "『第77回NHK紅白歌合戦』（NHK総合）のオープニング企画が発表された。 今回は、『こえていこう、歌とともに。』と題し、Mrs. GREEN APPLE、＝LOVE、Aぇ! group、M!LK、EBiDANらが、",
-        "groups": [
-          "EBiDAN",
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "301721ddad7aba83",
-        "title": "M!LK5人の端正な顔立ちが際立つ“デコ出し”ショットを厳選！かき上げヘアやセンター分けで漂う大人の色気",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000942160/",
-        "publishedAt": "2026-12-23T03:00:55.000Z",
-        "summary": "親しみやすい雰囲気からクールな表情まで、さまざまな魅力を持つM!LKのメンバー。なかでも、額...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "0b9234f6730a7731",
-        "title": "M!LK山中柔太朗＆BE:FIRSTジュノン＆FANTASTICS中島颯太が忘年会！柿谷曜一朗と“ジニチル幹部”の集結に「すごいメンバー」「イケメンしかおらん」の声、新メンバー選考会議にも注目",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000943789/",
-        "publishedAt": "2026-12-23T02:07:36.000Z",
-        "summary": "サッカー元日本代表の柿谷曜一朗が自身のInstagramを更新。M!LKの山中柔太朗、BE:FIRSTのJUNON...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "EBiDAN": [
-      {
-        "id": "50f72572abcd2811",
-        "title": "『第77回NHK紅白歌合戦』オープニング企画発表 Mrs. GREEN APPLEら出演者が名曲を歌いつなぐ",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2625210.html",
-        "publishedAt": "2026-12-23T03:30:14.000Z",
-        "summary": "『第77回NHK紅白歌合戦』（NHK総合）のオープニング企画が発表された。 今回は、『こえていこう、歌とともに。』と題し、Mrs. GREEN APPLE、＝LOVE、Aぇ! group、M!LK、EBiDANらが、",
-        "groups": [
-          "EBiDAN",
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "22e981cd342d6d3a",
-        "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
-        "publishedAt": "2026-12-21T05:53:43.000Z",
-        "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "田中洸希",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-12-18T08:30:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12182/",
-        "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2a6ed2dc59347eac",
-        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12158/",
-        "publishedAt": "2026-12-10T08:30:48.000Z",
-        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "SUPER★DRAGON": [
@@ -452,6 +363,97 @@
             "status": "active"
           }
         ]
+      }
+    ],
+    "EBiDAN": [
+      {
+        "id": "22e981cd342d6d3a",
+        "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
+        "publishedAt": "2026-12-21T05:53:43.000Z",
+        "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON",
+          "原因は自分にある。"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "田中洸希",
+            "group": "SUPER★DRAGON",
+            "status": "active"
+          },
+          {
+            "name": "大倉空人",
+            "group": "原因は自分にある。",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-12-18T08:30:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "00a3daa2b8a08aca",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12182/",
+        "publishedAt": "2026-12-14T07:00:07.000Z",
+        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "2a6ed2dc59347eac",
+        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12158/",
+        "publishedAt": "2026-12-10T08:30:48.000Z",
+        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "f9365d74947e21b2",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12026/",
+        "publishedAt": "2026-11-20T07:00:05.000Z",
+        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "超特急": [
