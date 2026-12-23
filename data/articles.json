@@ -1,6 +1,172 @@
 {
-  "updatedAt": "2026-12-22T23:05:08.238Z",
+  "updatedAt": "2026-12-23T05:59:19.514Z",
   "articles": [
+    {
+      "id": "32a84fe0aabd7c85",
+      "title": "M!LK山中柔太朗と吉田仁人の誕生日2ショット！“食べかけ”クッキーが乗ったケーキに「かじったの戻して記念撮影するのかわいい笑」「食べ方にも個性あって最高」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000944101/",
+      "publishedAt": "2026-12-23T05:58:34.000Z",
+      "summary": "M!LKの公式Xが更新され、12月に誕生日を迎えた山中柔太朗と吉田仁人の誕生日を祝う2ショットが...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "deb911f931603de3",
+      "title": "M!LK曽野舜太が表紙を飾る『25ans』特別版に予約殺到！本人直筆抱負入りで2バージョン同時発売",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000943921/",
+      "publishedAt": "2026-12-23T03:38:28.000Z",
+      "summary": "M!LKの曽野舜太が表紙を飾る『25ans（ヴァンサンカン）』2月号特別版（12月25日発売）に予約が...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "50f72572abcd2811",
+      "title": "『第77回NHK紅白歌合戦』オープニング企画発表 Mrs. GREEN APPLEら出演者が名曲を歌いつなぐ",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2625210.html",
+      "publishedAt": "2026-12-23T03:30:14.000Z",
+      "summary": "『第77回NHK紅白歌合戦』（NHK総合）のオープニング企画が発表された。 今回は、『こえていこう、歌とともに。』と題し、Mrs. GREEN APPLE、＝LOVE、Aぇ! group、M!LK、EBiDANらが、",
+      "groups": [
+        "EBiDAN",
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "301721ddad7aba83",
+      "title": "M!LK5人の端正な顔立ちが際立つ“デコ出し”ショットを厳選！かき上げヘアやセンター分けで漂う大人の色気",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000942160/",
+      "publishedAt": "2026-12-23T03:00:55.000Z",
+      "summary": "親しみやすい雰囲気からクールな表情まで、さまざまな魅力を持つM!LKのメンバー。なかでも、額...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "0b9234f6730a7731",
+      "title": "M!LK山中柔太朗＆BE:FIRSTジュノン＆FANTASTICS中島颯太が忘年会！柿谷曜一朗と“ジニチル幹部”の集結に「すごいメンバー」「イケメンしかおらん」の声、新メンバー選考会議にも注目",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000943789/",
+      "publishedAt": "2026-12-23T02:07:36.000Z",
+      "summary": "サッカー元日本代表の柿谷曜一朗が自身のInstagramを更新。M!LKの山中柔太朗、BE:FIRSTのJUNON...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "b090d9cea138bfa6",
+      "title": "M!LK曽野舜太とデート気分！クリスマスから韓国旅行、お家時間まで彼女目線で楽しめる動画を一挙紹介「国民の今カレ」「リアコすぎる」の声",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000940870/",
+      "publishedAt": "2026-12-23T02:02:01.000Z",
+      "summary": "M!LKの曽野舜太が自身のInstagramで公開している、“彼氏感”たっぷりの動画コンテンツが注目を...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "f4032999e473a7c3",
+      "title": "山中柔太朗主演ドラマ『週刊連載Fの大罪』第1話のPR映像公開！映像内でThis is LASTが書き下ろした主題歌「パラレル」の音源も解禁",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000943517/",
+      "publishedAt": "2026-12-22T23:30:55.000Z",
+      "summary": "山中柔太朗が初単独主演を務める、カンテレ・フジテレビ系水ドラ★イレブン『週刊連載Fの大罪』...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "e7e754bf21107d5d",
+      "title": "M!LK・山中柔太朗主演1月期新ドラマ『週刊連載Fの大罪』相関図公開→「死亡?」の意味深な表記が...",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261223-5585831/",
+      "publishedAt": "2026-12-22T23:30:00.000Z",
+      "summary": "M!LKの山中柔太朗が初単独主演を務めるカンテレ・フジテレビ系ドラマ『週刊連載Fの大罪』(2027年1月6日スタート、毎週水曜23:00～)の第1話PR映像と人物相関図が23日、公開された。さらに、This is LASTが同作のために書き下ろした主題歌「パラレル」の音源も初解禁となった。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "6a7c8a01002ed676",
       "title": "M!LK、白スーツ＆サングラス姿の冠特番キービジュアル公開 原田泰造、泉谷星奈ら参戦「M!LKってすごいなー」",
@@ -43,20 +209,6 @@
       ]
     },
     {
-      "id": "86162d9321444a6e",
-      "title": "XG、マカロニえんぴつ、M!LK、アイナ・ジ・エンド、STUTSが集結 Spotify10周年記念『Spotify On Stage Tokyo 2026』レポ",
-      "sourceName": "リアルサウンド 音楽",
-      "sourceUrl": "https://realsound.jp/music/feed",
-      "articleUrl": "https://realsound.jp/2026/12/post-2624539.html",
-      "publishedAt": "2026-12-22T11:00:39.000Z",
-      "summary": "『Spotify On Stage Tokyo 2026 -10th Anniversary Special-』の模様をレポートする。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
       "id": "a5de57cfd7045377",
       "title": "「子供の頃から一緒に活動してる2人が…」「うれしそうな太ちゃんと…」M!LK吉田仁人の誕生日当日にアップされた動画で塩崎太智が喜んだ理由にファン歓喜",
       "sourceName": "マイナビニュース エンタメ",
@@ -84,46 +236,10 @@
       ]
     },
     {
-      "id": "51401b5b26360e90",
-      "title": "M!LK山中柔太朗がふんわり前髪で上目遣い！頬を包み込むすらりとした指＆艶やかなコーラルリップも目を引く美麗ドアップに「女性かと思った」「高貴な猫ちゃんみたい」「瞳に吸い込まれそう」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000943406/",
-      "publishedAt": "2026-12-22T06:52:05.000Z",
-      "summary": "『CLASSY.』の公式Instagramで、M!LKの山中柔太朗が表紙を飾る2月号増刊〈Special Edition〉（...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "98f600a9b2f1730c",
-      "title": "M!LKギャラクシーなスカーフを纏ったカラフル王子衣装を披露！スペシャルライブ密着ショットに「めざましくんの持ち方かわいい」「キラキラ衣装ステキ」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000943288/",
-      "publishedAt": "2026-12-22T06:08:04.000Z",
-      "summary": "M!LKが、フジテレビ系『めざましテレビ』の公式Xに登場した。結成12周年を迎えた彼らの特別独...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
       "id": "d56e0b11787b3fe8",
       "title": "M!LK塩崎太智、大ブレイクで「隠語を使うようになった」 明石家さんまからは「ダ滅!」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261222-5580547/",
       "publishedAt": "2026-12-21T21:00:00.000Z",
       "summary": "ダンスボーカルグループ・M!LKの塩崎太智が、きょう22日に放送される日本テレビ系バラエティ番組『踊る!さんま御殿!! 激レア名字＆2世親子 30年目突入!大感謝祭』(19:00～22:54)に出演。昔と比べて変わったという自身の言動を明かす。",
@@ -347,20 +463,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "1939fa38499236ce",
-      "title": "超特急・柏木悠「大友さんの目も見られなかった」人見知りから頼れる座長へ 濱尾ノリタカ＆大友花恋と築いた信頼関係",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261219-5565076/",
-      "publishedAt": "2026-12-19T01:00:00.000Z",
-      "summary": "韓国で累計閲覧数2億ビューの人気ウェブ漫画を原作に、大学生3人の屈折した友情や恋愛、心の揺れを描くFODのドラマ『アクアマン』(25日20時から配信)。複雑な人間関係を演じた柏木悠、濱尾ノリタカ、大友花恋の3人に、作品の魅力や役への向き合い方を聞いた。",
-      "groups": [
-        "超特急"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "84bb85db7ee251cd",
