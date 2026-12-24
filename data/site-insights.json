@@ -1,18 +1,22 @@
 {
-  "updatedAt": "2026-12-24T13:51:28.655Z",
+  "updatedAt": "2026-12-24T22:53:31.807Z",
   "totals": {
-    "all": 127,
-    "today": 8,
-    "week": 19
+    "all": 128,
+    "today": 3,
+    "week": 20
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 13
+      "count": 11
     },
     {
       "name": "SUPER★DRAGON",
       "count": 5
+    },
+    {
+      "name": "超特急",
+      "count": 4
     },
     {
       "name": "EBiDAN",
@@ -21,20 +25,12 @@
     {
       "name": "原因は自分にある。",
       "count": 1
-    },
-    {
-      "name": "超特急",
-      "count": 1
     }
   ],
   "memberRanking": [
     {
       "name": "佐野勇斗",
       "count": 4
-    },
-    {
-      "name": "塩﨑太智",
-      "count": 2
     },
     {
       "name": "カイ",
@@ -46,6 +42,10 @@
     },
     {
       "name": "リョウガ",
+      "count": 1
+    },
+    {
+      "name": "塩﨑太智",
       "count": 1
     },
     {
@@ -67,28 +67,124 @@
       "count": 5
     },
     {
+      "name": "マイナビニュース テレビ",
+      "count": 5
+    },
+    {
       "name": "THE FIRST TIMES",
       "count": 4
     },
     {
-      "name": "マイナビニュース テレビ",
-      "count": 4
+      "name": "マイナビニュース 芸能",
+      "count": 3
     },
     {
       "name": "マイナビニュース エンタメ",
-      "count": 3
+      "count": 2
     },
     {
-      "name": "マイナビニュース 芸能",
-      "count": 3
+      "name": "リアルサウンド 音楽",
+      "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
+    "超特急": [
+      {
+        "id": "9ab4ab0dec1909b9",
+        "title": "「息子命!」「何よりも息子を最優先に考えている母親」磯野貴理子、超特急・小笠原海演じる南陽平の母親役でドラマ『60点の夫婦でいいのに』出演決定",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261225-5595581/",
+        "publishedAt": "2026-12-24T22:00:00.000Z",
+        "summary": "テレ東のドラマ『60点の夫婦でいいのに』(2027年1月4日スタート 毎週月曜23:06〜23:55)の新キャストが25日に発表された。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "2145cc4303ca7816",
+        "title": "超特急、『LINE：ディズニー ツムツム』新TVCM出演 撮影ではメンバーの“ツム顔”ケーキのサプライズも",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2626846.html",
+        "publishedAt": "2026-12-24T19:00:58.000Z",
+        "summary": "超特急が出演する『LINE：ディズニー ツムツム』の新TVCM『LINE: Disney Tsum Tsum みんなでツムろう13周年』篇（15秒）が、本日12月25日より全国で放映される。 新TVCMでは、13周年",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "3fcc6be03514adf1",
+        "title": "超特急がツムツムに夢中！『LINE：ディズニー ツムツム』新CM放送決定「メンバーの仲の良さがまた深まった」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945096/",
+        "publishedAt": "2026-12-24T19:00:52.000Z",
+        "summary": "超特急が出演する『LINE：ディズニー ツムツム』の新TVCM『LINE: Disney Tsum Tsum みんなでツ...",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "b3ff2048ab99ec11",
+        "title": "EBiDAN×TXTの神コラボ！超特急リョウガ＆原因は自分にある。杢代和人とテヒョン＆ヒュニンカイが「Yes! 東京」で共演し豪華4ショットも披露",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944719/",
+        "publishedAt": "2026-12-24T06:50:49.000Z",
+        "summary": "超特急のリョウガ、原因は自分にある。の杢代和人、TOMORROW X TOGETHER（トゥモロー・バイ・...",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "原因は自分にある。"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "カイ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "リョウガ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "杢代和人",
+            "group": "原因は自分にある。",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "de823a192aba6e11",
+        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
+        "publishedAt": "2026-12-16T20:00:00.000Z",
+        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
     "M!LK": [
       {
         "id": "eb8fb10f3f31a77f",
-        "title": "M!LK佐野勇斗、『ゴチ』加入1年目でまさかの年間“無敗”残留 「授賞式みたい」な喜びコメント",
+        "title": "M!LK佐野勇斗、ゴチ加入1年目でまさかの年間“無敗”残留 「授賞式みたい」な喜びコメント",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
         "articleUrl": "https://news.mynavi.jp/article/20261224-5597019/",
@@ -138,24 +234,10 @@
         "memberMatches": []
       },
       {
-        "id": "d4a4aeec2c313fbe",
-        "title": "&TEAMが『レコ大』企画でM!LK「好きすぎて滅！」を披露！スーツ姿でのパフォーマンスに「イケメン過ぎて滅！」「顔面強すぎる」の声",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944924/",
-        "publishedAt": "2026-12-24T05:01:54.000Z",
-        "summary": "TBS系『第68回 輝く！日本レコード大賞』の公式Xで、&TEAMが、M!LKの「好きすぎて滅！」を...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
         "id": "ba03d19b4a6ff36f",
         "title": "「ゴチ」今夜クビ最大3人発表 自腹36万円超の最終戦、現在1位の佐野勇斗にもクビの可能性",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261224-5592001/",
         "publishedAt": "2026-12-23T22:00:00.000Z",
         "summary": "日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SPが、きょう24日(18:30～)に放送される。「ゴチになります!27」の最終戦では、最大3人のクビを生発表。現在1位の佐野勇斗を含め、全メンバーにクビの可能性がある中、運命の一戦に臨む。",
@@ -172,6 +254,20 @@
             "status": "active"
           }
         ]
+      },
+      {
+        "id": "58383c86553cec06",
+        "title": "日テレ『今年イチバン聴いた歌2026』タイムテーブル M!LK、HANA、Number_iらの出演時間は?",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261224-5591960/",
+        "publishedAt": "2026-12-23T20:00:00.000Z",
+        "summary": "日本テレビ系音楽特番『発表!今年イチバン聴いた歌 ～年間ミュージックアワード2026～』(28日17:30～23:00)のタイムテーブルが24日、公開された。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "EBiDAN": [
@@ -346,106 +442,6 @@
         "groups": [
           "EBiDAN",
           "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "超特急": [
-      {
-        "id": "b3ff2048ab99ec11",
-        "title": "EBiDAN×TXTの神コラボ！超特急リョウガ＆原因は自分にある。杢代和人とテヒョン＆ヒュニンカイが「Yes! 東京」で共演し豪華4ショットも披露",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944719/",
-        "publishedAt": "2026-12-24T06:50:49.000Z",
-        "summary": "超特急のリョウガ、原因は自分にある。の杢代和人、TOMORROW X TOGETHER（トゥモロー・バイ・...",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "カイ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "リョウガ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "杢代和人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "de823a192aba6e11",
-        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
-        "sourceName": "マイナビニュース 芸能",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
-        "publishedAt": "2026-12-16T20:00:00.000Z",
-        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "eca139ad46d2dd81",
-        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
-        "publishedAt": "2026-11-16T01:00:00.000Z",
-        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "タクヤ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b10e6e13c2be4a04",
-        "title": "超特急『エトランス・フィーバー』ジャケ写公開、初回盤にはメンバー手描きの干支イラスト",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/11/95036/",
-        "publishedAt": "2026-11-15T03:00:00.000Z",
-        "summary": "東京ドーム公演2Daysを目前に控える9人組メインダンサー＆バックボーカルグループ・超特急が、12月16日(水)に発売する24thシングル『エトランス・フィーバー』の全ジャケット写真を公開した。 今回のジャケット写真では、表題曲のテーマである「干支」をそれぞれ異なる形で表現。SNSでも話題となった顔はめパネルをあしらった通常盤に加え、初回限定盤にはメンバー自",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
         ],
         "statuses": [],
         "memberMatches": []
