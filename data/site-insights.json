@@ -1,67 +1,63 @@
 {
-  "updatedAt": "2026-12-24T06:01:44.006Z",
+  "updatedAt": "2026-12-24T13:51:28.655Z",
   "totals": {
-    "all": 133,
-    "today": 10,
-    "week": 25
+    "all": 127,
+    "today": 8,
+    "week": 19
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 16
+      "count": 13
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 7
-    },
-    {
-      "name": "原因は自分にある。",
-      "count": 3
+      "count": 5
     },
     {
       "name": "EBiDAN",
-      "count": 2
+      "count": 3
     },
     {
-      "name": "Sakurashimeji",
+      "name": "原因は自分にある。",
+      "count": 1
+    },
+    {
+      "name": "超特急",
       "count": 1
     }
   ],
   "memberRanking": [
     {
       "name": "佐野勇斗",
-      "count": 3
-    },
-    {
-      "name": "山中柔太朗",
-      "count": 3
+      "count": 4
     },
     {
       "name": "塩﨑太智",
       "count": 2
     },
     {
-      "name": "大倉空人",
-      "count": 2
-    },
-    {
-      "name": "田中洸希",
-      "count": 2
+      "name": "カイ",
+      "count": 1
     },
     {
       "name": "ジャン海渡",
       "count": 1
     },
     {
-      "name": "吉田仁人",
+      "name": "リョウガ",
       "count": 1
     },
     {
-      "name": "小泉光咲",
+      "name": "山中柔太朗",
       "count": 1
     },
     {
       "name": "曽野舜太",
+      "count": 1
+    },
+    {
+      "name": "杢代和人",
       "count": 1
     }
   ],
@@ -71,33 +67,76 @@
       "count": 5
     },
     {
-      "name": "マイナビニュース テレビ",
-      "count": 5
-    },
-    {
       "name": "THE FIRST TIMES",
       "count": 4
     },
     {
-      "name": "マイナビニュース エンタメ",
+      "name": "マイナビニュース テレビ",
       "count": 4
+    },
+    {
+      "name": "マイナビニュース エンタメ",
+      "count": 3
     },
     {
       "name": "マイナビニュース 芸能",
       "count": 3
-    },
-    {
-      "name": "リアルサウンド 音楽",
-      "count": 3
-    },
-    {
-      "name": "BARKS",
-      "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "eb8fb10f3f31a77f",
+        "title": "M!LK佐野勇斗、『ゴチ』加入1年目でまさかの年間“無敗”残留 「授賞式みたい」な喜びコメント",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261224-5597019/",
+        "publishedAt": "2026-12-24T13:20:09.000Z",
+        "summary": "ダンスボーカルグループ・M!LKの佐野勇斗が、24日に放送された日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半スペシャル(18:30～22:54)で、人気企画「グルメチキンレース ゴチになります!」の残留を決めた。加入1年目にして、一度も最下位になることなくシーズンを終えた。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "8ec9f98566c16bcf",
+        "title": "Mrs. GREEN APPLE、M!LK、中森明菜、HANA、EBiDANより『Mステ SUPER LIVE 2026』へ向けたコメントが到着",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944927/",
+        "publishedAt": "2026-12-24T09:00:45.000Z",
+        "summary": "年末の大型音楽プログラム『ミュージックステーション SUPER LIVE 2026』が、12月25日に16時30...",
+        "groups": [
+          "EBiDAN",
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "e788074743b42934",
+        "title": "M!LK「爆裂愛してる / 好きすぎて滅！」がオリコン週間合算シングルランキングで自身初のトリプルミリオンポイント突破",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945083/",
+        "publishedAt": "2026-12-24T06:43:27.000Z",
+        "summary": "M!LKの「爆裂愛してる / 好きすぎて滅！」が、CDの売上枚数、ストリーミングの再生数、デジタ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "d4a4aeec2c313fbe",
         "title": "&TEAMが『レコ大』企画でM!LK「好きすぎて滅！」を披露！スーツ姿でのパフォーマンスに「イケメン過ぎて滅！」「顔面強すぎる」の声",
@@ -105,7 +144,7 @@
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
         "articleUrl": "https://www.thefirsttimes.jp/news/0000944924/",
         "publishedAt": "2026-12-24T05:01:54.000Z",
-        "summary": "TBS系『第68回 輝く！日本レコード大賞』の公式Xで、&TEAMが、M!LKの「好きすぎて滅！」...",
+        "summary": "TBS系『第68回 輝く！日本レコード大賞』の公式Xで、&TEAMが、M!LKの「好きすぎて滅！」を...",
         "groups": [
           "M!LK"
         ],
@@ -113,41 +152,13 @@
         "memberMatches": []
       },
       {
-        "id": "ac2700638629cad5",
-        "title": "M!LK、広瀬すず＆横浜流星＆池端杏慈とともにかるたや書き初めを撮影 富士フイルム新CM出演",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2625606.html",
-        "publishedAt": "2026-12-24T03:40:16.000Z",
-        "summary": "M!LKが、12月26日より放送の富士フイルムの新CM『お正月を写そう♪2027 ビジュいいチェキ™』篇に出演する。 CMでは、広瀬すず、横浜流星、池端杏慈とともに、かるたや書き初めを楽しみながら、ハイブリッドイン",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "24ca646566134843",
-        "title": "『第59回 オリコン年間ランキング』作品別売上数部門10部門発表、最多年間1位はSnow Man 米津玄師、M!LKらコメントも",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2624331.html",
-        "publishedAt": "2026-12-24T03:25:21.000Z",
-        "summary": "『第59回 オリコン年間ランキング 2026』（2025/12/22付〜2026/12/21付）の、『作品別売上数部門』10部門が発表された。 2026年度の同部門での最多年間1位獲得は、Snow Manの5冠。『年",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "1694c15fcd31b3f1",
-        "title": "M!LK山中柔太朗がセンス光る私服を披露！スカーフをアクセントにしたトレンチコート姿で床に寝転びアンニュイな表情も「美術館の絵画かと思った」「メガネやばい」「おしゃれすぎてさすが」と反響",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944809/",
-        "publishedAt": "2026-12-24T03:08:58.000Z",
-        "summary": "M!LKのオフィシャルファンクラブ「PREMIUM MILK」の公式Xが更新され、12月23日に誕生日を迎え...",
+        "id": "ba03d19b4a6ff36f",
+        "title": "「ゴチ」今夜クビ最大3人発表 自腹36万円超の最終戦、現在1位の佐野勇斗にもクビの可能性",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261224-5592001/",
+        "publishedAt": "2026-12-23T22:00:00.000Z",
+        "summary": "日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SPが、きょう24日(18:30～)に放送される。「ゴチになります!27」の最終戦では、最大3人のクビを生発表。現在1位の佐野勇斗を含め、全メンバーにクビの可能性がある中、運命の一戦に臨む。",
         "groups": [
           "M!LK"
         ],
@@ -156,207 +167,123 @@
         ],
         "memberMatches": [
           {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "d909550a07715644",
-        "title": "M!LK山中柔太朗の“危険な香り”が漂うスーツ姿に反響！袖をまくったクールなビジュアルに「手が綺麗、顔が綺麗」「これのトレカ欲しすぎる」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944620/",
-        "publishedAt": "2026-12-24T01:29:17.000Z",
-        "summary": "2027年1月6日23時よりスタートする新ドラマ『週刊連載Fの大罪』（カンテレ・フジテレビ系）の...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
+            "name": "佐野勇斗",
             "group": "M!LK",
             "status": "active"
           }
         ]
       }
     ],
-    "Sakurashimeji": [
+    "EBiDAN": [
       {
-        "id": "53d8308413e3b239",
-        "title": "【ライブレポート】Sakurashimeji、トークやバラエティ企画ありの忘年会ライブ『きのこりあんの集い』で2026年ライブ納め",
+        "id": "8ec9f98566c16bcf",
+        "title": "Mrs. GREEN APPLE、M!LK、中森明菜、HANA、EBiDANより『Mステ SUPER LIVE 2026』へ向けたコメントが到着",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/report/0000944720/",
-        "publishedAt": "2026-12-24T03:05:14.000Z",
-        "summary": "Sakurashimejiの忘年会ライブ『きのこりあんの集い Vol.11』が、12月23日に千葉・市川市文化会...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944927/",
+        "publishedAt": "2026-12-24T09:00:45.000Z",
+        "summary": "年末の大型音楽プログラム『ミュージックステーション SUPER LIVE 2026』が、12月25日に16時30...",
         "groups": [
-          "Sakurashimeji"
+          "EBiDAN",
+          "M!LK"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "47f16c975ff422cd",
-        "title": "グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11607/",
-        "publishedAt": "2026-09-02T12:34:24.000Z",
-        "summary": "平素より株式会社SDR所属アーティストへの温かいご声援を賜り、誠にありがとうございます。 DISH//、EBiDAN（超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N’ ON […] The post グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ first appeared on SUPER★DRAGO",
+        "id": "b3ff2048ab99ec11",
+        "title": "EBiDAN×TXTの神コラボ！超特急リョウガ＆原因は自分にある。杢代和人とテヒョン＆ヒュニンカイが「Yes! 東京」で共演し豪華4ショットも披露",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944719/",
+        "publishedAt": "2026-12-24T06:50:49.000Z",
+        "summary": "超特急のリョウガ、原因は自分にある。の杢代和人、TOMORROW X TOGETHER（トゥモロー・バイ・...",
         "groups": [
           "EBiDAN",
           "超特急",
-          "M!LK",
-          "SUPER★DRAGON",
-          "Sakurashimeji"
+          "原因は自分にある。"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "カイ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "リョウガ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "杢代和人",
+            "group": "原因は自分にある。",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-12-18T08:30:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "原因は自分にある。": [
-      {
-        "id": "2eb7869cb7e6e144",
-        "title": "FUNKY MONKEY BΛBY’S、アルバムリード曲「灯り」MVに小泉光咲(原因は自分にある。)と堀口真帆が出演",
-        "sourceName": "BARKS",
-        "sourceUrl": "https://www.barks.jp/feed/",
-        "articleUrl": "https://barks.jp/news/1112062",
-        "publishedAt": "2026-12-24T01:40:23.000Z",
-        "summary": "FUNKY MONKEY BΛBY’Sが12月23日、20th Anniversary オリジナルアルバム『ファンキーモンキーベイビーズGT』をリリースした。同アルバムより、先行配信中のリード曲「灯り」のミュージックビデオがYouTubeプレミア公開となった。 ミュージックビデオには、ダンス＆ボーカルグループ・原因は自分にある。のメンバーであり、俳優としても",
-        "groups": [
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "小泉光咲",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
       },
       {
-        "id": "f981be069a73cade",
-        "title": "なえなの「今までクレジットカード持ってる男性とお付き合いしたことがなくて」 気になる男性が宝くじに当選したと聞くも…",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261221-5579793/",
-        "publishedAt": "2026-12-21T05:56:10.000Z",
-        "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。なえなのが、気になっていた男性とのエピソードを披露し、自身の恋愛事情を赤裸々に明かした。",
-        "groups": [
-          "SUPER★DRAGON",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "田中洸希",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "22e981cd342d6d3a",
-        "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
-        "publishedAt": "2026-12-21T05:53:43.000Z",
-        "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
+        "id": "00a3daa2b8a08aca",
+        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12182/",
+        "publishedAt": "2026-12-14T07:00:07.000Z",
+        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
         "groups": [
           "EBiDAN",
-          "SUPER★DRAGON",
-          "原因は自分にある。"
+          "SUPER★DRAGON"
         ],
-        "statuses": [
-          "active"
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "2a6ed2dc59347eac",
+        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12158/",
+        "publishedAt": "2026-12-10T08:30:48.000Z",
+        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
         ],
-        "memberMatches": [
-          {
-            "name": "田中洸希",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "SUPER★DRAGON": [
       {
-        "id": "f981be069a73cade",
-        "title": "なえなの「今までクレジットカード持ってる男性とお付き合いしたことがなくて」 気になる男性が宝くじに当選したと聞くも…",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261221-5579793/",
-        "publishedAt": "2026-12-21T05:56:10.000Z",
-        "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。なえなのが、気になっていた男性とのエピソードを披露し、自身の恋愛事情を赤裸々に明かした。",
+        "id": "b45954d5e5d299b5",
+        "title": "SUPER★DRAGON「DRA FES 2026」オフィシャルグッズ、生写真セット、ミニ生写真セット 事後通販のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news12251/",
+        "publishedAt": "2026-12-24T07:00:46.000Z",
+        "summary": "SUPER★DRAGON「DRA FES 2026」オフィシャルグッズ&生写真セット&ミニ生写真セットの事後通販が決定いたしました！ 事後通販より、生写真セット2種が新登場！ 会場より新登場した商品や、残 […] The post SUPER★DRAGON「DRA FES 2026」オフィシャルグッズ、生写真セット、ミニ生写真セット 事後通販のお知らせ fi",
         "groups": [
-          "SUPER★DRAGON",
-          "原因は自分にある。"
+          "SUPER★DRAGON"
         ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "田中洸希",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "22e981cd342d6d3a",
-        "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
-        "publishedAt": "2026-12-21T05:53:43.000Z",
-        "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "田中洸希",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
       },
       {
         "id": "6e8e53f91dcad051",
@@ -407,37 +334,6 @@
             "status": "active"
           }
         ]
-      }
-    ],
-    "EBiDAN": [
-      {
-        "id": "22e981cd342d6d3a",
-        "title": "EBiDAN・大倉空人＆田中洸希、アイドル役で監督からまさかのお願い「え、僕らがですか?」 『女優失格』撮影秘話",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261221-5579753/",
-        "publishedAt": "2026-12-21T05:53:43.000Z",
-        "summary": "フジテレビのドラマ『女優失格』(21日スタート、初回は月曜24:55～、関東ローカル)の制作発表記者会見がこのほど行われ、主演の茅島みずき、共演の大倉空人(原因は自分にある。)、田中洸希(SUPER★DRAGON)、なえなの、鶴見辰吾が登壇。ともにアイドル役を演じる大倉と田中が、現役アイドルならではの撮影裏話を披露した。",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "田中洸希",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          },
-          {
-            "name": "大倉空人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
       },
       {
         "id": "1435a68b28c395c7",
@@ -453,54 +349,43 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12182/",
-        "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2a6ed2dc59347eac",
-        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12158/",
-        "publishedAt": "2026-12-10T08:30:48.000Z",
-        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "超特急": [
+      {
+        "id": "b3ff2048ab99ec11",
+        "title": "EBiDAN×TXTの神コラボ！超特急リョウガ＆原因は自分にある。杢代和人とテヒョン＆ヒュニンカイが「Yes! 東京」で共演し豪華4ショットも披露",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944719/",
+        "publishedAt": "2026-12-24T06:50:49.000Z",
+        "summary": "超特急のリョウガ、原因は自分にある。の杢代和人、TOMORROW X TOGETHER（トゥモロー・バイ・...",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "原因は自分にある。"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "カイ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "リョウガ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "杢代和人",
+            "group": "原因は自分にある。",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "de823a192aba6e11",
         "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
@@ -564,25 +449,39 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
+      }
+    ],
+    "原因は自分にある。": [
       {
-        "id": "c9f5c5a6ee0ff870",
-        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/94062/",
-        "publishedAt": "2026-10-26T03:00:00.000Z",
-        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
+        "id": "b3ff2048ab99ec11",
+        "title": "EBiDAN×TXTの神コラボ！超特急リョウガ＆原因は自分にある。杢代和人とテヒョン＆ヒュニンカイが「Yes! 東京」で共演し豪華4ショットも披露",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000944719/",
+        "publishedAt": "2026-12-24T06:50:49.000Z",
+        "summary": "超特急のリョウガ、原因は自分にある。の杢代和人、TOMORROW X TOGETHER（トゥモロー・バイ・...",
         "groups": [
-          "超特急"
+          "EBiDAN",
+          "超特急",
+          "原因は自分にある。"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "アロハ",
+            "name": "カイ",
             "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "リョウガ",
+            "group": "超特急",
+            "status": "active"
+          },
+          {
+            "name": "杢代和人",
+            "group": "原因は自分にある。",
             "status": "active"
           }
         ]
@@ -617,6 +516,26 @@
             "status": "active"
           }
         ]
+      }
+    ],
+    "Sakurashimeji": [
+      {
+        "id": "47f16c975ff422cd",
+        "title": "グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11607/",
+        "publishedAt": "2026-09-02T12:34:24.000Z",
+        "summary": "平素より株式会社SDR所属アーティストへの温かいご声援を賜り、誠にありがとうございます。 DISH//、EBiDAN（超特急、M!LK、SUPER★DRAGON、Sakurashimeji、ONE N’ ON […] The post グッズ売場 キャッシュレス化およびご利用可能な決済方法のお知らせ first appeared on SUPER★DRAGO",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK",
+          "SUPER★DRAGON",
+          "Sakurashimeji"
+        ],
+        "statuses": [],
+        "memberMatches": []
       }
     ]
   }
