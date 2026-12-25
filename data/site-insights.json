@@ -1,29 +1,33 @@
 {
-  "updatedAt": "2026-12-24T22:53:31.807Z",
+  "updatedAt": "2026-12-25T05:58:36.476Z",
   "totals": {
-    "all": 128,
-    "today": 3,
-    "week": 20
+    "all": 131,
+    "today": 9,
+    "week": 23
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 11
+      "count": 13
     },
     {
       "name": "SUPER★DRAGON",
       "count": 5
     },
     {
-      "name": "超特急",
-      "count": 4
-    },
-    {
       "name": "EBiDAN",
       "count": 3
     },
     {
-      "name": "原因は自分にある。",
+      "name": "超特急",
+      "count": 3
+    },
+    {
+      "name": "Lienel",
+      "count": 1
+    },
+    {
+      "name": "ONE N' ONLY",
       "count": 1
     }
   ],
@@ -33,35 +37,47 @@
       "count": 4
     },
     {
-      "name": "カイ",
+      "name": "塩﨑太智",
+      "count": 2
+    },
+    {
+      "name": "吉田仁人",
+      "count": 2
+    },
+    {
+      "name": "山中柔太朗",
+      "count": 2
+    },
+    {
+      "name": "EIKU",
+      "count": 1
+    },
+    {
+      "name": "HAYATO",
+      "count": 1
+    },
+    {
+      "name": "NAOYA",
+      "count": 1
+    },
+    {
+      "name": "REI",
+      "count": 1
+    },
+    {
+      "name": "TETTA",
       "count": 1
     },
     {
       "name": "ジャン海渡",
       "count": 1
-    },
-    {
-      "name": "リョウガ",
-      "count": 1
-    },
-    {
-      "name": "塩﨑太智",
-      "count": 1
-    },
-    {
-      "name": "山中柔太朗",
-      "count": 1
-    },
-    {
-      "name": "曽野舜太",
-      "count": 1
-    },
-    {
-      "name": "杢代和人",
-      "count": 1
     }
   ],
   "sourceRanking": [
+    {
+      "name": "THE FIRST TIMES",
+      "count": 6
+    },
     {
       "name": "SUPER★DRAGON 公式NEWS",
       "count": 5
@@ -69,10 +85,6 @@
     {
       "name": "マイナビニュース テレビ",
       "count": 5
-    },
-    {
-      "name": "THE FIRST TIMES",
-      "count": 4
     },
     {
       "name": "マイナビニュース 芸能",
@@ -83,105 +95,102 @@
       "count": 2
     },
     {
+      "name": "BARKS",
+      "count": 1
+    },
+    {
       "name": "リアルサウンド 音楽",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
-    "超特急": [
+    "M!LK": [
       {
-        "id": "9ab4ab0dec1909b9",
-        "title": "「息子命!」「何よりも息子を最優先に考えている母親」磯野貴理子、超特急・小笠原海演じる南陽平の母親役でドラマ『60点の夫婦でいいのに』出演決定",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261225-5595581/",
-        "publishedAt": "2026-12-24T22:00:00.000Z",
-        "summary": "テレ東のドラマ『60点の夫婦でいいのに』(2027年1月4日スタート 毎週月曜23:06〜23:55)の新キャストが25日に発表された。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2145cc4303ca7816",
-        "title": "超特急、『LINE：ディズニー ツムツム』新TVCM出演 撮影ではメンバーの“ツム顔”ケーキのサプライズも",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2626846.html",
-        "publishedAt": "2026-12-24T19:00:58.000Z",
-        "summary": "超特急が出演する『LINE：ディズニー ツムツム』の新TVCM『LINE: Disney Tsum Tsum みんなでツムろう13周年』篇（15秒）が、本日12月25日より全国で放映される。 新TVCMでは、13周年",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "3fcc6be03514adf1",
-        "title": "超特急がツムツムに夢中！『LINE：ディズニー ツムツム』新CM放送決定「メンバーの仲の良さがまた深まった」",
+        "id": "81742743e53989b4",
+        "title": "M!LK山中柔太朗、ふわふわのニットを纏い色気ある眼差しで射抜く！『CLASSY.』増刊＜Special Edition＞初登場にして初カバーを飾る",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000945096/",
-        "publishedAt": "2026-12-24T19:00:52.000Z",
-        "summary": "超特急が出演する『LINE：ディズニー ツムツム』の新TVCM『LINE: Disney Tsum Tsum みんなでツ...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945832/",
+        "publishedAt": "2026-12-25T05:45:19.000Z",
+        "summary": "M!LKの山中柔太朗が、12月25日発売の『CLASSY.』2027年2月号増刊＜Special Edition＞で初の表...",
         "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "b3ff2048ab99ec11",
-        "title": "EBiDAN×TXTの神コラボ！超特急リョウガ＆原因は自分にある。杢代和人とテヒョン＆ヒュニンカイが「Yes! 東京」で共演し豪華4ショットも披露",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944719/",
-        "publishedAt": "2026-12-24T06:50:49.000Z",
-        "summary": "超特急のリョウガ、原因は自分にある。の杢代和人、TOMORROW X TOGETHER（トゥモロー・バイ・...",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "原因は自分にある。"
+          "M!LK"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "カイ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "リョウガ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "杢代和人",
-            "group": "原因は自分にある。",
+            "name": "山中柔太朗",
+            "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "de823a192aba6e11",
-        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
-        "sourceName": "マイナビニュース 芸能",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
-        "publishedAt": "2026-12-16T20:00:00.000Z",
-        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
+        "id": "f85e6b7b9c62f8a6",
+        "title": "M!LK吉田仁人のほんのり“赤いほっぺ”に「可愛すぎて滅」！ サンタ帽をかぶり優しく微笑むクリスマスショットに反響",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945720/",
+        "publishedAt": "2026-12-25T05:27:04.000Z",
+        "summary": "文化放送『M!LK 吉田仁人のレコメン！』の公式Xが更新され、12月24日放送回のオフショットが公...",
         "groups": [
-          "超特急"
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "6166b4dfdd37a04c",
+        "title": "『第77回NHK紅白歌合戦』曲順発表 紅組トップバッターはCUTIE STREET、大トリはMrs. GREEN APPLEに",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2628083.html",
+        "publishedAt": "2026-12-25T02:34:02.000Z",
+        "summary": "『第77回NHK紅白歌合戦』（NHK総合）の曲順が発表となった。 今年のオープニングは、『「こえていこう、歌とともに。」SPメドレー』と題し、Mrs. GREEN APPLE、＝LOVE、Aぇ! group、M!LK",
+        "groups": [
+          "M!LK"
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "M!LK": [
+      },
+      {
+        "id": "abfcb0342ac422d2",
+        "title": "M!LK吉田仁人＆塩﨑太智が渋谷に出没！イルミネーションを満喫し、笑い合う姿に「イルミデートは聞いてない」「幸せそうな顔してる」「2人の距離感良すぎる」「尊い」と反響",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945537/",
+        "publishedAt": "2026-12-25T02:03:46.000Z",
+        "summary": "M!LKの吉田仁人と塩崎太智（崎は、たつさきが正式表記）のYouTubeチャンネル「じんだいチャン...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "eb8fb10f3f31a77f",
         "title": "M!LK佐野勇斗、ゴチ加入1年目でまさかの年間“無敗”残留 「授賞式みたい」な喜びコメント",
@@ -203,122 +212,66 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "8ec9f98566c16bcf",
-        "title": "Mrs. GREEN APPLE、M!LK、中森明菜、HANA、EBiDANより『Mステ SUPER LIVE 2026』へ向けたコメントが到着",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944927/",
-        "publishedAt": "2026-12-24T09:00:45.000Z",
-        "summary": "年末の大型音楽プログラム『ミュージックステーション SUPER LIVE 2026』が、12月25日に16時30...",
-        "groups": [
-          "EBiDAN",
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "e788074743b42934",
-        "title": "M!LK「爆裂愛してる / 好きすぎて滅！」がオリコン週間合算シングルランキングで自身初のトリプルミリオンポイント突破",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000945083/",
-        "publishedAt": "2026-12-24T06:43:27.000Z",
-        "summary": "M!LKの「爆裂愛してる / 好きすぎて滅！」が、CDの売上枚数、ストリーミングの再生数、デジタ...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "ba03d19b4a6ff36f",
-        "title": "「ゴチ」今夜クビ最大3人発表 自腹36万円超の最終戦、現在1位の佐野勇斗にもクビの可能性",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261224-5592001/",
-        "publishedAt": "2026-12-23T22:00:00.000Z",
-        "summary": "日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SPが、きょう24日(18:30～)に放送される。「ゴチになります!27」の最終戦では、最大3人のクビを生発表。現在1位の佐野勇斗を含め、全メンバーにクビの可能性がある中、運命の一戦に臨む。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "58383c86553cec06",
-        "title": "日テレ『今年イチバン聴いた歌2026』タイムテーブル M!LK、HANA、Number_iらの出演時間は?",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261224-5591960/",
-        "publishedAt": "2026-12-23T20:00:00.000Z",
-        "summary": "日本テレビ系音楽特番『発表!今年イチバン聴いた歌 ～年間ミュージックアワード2026～』(28日17:30～23:00)のタイムテーブルが24日、公開された。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "EBiDAN": [
       {
-        "id": "8ec9f98566c16bcf",
-        "title": "Mrs. GREEN APPLE、M!LK、中森明菜、HANA、EBiDANより『Mステ SUPER LIVE 2026』へ向けたコメントが到着",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944927/",
-        "publishedAt": "2026-12-24T09:00:45.000Z",
-        "summary": "年末の大型音楽プログラム『ミュージックステーション SUPER LIVE 2026』が、12月25日に16時30...",
+        "id": "f8e41193571ce2de",
+        "title": "【ライブレポート】ONE N’ ONLY、愛溢れる年内最後のワンマンライブ＜メガホリ＞開催 「2027年はもっともっとワンエンの年にします」",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1112299",
+        "publishedAt": "2026-12-25T04:51:43.000Z",
+        "summary": "ONE N’ ONLY（以下、ワンエン）が、クリスマスライブ＜Merry XmaSWAG 2026 〜メガホリ〜＞の最終公演を12月22・23日にグランキューブ大阪で開催した。 ワンエンにとっては恒例となっているクリスマスライブだが、2025年は行われなかったため2年ぶりとなり、加えて12月13日の東京国際フォーラム ホールAに続いて、大阪でも公演を行うのは",
         "groups": [
           "EBiDAN",
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "b3ff2048ab99ec11",
-        "title": "EBiDAN×TXTの神コラボ！超特急リョウガ＆原因は自分にある。杢代和人とテヒョン＆ヒュニンカイが「Yes! 東京」で共演し豪華4ショットも披露",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944719/",
-        "publishedAt": "2026-12-24T06:50:49.000Z",
-        "summary": "超特急のリョウガ、原因は自分にある。の杢代和人、TOMORROW X TOGETHER（トゥモロー・バイ・...",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "原因は自分にある。"
+          "ONE N' ONLY"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "カイ",
-            "group": "超特急",
+            "name": "TETTA",
+            "group": "ONE N' ONLY",
             "status": "active"
           },
           {
-            "name": "リョウガ",
-            "group": "超特急",
+            "name": "REI",
+            "group": "ONE N' ONLY",
             "status": "active"
           },
           {
-            "name": "杢代和人",
-            "group": "原因は自分にある。",
+            "name": "EIKU",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          },
+          {
+            "name": "HAYATO",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          },
+          {
+            "name": "NAOYA",
+            "group": "ONE N' ONLY",
             "status": "active"
           }
         ]
+      },
+      {
+        "id": "daf7b3a3db013813",
+        "title": "超特急×DISH//、2組13名が入り乱れる！結成15周年記念コラボシングル「MECHA KUCHA」“エモさ”全開なMV公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945597/",
+        "publishedAt": "2026-12-25T03:00:10.000Z",
+        "summary": "スターダストプロモーション所属俳優・タレントによる男性アーティスト集団・EBiDAN（恵比寿学...",
+        "groups": [
+          "EBiDAN",
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
       },
       {
         "id": "1435a68b28c395c7",
@@ -361,6 +314,148 @@
         "groups": [
           "EBiDAN",
           "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "ONE N' ONLY": [
+      {
+        "id": "f8e41193571ce2de",
+        "title": "【ライブレポート】ONE N’ ONLY、愛溢れる年内最後のワンマンライブ＜メガホリ＞開催 「2027年はもっともっとワンエンの年にします」",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1112299",
+        "publishedAt": "2026-12-25T04:51:43.000Z",
+        "summary": "ONE N’ ONLY（以下、ワンエン）が、クリスマスライブ＜Merry XmaSWAG 2026 〜メガホリ〜＞の最終公演を12月22・23日にグランキューブ大阪で開催した。 ワンエンにとっては恒例となっているクリスマスライブだが、2025年は行われなかったため2年ぶりとなり、加えて12月13日の東京国際フォーラム ホールAに続いて、大阪でも公演を行うのは",
+        "groups": [
+          "EBiDAN",
+          "ONE N' ONLY"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "TETTA",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          },
+          {
+            "name": "REI",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          },
+          {
+            "name": "EIKU",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          },
+          {
+            "name": "HAYATO",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          },
+          {
+            "name": "NAOYA",
+            "group": "ONE N' ONLY",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "超特急": [
+      {
+        "id": "daf7b3a3db013813",
+        "title": "超特急×DISH//、2組13名が入り乱れる！結成15周年記念コラボシングル「MECHA KUCHA」“エモさ”全開なMV公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945597/",
+        "publishedAt": "2026-12-25T03:00:10.000Z",
+        "summary": "スターダストプロモーション所属俳優・タレントによる男性アーティスト集団・EBiDAN（恵比寿学...",
+        "groups": [
+          "EBiDAN",
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "9ab4ab0dec1909b9",
+        "title": "「息子命!」「何よりも息子を最優先に考えている母親」磯野貴理子、超特急・小笠原海演じる南陽平の母親役でドラマ『60点の夫婦でいいのに』出演決定",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261225-5595581/",
+        "publishedAt": "2026-12-24T22:00:00.000Z",
+        "summary": "テレ東のドラマ『60点の夫婦でいいのに』(2027年1月4日スタート 毎週月曜23:06〜23:55)の新キャストが25日に発表された。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "3fcc6be03514adf1",
+        "title": "超特急がツムツムに夢中！『LINE：ディズニー ツムツム』新CM放送決定「メンバーの仲の良さがまた深まった」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945096/",
+        "publishedAt": "2026-12-24T19:00:52.000Z",
+        "summary": "超特急が出演する『LINE：ディズニー ツムツム』の新TVCM『LINE: Disney Tsum Tsum みんなでツ...",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "de823a192aba6e11",
+        "title": "超特急×JOYSOUND、オリジナルタンバリンが当たるコラボ企画 8号車が選ぶスペシャルメドレーも",
+        "sourceName": "マイナビニュース 芸能",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
+        "articleUrl": "https://news.mynavi.jp/article/20261217-5556818/",
+        "publishedAt": "2026-12-16T20:00:00.000Z",
+        "summary": "通信カラオケ・JOYSOUNDでは、9人組メインダンサー＆バックボーカルグループ・超特急の24thシングル「エトランス・フィーバー」のリリースを記念したコラボレーション企画を、16日からスタートした。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eca139ad46d2dd81",
+        "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261116-5331891/",
+        "publishedAt": "2026-11-16T01:00:00.000Z",
+        "summary": "映画監督・中川龍太郎氏が手がけた短編3作品『メロスの誕生』『欲望(蜘蛛の糸のように)』『こころ』が、2027年1月22日から新宿ピカデリーほか全国31館で2週間限定公開される。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      }
+    ],
+    "Lienel": [
+      {
+        "id": "aa22d18bc1d7ab8e",
+        "title": "Lienel、約3年ぶりのオフィシャルカレンダー発売決定！テーマは「アイドルとして輝くLienelのメンバーが、実はご近所さんだったら？」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000945358/",
+        "publishedAt": "2026-12-25T00:00:37.000Z",
+        "summary": "Lienelがオフィシャルカレンダー『Lienelオフィシャルカレンダー2027.4-2028.3』を2027年3月23...",
+        "groups": [
+          "Lienel"
         ],
         "statuses": [],
         "memberMatches": []
@@ -445,42 +540,6 @@
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "原因は自分にある。": [
-      {
-        "id": "b3ff2048ab99ec11",
-        "title": "EBiDAN×TXTの神コラボ！超特急リョウガ＆原因は自分にある。杢代和人とテヒョン＆ヒュニンカイが「Yes! 東京」で共演し豪華4ショットも披露",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000944719/",
-        "publishedAt": "2026-12-24T06:50:49.000Z",
-        "summary": "超特急のリョウガ、原因は自分にある。の杢代和人、TOMORROW X TOGETHER（トゥモロー・バイ・...",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "カイ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "リョウガ",
-            "group": "超特急",
-            "status": "active"
-          },
-          {
-            "name": "杢代和人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
       }
     ],
     "ICEx": [
