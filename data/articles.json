@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:00:26.320Z",
+  "updatedAt": "2026-12-26T21:48:35.501Z",
   "articles": [
     {
       "id": "ff47c9bcb7fa6b84",
@@ -31,20 +31,6 @@
       "articleUrl": "https://bezzy.jp/2026/12/97885/",
       "publishedAt": "2026-12-26T11:30:00.000Z",
       "summary": "5人組ダンスボーカルグループ・M!LKが、2027年10月より自身初の5大ドームツアー「M!LK 1st DOME TOUR “僕たちはM!LKです！”」を開催することが決定した。 グループにとって悲願だったドームツアーの発表の場となったのは、M!LKが本日12月26日(土)に開催した「M!LK ARENA TOUR 2026-2027 “シャカリキレボリュ",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "8004b9323381e16e",
-      "title": "M!LK、悲願の5大ドームツアー開催決定 全国5都市11公演・総動員数50万人規模に",
-      "sourceName": "ENCOUNT",
-      "sourceUrl": "https://encount.press/feed/",
-      "articleUrl": "https://encount.press/archives/1123723/",
-      "publishedAt": "2026-12-26T11:20:45.000Z",
-      "summary": "5人組ダンスボーカルグループ・M!LKが26日、年内最後の単独公演となる大阪城ホール公演で、グループ初となる5大ドームツアー「M!LK 1st DOME TOUR『僕たちはM!LKです！』」の開催決定を発表した。全国5都 […]",
       "groups": [
         "M!LK"
       ],
@@ -88,28 +74,6 @@
         },
         {
           "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "605adb95641193b9",
-      "title": "M！LK5大ドームツアー決定 結成から13年 曽野舜太声震わせ「うれしすぎてめえつ…」",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612260001739.html",
-      "publishedAt": "2026-12-26T11:03:00.000Z",
-      "summary": "5人組ダンスボーカルグループ、M！LKが26日、全国ツアー「シャカリキレボリューション」大阪城ホール公演を開催した。アンコールで、来年10月から初のドーム公演となる5大ドームツアーを開催すると発表した。 2014年の結成時から掲げ続けた…",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "曽野舜太",
           "group": "M!LK",
           "status": "active"
         }
@@ -315,42 +279,6 @@
       "articleUrl": "https://news.mynavi.jp/article/20261224-5592001/",
       "publishedAt": "2026-12-23T22:00:00.000Z",
       "summary": "日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SPが、きょう24日(18:30～)に放送される。「ゴチになります!27」の最終戦では、最大3人のクビを生発表。現在1位の佐野勇斗を含め、全メンバーにクビの可能性がある中、運命の一戦に臨む。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "58383c86553cec06",
-      "title": "日テレ『今年イチバン聴いた歌2026』タイムテーブル M!LK、HANA、Number_iらの出演時間は?",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261224-5591960/",
-      "publishedAt": "2026-12-23T20:00:00.000Z",
-      "summary": "日本テレビ系音楽特番『発表!今年イチバン聴いた歌 ～年間ミュージックアワード2026～』(28日17:30～23:00)のタイムテーブルが24日、公開された。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "76a670870022b39d",
-      "title": "「このクビ制度やめません?」現在1位・佐野勇斗、ゴチ最終戦前日に台本を読んで「寂しくて泣きそうになっちゃって」",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261223-5590997/",
-      "publishedAt": "2026-12-23T10:11:45.000Z",
-      "summary": "「このクビ制度やめません?」――日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半SP(24日18:30～22:54)で行われるゴチ最終戦を前に、年間自腹額で現在1位の佐野勇斗(M!LK)が、ゴチメンバーへの思いを語った。",
       "groups": [
         "M!LK"
       ],
