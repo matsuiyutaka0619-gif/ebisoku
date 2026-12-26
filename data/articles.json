@@ -1,6 +1,202 @@
 {
-  "updatedAt": "2026-12-26T05:52:06.234Z",
+  "updatedAt": "2026-12-26T13:00:26.320Z",
   "articles": [
+    {
+      "id": "ff47c9bcb7fa6b84",
+      "title": "M!LK、悲願の5大ドームツアー開催決定！「みんなを今までで一番楽しませます」（佐野勇斗）",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000946714/",
+      "publishedAt": "2026-12-26T11:37:28.000Z",
+      "summary": "現在、全国5都市を巡るアリーナツアー『M!LK ARENA TOUR 2026-2027「シャカリキレボリューショ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "8c6c9b4020446ba1",
+      "title": "M!LK悲願の5大ドームツアー開催決定、全11公演でグループ史上最大規模の50万人動員へ",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/97885/",
+      "publishedAt": "2026-12-26T11:30:00.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKが、2027年10月より自身初の5大ドームツアー「M!LK 1st DOME TOUR “僕たちはM!LKです！”」を開催することが決定した。 グループにとって悲願だったドームツアーの発表の場となったのは、M!LKが本日12月26日(土)に開催した「M!LK ARENA TOUR 2026-2027 “シャカリキレボリュ",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "8004b9323381e16e",
+      "title": "M!LK、悲願の5大ドームツアー開催決定 全国5都市11公演・総動員数50万人規模に",
+      "sourceName": "ENCOUNT",
+      "sourceUrl": "https://encount.press/feed/",
+      "articleUrl": "https://encount.press/archives/1123723/",
+      "publishedAt": "2026-12-26T11:20:45.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKが26日、年内最後の単独公演となる大阪城ホール公演で、グループ初となる5大ドームツアー「M!LK 1st DOME TOUR『僕たちはM!LKです！』」の開催決定を発表した。全国5都 […]",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "5fff6d8827d78227",
+      "title": "M!LK、5大ドームツアー開催決定。全国5都市11公演・総動員数50万人のグループ史上最大規模のツアーへ",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1112604",
+      "publishedAt": "2026-12-26T11:08:06.000Z",
+      "summary": "M!LKが、グループの悲願である＜5大ドームツアー＞の開催決定を発表した。 この嬉しいお知らせは、現在開催中のアリーナツアー＜M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」＞のうち、年内最後の単独公演となる大阪城ホール公演にてアナウンスされた。 ライブ本編終了後、5大ドームツアーの開催決定を告げる特別映像が会場内のスクリーン",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "塩﨑太智",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "605adb95641193b9",
+      "title": "M！LK5大ドームツアー決定 結成から13年 曽野舜太声震わせ「うれしすぎてめえつ…」",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612260001739.html",
+      "publishedAt": "2026-12-26T11:03:00.000Z",
+      "summary": "5人組ダンスボーカルグループ、M！LKが26日、全国ツアー「シャカリキレボリューション」大阪城ホール公演を開催した。アンコールで、来年10月から初のドーム公演となる5大ドームツアーを開催すると発表した。 2014年の結成時から掲げ続けた…",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "dece35482cab4104",
+      "title": "「パワーをもらっていた僕たちも、今…」M!LK吉田仁人が語った“アイドル”としての矜持 『アイドルパワー』に込めた思いを明かす",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261226-5580782/",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "summary": "「アイドル文化って、やっぱいいよね」――。アイドルグループ・M!LKの吉田仁人が17日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。“アイドル”としての思いを熱弁した。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "6a24da72c297d0fa",
+      "title": "なぜ、M!LK曽野舜太はいとも簡単に人の心をつかむのか? 取材現場で感じた“愛され力”の正体",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261226-5569856/",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "summary": "大勢の報道陣が集まる囲み取材会でありながら、まるで自分と一対一で会話をしているかのような気持ちになる。M!LKの曽野舜太を取材していると、そんな不思議な瞬間がある。19日、1st写真集『曽野まんま』の発売記念囲み取材会に登場した曽野。この日も、報道陣との距離を縮めるまでに、そう時間はかからなかった。なぜ、曽野舜太はいとも簡単に人の心をつかむのか。取材中の何気",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "80e938f7025609f8",
+      "title": "超特急、M!LKらEBiDAN全10組の魅力を6分間に凝縮した動画に大反響！メンバー1人ひとりを名前入りで紹介＆ライブやMVの名場面も続々「鳥肌立った」「運営の本気を感じる」「愛がデカすぎて涙出た」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000946646/",
+      "publishedAt": "2026-12-26T08:25:37.000Z",
+      "summary": "EBiDAN（恵比寿学園男子部）の公式Xが更新され、「6分でわかる EBiDAN」と題した紹介映像が公...",
+      "groups": [
+        "EBiDAN",
+        "超特急",
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "a41492af807d52a9",
+      "title": "M!LK山中柔太朗と164cm久間田琳加の理想の身長差ショット！クリスマスグッズを身に着けたふたりに「トナカイ柔ちゃんかわいい」「肩回り派手でM!LKの衣装っぽい」「ふたりの空気感にほっこり」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000946600/",
+      "publishedAt": "2026-12-26T06:20:41.000Z",
+      "summary": "M!LKの山中柔太朗と久間田琳加が並ぶクリスマスメッセージ動画が、2027年1月6日スタートの新ド...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "6fcbd60b8c415af5",
       "title": "M!LKが“縦一列”に並んで密着！佐野勇斗の頭と顎を吉田仁人＆曽野舜太が“なでなで”も。5人の仲良しぶりに「ぎゅっとなっててかわいい」「だんご5兄弟だ」「距離感バグってる」と反響続々",
@@ -43,78 +239,6 @@
       "summary": "12月30日にTBSで『第68回 輝く！日本レコード大賞』が放送。このたび新人賞を受賞したSWEET ST...",
       "groups": [
         "Lienel"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "0bb6208cf04aceef",
-      "title": "M!LKの“新衣装”に大反響！肩のファー＆大ぶりのフリル袖が目を引くロング丈の装いで手を差し伸べる5人に「王子様すぎる」「肩に雪積もってるみたいでかわいい」「靴までお揃いだ！」「ビジュ良すぎてAIかと思った」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000946335/",
-      "publishedAt": "2026-12-26T01:47:37.000Z",
-      "summary": "M!LKが12月25日放送のテレビ朝日系『ミュージックステーション SUPER LIVE 2026』に、アリーナ...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "65e37155af66864e",
-      "title": "山中柔太朗主演ドラマ『週刊連載Fの大罪』、実際の印刷所で撮影されたOP映像＆luvが歌うOP曲初解禁",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000946231/",
-      "publishedAt": "2026-12-26T00:30:56.000Z",
-      "summary": "山中柔太朗が初単独主演を務める、カンテレ・フジテレビ系水ドラ★イレブン『週刊連載Fの大罪』...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "35613acfad10b4cf",
-      "title": "luv、山中柔太朗主演ドラマ『週刊連載Fの大罪』OP曲「ink」配信決定。ジャケ写＋OP映像解禁も",
-      "sourceName": "BARKS",
-      "sourceUrl": "https://www.barks.jp/feed/",
-      "articleUrl": "https://barks.jp/news/1112391",
-      "publishedAt": "2026-12-26T00:30:00.000Z",
-      "summary": "luvが、2027年1月6日（水）から放送されるカンテレ・フジテレビ系「水ドラ★イレブン」1月期ドラマ『週刊連載Fの大罪』オープニング曲である新曲「ink」（読み：インク）を、1月6日（水）にリリースすることを発表した。 M!LK・山中柔太朗が初単独主演を務めるドラマ『週刊連載Fの大罪』は、大手出版社の編集者・白石夢人が、思いもよらぬ事態から世界的人気マンガ",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "0adfffb15e91d270",
-      "title": "『ザッツ M!LK』お正月特番に北川景子が参戦！M!LK5人の家事力をガチ審査",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000946285/",
-      "publishedAt": "2026-12-25T22:00:49.000Z",
-      "summary": "2027年1月3日22時45分から『ザッツ M!LK』のお正月特番を放送。新春にふさわしい華やかなふた...",
-      "groups": [
-        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
@@ -312,28 +436,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "a4f20988b454f012",
-      "title": "M!LK曽野舜太、イタリアで「実は飲める」と言われ…まさかの体験「イタリアの方が大笑いしていて…」",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261219-5569580/",
-      "publishedAt": "2026-12-19T05:00:00.000Z",
-      "summary": "5人組ダンスボーカルグループ・M!LKの曽野舜太が、1st写真集『曽野まんま』(SDP)の発売記念囲み取材に出席し、写真集の撮影で訪れたイタリアでの思わぬハプニングを明かした。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "84bb85db7ee251cd",
