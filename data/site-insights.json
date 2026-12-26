@@ -1,18 +1,22 @@
 {
-  "updatedAt": "2026-12-25T22:53:39.005Z",
+  "updatedAt": "2026-12-26T05:52:06.235Z",
   "totals": {
-    "all": 124,
-    "today": 2,
-    "week": 16
+    "all": 127,
+    "today": 7,
+    "week": 17
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 11
+      "count": 12
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 4
+      "count": 3
+    },
+    {
+      "name": "Lienel",
+      "count": 1
     },
     {
       "name": "超特急",
@@ -22,37 +26,45 @@
   "memberRanking": [
     {
       "name": "佐野勇斗",
-      "count": 6
+      "count": 5
+    },
+    {
+      "name": "山中柔太朗",
+      "count": 2
     },
     {
       "name": "塩﨑太智",
-      "count": 2
+      "count": 1
+    },
+    {
+      "name": "吉田仁人",
+      "count": 1
     },
     {
       "name": "曽野舜太",
-      "count": 2
-    },
-    {
-      "name": "ジャン海渡",
       "count": 1
     }
   ],
   "sourceRanking": [
+    {
+      "name": "THE FIRST TIMES",
+      "count": 5
+    },
     {
       "name": "マイナビニュース テレビ",
       "count": 5
     },
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 4
-    },
-    {
-      "name": "THE FIRST TIMES",
       "count": 3
     },
     {
       "name": "マイナビニュース 芸能",
-      "count": 3
+      "count": 2
+    },
+    {
+      "name": "BARKS",
+      "count": 1
     },
     {
       "name": "マイナビニュース エンタメ",
@@ -62,6 +74,96 @@
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "6fcbd60b8c415af5",
+        "title": "M!LKが“縦一列”に並んで密着！佐野勇斗の頭と顎を吉田仁人＆曽野舜太が“なでなで”も。5人の仲良しぶりに「ぎゅっとなっててかわいい」「だんご5兄弟だ」「距離感バグってる」と反響続々",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000946548/",
+        "publishedAt": "2026-12-26T05:44:15.000Z",
+        "summary": "12月30日に放送されるTBS系『第68回 輝く！日本レコード大賞』の公式Instagramが更新され、「...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "曽野舜太",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "0bb6208cf04aceef",
+        "title": "M!LKの“新衣装”に大反響！肩のファー＆大ぶりのフリル袖が目を引くロング丈の装いで手を差し伸べる5人に「王子様すぎる」「肩に雪積もってるみたいでかわいい」「靴までお揃いだ！」「ビジュ良すぎてAIかと思った」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000946335/",
+        "publishedAt": "2026-12-26T01:47:37.000Z",
+        "summary": "M!LKが12月25日放送のテレビ朝日系『ミュージックステーション SUPER LIVE 2026』に、アリーナ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "65e37155af66864e",
+        "title": "山中柔太朗主演ドラマ『週刊連載Fの大罪』、実際の印刷所で撮影されたOP映像＆luvが歌うOP曲初解禁",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000946231/",
+        "publishedAt": "2026-12-26T00:30:56.000Z",
+        "summary": "山中柔太朗が初単独主演を務める、カンテレ・フジテレビ系水ドラ★イレブン『週刊連載Fの大罪』...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "35613acfad10b4cf",
+        "title": "luv、山中柔太朗主演ドラマ『週刊連載Fの大罪』OP曲「ink」配信決定。ジャケ写＋OP映像解禁も",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1112391",
+        "publishedAt": "2026-12-26T00:30:00.000Z",
+        "summary": "luvが、2027年1月6日（水）から放送されるカンテレ・フジテレビ系「水ドラ★イレブン」1月期ドラマ『週刊連載Fの大罪』オープニング曲である新曲「ink」（読み：インク）を、1月6日（水）にリリースすることを発表した。 M!LK・山中柔太朗が初単独主演を務めるドラマ『週刊連載Fの大罪』は、大手出版社の編集者・白石夢人が、思いもよらぬ事態から世界的人気マンガ",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "山中柔太朗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "0adfffb15e91d270",
         "title": "『ザッツ M!LK』お正月特番に北川景子が参戦！M!LK5人の家事力をガチ審査",
@@ -75,96 +177,22 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
+      }
+    ],
+    "Lienel": [
       {
-        "id": "3bf61d4d804eb0af",
-        "title": "2児の母・北川景子、M!LK5人の家事力をチェック 正月特番『ザッツ M!LK』第2弾に登場",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261226-5602555/",
-        "publishedAt": "2026-12-25T22:00:00.000Z",
-        "summary": "クリスマスの後処理に、実家への帰省準備、親戚を迎える準備…。家族がのんびり過ごす年末年始の裏にある“名もなき家事”を、M!LKの5人はどこまでこなせるのか――。1月3日に放送される日本テレビのバラエティ特番『ザッツ M!LK』(22:45～24:15)に、2児の母である北川景子が登場し、メンバーの家事力をガチ審査する。",
+        "id": "8895999537704138",
+        "title": "『第68回 輝く！日本レコード大賞』新人賞受賞のSWEET STEADY、STARGLOW、モナキ、Lienelが意気込みコメント発表",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000946398/",
+        "publishedAt": "2026-12-26T03:30:46.000Z",
+        "summary": "12月30日にTBSで『第68回 輝く！日本レコード大賞』が放送。このたび新人賞を受賞したSWEET ST...",
         "groups": [
-          "M!LK"
+          "Lienel"
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "e1fc717b6032fe68",
-        "title": "佐野勇斗が寝顔やあくびする姿など自然体＆クールなギャップ全開のオフショット一挙公開「彼氏感たまらない」「かっこいいもかわいいも詰まってる」「どの佐野さんも魅力的」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000945925/",
-        "publishedAt": "2026-12-25T07:14:21.000Z",
-        "summary": "M!LKの佐野勇斗が、カレンダー撮影時のオフショット13枚を一挙に公開した。 ■ラフな姿から色気...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "37508617a87db4a7",
-        "title": "M!LK5人が“自由すぎる”私服でダンス！佐野勇斗はロングコート、塩﨑太智は半袖、曽野舜太はサンタに。「この季節にサンダル履いてる人がグループに2人もいるのやばい」「みんな笑顔でかわいすぎる」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000945926/",
-        "publishedAt": "2026-12-25T06:50:17.000Z",
-        "summary": "M!LKの公式TikTokがクリスマスイブに更新され、曽野舜太がサンタクロースに扮し、メンバー5人...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "塩﨑太智",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "eb8fb10f3f31a77f",
-        "title": "M!LK佐野勇斗、ゴチ加入1年目でまさかの年間“無敗”残留 「授賞式みたい」な喜びコメント",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261224-5597019/",
-        "publishedAt": "2026-12-24T13:20:09.000Z",
-        "summary": "ダンスボーカルグループ・M!LKの佐野勇斗が、24日に放送された日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半スペシャル(18:30～22:54)で、人気企画「グルメチキンレース ゴチになります!」の残留を決めた。加入1年目にして、一度も最下位になることなくシーズンを終えた。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
       }
     ],
     "超特急": [
