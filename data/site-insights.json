@@ -1,14 +1,18 @@
 {
-  "updatedAt": "2026-12-27T05:43:38.241Z",
+  "updatedAt": "2026-12-27T13:14:51.634Z",
   "totals": {
-    "all": 126,
-    "today": 4,
-    "week": 16
+    "all": 127,
+    "today": 8,
+    "week": 17
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 13
+      "count": 12
+    },
+    {
+      "name": "Lienel",
+      "count": 3
     },
     {
       "name": "SUPER★DRAGON",
@@ -22,14 +26,6 @@
   "memberRanking": [
     {
       "name": "佐野勇斗",
-      "count": 4
-    },
-    {
-      "name": "塩﨑太智",
-      "count": 3
-    },
-    {
-      "name": "曽野舜太",
       "count": 3
     },
     {
@@ -37,8 +33,16 @@
       "count": 2
     },
     {
-      "name": "山中柔太朗",
+      "name": "近藤駿太",
       "count": 2
+    },
+    {
+      "name": "山中柔太朗",
+      "count": 1
+    },
+    {
+      "name": "曽野舜太",
+      "count": 1
     }
   ],
   "sourceRanking": [
@@ -48,6 +52,10 @@
     },
     {
       "name": "マイナビニュース エンタメ",
+      "count": 4
+    },
+    {
+      "name": "マイナビニュース テレビ",
       "count": 3
     },
     {
@@ -55,32 +63,168 @@
       "count": 2
     },
     {
-      "name": "マイナビニュース テレビ",
-      "count": 2
-    },
-    {
       "name": "マイナビニュース 芸能",
       "count": 2
-    },
-    {
-      "name": "BARKS",
-      "count": 1
     },
     {
       "name": "Bezzy",
       "count": 1
     },
     {
-      "name": "リアルサウンド 音楽",
+      "name": "WWSチャンネル",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
+    "Lienel": [
+      {
+        "id": "f3380a5a32d0eeb0",
+        "title": "モナキ、SWEET STEADY、STARGLOW、Lienel…『レコ大』最優秀新人賞を争う4組が、そろって口にした言葉 リハーサル後の取材で見えた共通点",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261227-5612341/",
+        "publishedAt": "2026-12-27T13:00:00.000Z",
+        "summary": "新人賞の発表から1カ月以上が経過し、表彰式も終えている。それでも、実際にステージに立って初めて、受賞の実感が湧いてきたという――。27日に行われた『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～)のリハーサル。最優秀新人賞を争うモナキ、SWEET STEADY、STARGLOW、Lienelの4組への取材から、憧れの舞台に懸ける思いをひも解",
+        "groups": [
+          "Lienel"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "eda7f46feadc5d5c",
+        "title": "【レコ大リハ】Lienel、『愛のダバダ』を披露！近藤駿太「お茶の間に僕の顔の良さを」＜第68回 輝く！日本レコード大賞＞",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/music2/706495.html",
+        "publishedAt": "2026-12-27T08:30:29.000Z",
+        "summary": "12月27日、6人組メインボーカル＆ダンスグループ・Lienel（リエネル）が、東京・新国立劇場 中劇場で行われた『第68回 輝く！日本レコード大賞』（TBS系）の新人賞リハーサルに登場した。1959年に始まった『日本レコード大賞』は、その年を代表する楽曲やアーティスト ... The post 【レコ大リハ】Lienel、『愛のダバダ』を披露！近藤駿太「お",
+        "groups": [
+          "Lienel"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "近藤駿太",
+            "group": "Lienel",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b98f3a10420171ef",
+        "title": "Lienel近藤駿太、『レコ大』表彰式でM!LK佐野勇斗から“お祝いの肘ドン”「マジでびっくりしました」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261227-5611295/",
+        "publishedAt": "2026-12-27T07:29:30.000Z",
+        "summary": "「佐野くんからお祝いの肘ドンを頂いて、マジでびっくりしました」――6人組メインボーカル＆ダンスグループ・Lienelの近藤駿太が27日、東京・新国立劇場で行われた『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～22:00)のリハーサル後に取材に応じ、事務所の先輩・M!LKの佐野勇斗から受けたユニークな祝福を明かした。",
+        "groups": [
+          "M!LK",
+          "Lienel"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "近藤駿太",
+            "group": "Lienel",
+            "status": "active"
+          }
+        ]
+      }
+    ],
     "M!LK": [
       {
+        "id": "632fd3cbe7f3af89",
+        "title": "『第68回 輝く！日本レコード大賞』優秀作品賞受賞の新浜レオン、＝LOVE、M!LK、FRUITS ZIPPERが意気込みコメント発表",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000947162/",
+        "publishedAt": "2026-12-27T12:00:35.000Z",
+        "summary": "12月30日にTBSで『第68回 輝く！日本レコード大賞』が放送。このたび優秀作品賞を受賞した新浜...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "55ead1cd63a8bee6",
+        "title": "「すごく豊かな心」母親に感謝する大学生リスナーにM!LK吉田仁人が感心――自身の“親孝行”も語る「今年の親孝行は…」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261227-5580880/",
+        "publishedAt": "2026-12-27T10:00:00.000Z",
+        "summary": "「社会人になったらたくさん親孝行させてください」――。アイドルグループ・M!LKの吉田仁人が17日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。母親思いの大学生リスナーに共感を寄せた。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "b98f3a10420171ef",
+        "title": "Lienel近藤駿太、『レコ大』表彰式でM!LK佐野勇斗から“お祝いの肘ドン”「マジでびっくりしました」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261227-5611295/",
+        "publishedAt": "2026-12-27T07:29:30.000Z",
+        "summary": "「佐野くんからお祝いの肘ドンを頂いて、マジでびっくりしました」――6人組メインボーカル＆ダンスグループ・Lienelの近藤駿太が27日、東京・新国立劇場で行われた『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～22:00)のリハーサル後に取材に応じ、事務所の先輩・M!LKの佐野勇斗から受けたユニークな祝福を明かした。",
+        "groups": [
+          "M!LK",
+          "Lienel"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          },
+          {
+            "name": "近藤駿太",
+            "group": "Lienel",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "6734891c1ae61218",
+        "title": "M!LK5人の“和装”に大反響！メンバーカラーの羽織＆お揃いの縞模様の袴で凛々しくガッツポーズ「かっこよすぎる」「ビジュ良すぎ」「運気上がりそう」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000946917/",
+        "publishedAt": "2026-12-27T06:48:06.000Z",
+        "summary": "2027年1月3日22時45分から放送される日本テレビ系『ザッツ M!LK』の公式SNSが更新され、M!LKの...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
         "id": "7ee25832b32cb90b",
-        "title": "M!LK5人がそれぞれ笑顔あふれる仲良しショットを公開！5大ドームツアー決定に喜び爆発。ケーキを囲む姿や肩組み＆自撮りに「いい写真」「5人の笑顔が眩しい」メンバー愛にも「泣いた」と大反響",
+        "title": "M!LK5人ががっしり肩を組んではじける笑顔！メンバー全員がそれぞれ仲良しショットを公開。5大ドームツアー決定であふれるメンバー愛に「泣いた」「5人の笑顔が眩しい」「いい写真」と大反響",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
         "articleUrl": "https://www.thefirsttimes.jp/news/0000946822/",
@@ -91,91 +235,6 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "c3abddf85aec721a",
-        "title": "M!LK、悲願のドームツアー開催 全国5都市11公演、総動員数50万人のグループ史上最大規模のツアーに",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2629934.html",
-        "publishedAt": "2026-12-27T03:29:35.000Z",
-        "summary": "M!LKが、5大ドームツアー『M!LK 1st DOME TOUR「僕たちはM!LKです！」』の開催を発表した。 本情報は、年内最後の単独公演となるアリーナツアー『M!LK ARENA TOUR 2026-2027「",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "7c5b97b8468352b3",
-        "title": "M!LK山中柔太朗のサッカー愛溢れるユニフォーム姿を厳選！“県選抜”の実力輝く宙に浮くスーパーショットや華麗なリフティングなどを紹介",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000946122/",
-        "publishedAt": "2026-12-27T03:05:09.000Z",
-        "summary": "M!LKの山中柔太朗は、幼少期からサッカーに打ち込み、学生時代には栃木県選抜に選ばれた経験を...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "d81ae882c37b0682",
-        "title": "正月三が日は“せっかくグルメ”祭り！4時間にわたって届ける新春SPにはSnow Man深澤辰哉、M!LK塩﨑太智＆曽野舜太らが登場",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000946520/",
-        "publishedAt": "2026-12-26T22:00:05.000Z",
-        "summary": "TBSにて、2027年1月1日から3日連続で『せっかくグルメ』が放送される。 ■元旦SPには番組初のゲ...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "塩﨑太智",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "ff47c9bcb7fa6b84",
-        "title": "M!LK、悲願の5大ドームツアー開催決定！「みんなを今までで一番楽しませます」（佐野勇斗）",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000946714/",
-        "publishedAt": "2026-12-26T11:37:28.000Z",
-        "summary": "現在、全国5都市を巡るアリーナツアー『M!LK ARENA TOUR 2026-2027「シャカリキレボリューショ...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
       }
     ],
     "超特急": [
