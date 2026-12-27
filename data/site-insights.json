@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-27T13:14:51.634Z",
+  "updatedAt": "2026-12-27T22:15:31.381Z",
   "totals": {
-    "all": 127,
-    "today": 8,
-    "week": 17
+    "all": 124,
+    "today": 1,
+    "week": 13
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 12
+      "count": 8
     },
     {
       "name": "Lienel",
-      "count": 3
+      "count": 4
     },
     {
       "name": "SUPER★DRAGON",
-      "count": 2
+      "count": 1
     },
     {
       "name": "超特急",
@@ -25,19 +25,15 @@
   ],
   "memberRanking": [
     {
-      "name": "佐野勇斗",
-      "count": 3
-    },
-    {
-      "name": "吉田仁人",
-      "count": 2
-    },
-    {
       "name": "近藤駿太",
       "count": 2
     },
     {
-      "name": "山中柔太朗",
+      "name": "吉田仁人",
+      "count": 1
+    },
+    {
+      "name": "佐野勇斗",
       "count": 1
     },
     {
@@ -48,22 +44,14 @@
   "sourceRanking": [
     {
       "name": "THE FIRST TIMES",
-      "count": 4
-    },
-    {
-      "name": "マイナビニュース エンタメ",
-      "count": 4
-    },
-    {
-      "name": "マイナビニュース テレビ",
       "count": 3
     },
     {
-      "name": "SUPER★DRAGON 公式NEWS",
-      "count": 2
+      "name": "マイナビニュース エンタメ",
+      "count": 3
     },
     {
-      "name": "マイナビニュース 芸能",
+      "name": "マイナビニュース テレビ",
       "count": 2
     },
     {
@@ -71,13 +59,39 @@
       "count": 1
     },
     {
+      "name": "SUPER★DRAGON 公式NEWS",
+      "count": 1
+    },
+    {
       "name": "WWSチャンネル",
+      "count": 1
+    },
+    {
+      "name": "マイナビニュース 芸能",
+      "count": 1
+    },
+    {
+      "name": "日刊スポーツ 芸能",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "Lienel": [
+      {
+        "id": "40ec9c0ac77cb4c5",
+        "title": "【レコ大】SWEET STEADY白石まゆみ「一生思い出に残る」新人賞リハーサルが誕生日",
+        "sourceName": "日刊スポーツ 芸能",
+        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612270001585.html",
+        "publishedAt": "2026-12-27T21:55:00.000Z",
+        "summary": "TBS系「第68回 輝く！日本レコード大賞」（30日午後5時30分）の新人賞リハーサル取材が27日、東京・新国立劇場で行われ、モナキ、SWEET STEADY、STARGLOW、Lienelが出席した。 モナキのおヨネ（29）は「絶対に…",
+        "groups": [
+          "Lienel"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "f3380a5a32d0eeb0",
         "title": "モナキ、SWEET STEADY、STARGLOW、Lienel…『レコ大』最優秀新人賞を争う4組が、そろって口にした言葉 リハーサル後の取材で見えた共通点",

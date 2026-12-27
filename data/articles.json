@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-27T13:14:51.632Z",
+  "updatedAt": "2026-12-27T22:15:31.379Z",
   "articles": [
+    {
+      "id": "40ec9c0ac77cb4c5",
+      "title": "【レコ大】SWEET STEADY白石まゆみ「一生思い出に残る」新人賞リハーサルが誕生日",
+      "sourceName": "日刊スポーツ 芸能",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
+      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612270001585.html",
+      "publishedAt": "2026-12-27T21:55:00.000Z",
+      "summary": "TBS系「第68回 輝く！日本レコード大賞」（30日午後5時30分）の新人賞リハーサル取材が27日、東京・新国立劇場で行われ、モナキ、SWEET STEADY、STARGLOW、Lienelが出席した。 モナキのおヨネ（29）は「絶対に…",
+      "groups": [
+        "Lienel"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
     {
       "id": "f3380a5a32d0eeb0",
       "title": "モナキ、SWEET STEADY、STARGLOW、Lienel…『レコ大』最優秀新人賞を争う4組が、そろって口にした言葉 リハーサル後の取材で見えた共通点",
@@ -130,28 +144,6 @@
       "memberMatches": []
     },
     {
-      "id": "7c5b97b8468352b3",
-      "title": "M!LK山中柔太朗のサッカー愛溢れるユニフォーム姿を厳選！“県選抜”の実力輝く宙に浮くスーパーショットや華麗なリフティングなどを紹介",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000946122/",
-      "publishedAt": "2026-12-27T03:05:09.000Z",
-      "summary": "M!LKの山中柔太朗は、幼少期からサッカーに打ち込み、学生時代には栃木県選抜に選ばれた経験を...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "8c6c9b4020446ba1",
       "title": "M!LK悲願の5大ドームツアー開催決定、全11公演でグループ史上最大規模の50万人動員へ",
       "sourceName": "Bezzy",
@@ -164,28 +156,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "dece35482cab4104",
-      "title": "「パワーをもらっていた僕たちも、今…」M!LK吉田仁人が語った“アイドル”としての矜持 『アイドルパワー』に込めた思いを明かす",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261226-5580782/",
-      "publishedAt": "2026-12-26T11:00:00.000Z",
-      "summary": "「アイドル文化って、やっぱいいよね」――。アイドルグループ・M!LKの吉田仁人が17日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。“アイドル”としての思いを熱弁した。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "6a24da72c297d0fa",
@@ -238,28 +208,6 @@
       "memberMatches": []
     },
     {
-      "id": "eb8fb10f3f31a77f",
-      "title": "M!LK佐野勇斗、ゴチ加入1年目でまさかの年間“無敗”残留 「授賞式みたい」な喜びコメント",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261224-5597019/",
-      "publishedAt": "2026-12-24T13:20:09.000Z",
-      "summary": "ダンスボーカルグループ・M!LKの佐野勇斗が、24日に放送された日本テレビ系バラエティ番組『ぐるぐるナインティナイン』の4時間半スペシャル(18:30～22:54)で、人気企画「グルメチキンレース ゴチになります!」の残留を決めた。加入1年目にして、一度も最下位になることなくシーズンを終えた。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "b45954d5e5d299b5",
       "title": "SUPER★DRAGON「DRA FES 2026」オフィシャルグッズ、生写真セット、ミニ生写真セット 事後通販のお知らせ",
       "sourceName": "SUPER★DRAGON 公式NEWS",
@@ -272,28 +220,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "3e789694975bbb23",
-      "title": "M!LK佐野勇斗のクールな表情に注目「ふざけてる僕のことが好きなファンの方も多いと思うんですけど、今回はふざけ一切なしでやってます」 楽天モバイル新CM「やっぱ楽モバ ギガ無制限最安」編が12月21日より放送",
-      "sourceName": "マイナビニュース 芸能",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/geinou",
-      "articleUrl": "https://news.mynavi.jp/article/20261221-5569781/",
-      "publishedAt": "2026-12-20T15:00:00.000Z",
-      "summary": "M!LKの佐野勇斗が出演する、楽天モバイルの新CM「やっぱ楽モバ ギガ無制限最安」編が21日より放送される。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "6e8e53f91dcad051",
