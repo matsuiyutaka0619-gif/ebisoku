@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:29:37.987Z",
+  "updatedAt": "2026-12-28T22:27:03.320Z",
   "sources": [
     {
       "source": "日刊スポーツ 芸能",
@@ -100,8 +100,9 @@
     },
     {
       "source": "Edge Line",
-      "count": 10,
-      "ok": true
+      "count": 0,
+      "ok": false,
+      "error": "HTTP 500"
     },
     {
       "source": "超特急 公式NEWS",
@@ -118,7 +119,7 @@
       "source": "タワーレコード ニュース",
       "count": 0,
       "ok": false,
-      "error": "HTTP 503"
+      "error": "HTTP 403"
     },
     {
       "source": "THE FIRST TIMES",
