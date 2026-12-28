@@ -1,19 +1,138 @@
 {
-  "updatedAt": "2026-12-27T22:15:31.379Z",
+  "updatedAt": "2026-12-28T06:29:37.985Z",
   "articles": [
     {
-      "id": "40ec9c0ac77cb4c5",
-      "title": "【レコ大】SWEET STEADY白石まゆみ「一生思い出に残る」新人賞リハーサルが誕生日",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612270001585.html",
-      "publishedAt": "2026-12-27T21:55:00.000Z",
-      "summary": "TBS系「第68回 輝く！日本レコード大賞」（30日午後5時30分）の新人賞リハーサル取材が27日、東京・新国立劇場で行われ、モナキ、SWEET STEADY、STARGLOW、Lienelが出席した。 モナキのおヨネ（29）は「絶対に…",
+      "id": "71898757681edeb5",
+      "title": "【ライブレポート】原因は自分にある。、Zeppツアー最終公演で観測者へ1年間の感謝",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1112789",
+      "publishedAt": "2026-12-28T04:53:03.000Z",
+      "summary": "原因は自分にある。（通称・ゲンジブ）が、12月にツアー＜GNJB FC Limited Tour Laboratory – Ne＞を開催。東名阪＋北海道、福岡の5都市10公演をソールドアウトさせ、12月27日にZepp Haneda(TOKYO)で昼夜2部制の最終公演を行なった。本記事ではオフィシャルからのレポートをお届けする。 ファンクラブ『ゲンジブ観測所",
       "groups": [
-        "Lienel"
+        "EBiDAN",
+        "原因は自分にある。"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "大倉空人",
+          "group": "原因は自分にある。",
+          "status": "active"
+        },
+        {
+          "name": "小泉光咲",
+          "group": "原因は自分にある。",
+          "status": "active"
+        },
+        {
+          "name": "桜木雅哉",
+          "group": "原因は自分にある。",
+          "status": "active"
+        },
+        {
+          "name": "長野凌大",
+          "group": "原因は自分にある。",
+          "status": "active"
+        },
+        {
+          "name": "武藤潤",
+          "group": "原因は自分にある。",
+          "status": "active"
+        },
+        {
+          "name": "杢代和人",
+          "group": "原因は自分にある。",
+          "status": "active"
+        },
+        {
+          "name": "吉澤要人",
+          "group": "原因は自分にある。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "35e4a28081d075f3",
+      "title": "M!LK山中柔太朗が顔周りにカラフルなファーをまとわせアンニュイな表情！サングラスをずらしたクールな眼差しや真っ赤な花で片目を隠した美麗アップも披露「とんでもないビジュ」「顔面が芸術」と絶賛の声",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000947689/",
+      "publishedAt": "2026-12-28T04:30:18.000Z",
+      "summary": "M!LKの公式Xが更新され、メンバーの山中柔太朗のカレンダー『山中柔太朗カレンダー2027.4-2028...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "山中柔太朗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "a8caade71c1f7766",
+      "title": "【ライブレポート】原因は自分にある。ツアーファイナルで1年間の応援に感謝！「一緒に大きい会場目指して頑張りましょう！」（杢代和人）",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/report/0000947402/",
+      "publishedAt": "2026-12-28T03:29:49.000Z",
+      "summary": "原因は自分にある。（通称：ゲンジブ）が、12月にツアー『GNJB FC Limited Tour Laboratory &#...",
+      "groups": [
+        "原因は自分にある。"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "杢代和人",
+          "group": "原因は自分にある。",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "63c4c3016bc0c4d5",
+      "title": "M!LK5人がお揃いの白い羽織袴姿を披露！凛々しい出で立ちとのギャップがたまらない笑顔全開のダンスに「めちゃくちゃビジュいいじゃん」「柔ちゃんのウインクかわいい」「仁人さんがニコニコ楽しそうで嬉しい」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000947466/",
+      "publishedAt": "2026-12-28T02:19:03.000Z",
+      "summary": "M!LKの公式TikTokが更新され、メンバー5人がお揃いの白い羽織袴姿を披露した。 ■M!LK5人が白い...",
+      "groups": [
+        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
+    },
+    {
+      "id": "66192392ac2d2038",
+      "title": "M!LK、悲願の5大ドームツアー決定！全国11公演で50万人動員へ、佐野勇斗「今までで一番楽しませます」",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/music2/706359.html",
+      "publishedAt": "2026-12-27T22:30:28.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKが12月26日、大阪城ホールで行った年内最後の単独公演で、初の5大ドームツアー『M!LK 1st DOME TOUR「僕たちはM!LKです！」』の開催を発表した。2027年10月の東京ドーム公演を皮切りに、全国5都市で11公演を行う ... The post M!LK、悲願の5大ドームツアー決定！全国11公演で50万人動",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
     },
     {
       "id": "f3380a5a32d0eeb0",
@@ -25,20 +144,6 @@
       "summary": "新人賞の発表から1カ月以上が経過し、表彰式も終えている。それでも、実際にステージに立って初めて、受賞の実感が湧いてきたという――。27日に行われた『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～)のリハーサル。最優秀新人賞を争うモナキ、SWEET STEADY、STARGLOW、Lienelの4組への取材から、憧れの舞台に懸ける思いをひも解",
       "groups": [
         "Lienel"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "632fd3cbe7f3af89",
-      "title": "『第68回 輝く！日本レコード大賞』優秀作品賞受賞の新浜レオン、＝LOVE、M!LK、FRUITS ZIPPERが意気込みコメント発表",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000947162/",
-      "publishedAt": "2026-12-27T12:00:35.000Z",
-      "summary": "12月30日にTBSで『第68回 輝く！日本レコード大賞』が放送。このたび優秀作品賞を受賞した新浜...",
-      "groups": [
-        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
@@ -72,7 +177,7 @@
       "sourceUrl": "https://www.wws-channel.com/feed",
       "articleUrl": "https://www.wws-channel.com/music2/706495.html",
       "publishedAt": "2026-12-27T08:30:29.000Z",
-      "summary": "12月27日、6人組メインボーカル＆ダンスグループ・Lienel（リエネル）が、東京・新国立劇場 中劇場で行われた『第68回 輝く！日本レコード大賞』（TBS系）の新人賞リハーサルに登場した。1959年に始まった『日本レコード大賞』は、その年を代表する楽曲やアーティスト ... The post 【レコ大リハ】Lienel、『愛のダバダ』を披露！近藤駿太「お",
+      "summary": "12月27日、6人組メインボーカル＆ダンスグループ・Lienel（リエネル）が、東京・新国立劇場 中劇場で行われた『第68回 輝く！日本レコード大賞』（TBS系）の新人賞リハーサルに登場した。 1959年に始まった『日本レコード大賞』は、その年を代表する楽曲やアーティス ... The post 【レコ大リハ】Lienel、『愛のダバダ』を披露！近藤駿太「お",
       "groups": [
         "Lienel"
       ],
@@ -114,34 +219,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "6734891c1ae61218",
-      "title": "M!LK5人の“和装”に大反響！メンバーカラーの羽織＆お揃いの縞模様の袴で凛々しくガッツポーズ「かっこよすぎる」「ビジュ良すぎ」「運気上がりそう」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000946917/",
-      "publishedAt": "2026-12-27T06:48:06.000Z",
-      "summary": "2027年1月3日22時45分から放送される日本テレビ系『ザッツ M!LK』の公式SNSが更新され、M!LKの...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "7ee25832b32cb90b",
-      "title": "M!LK5人ががっしり肩を組んではじける笑顔！メンバー全員がそれぞれ仲良しショットを公開。5大ドームツアー決定であふれるメンバー愛に「泣いた」「5人の笑顔が眩しい」「いい写真」と大反響",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000946822/",
-      "publishedAt": "2026-12-27T04:12:40.000Z",
-      "summary": "M!LKが、グループ初となる5大ドームツアー『M!LK 1st DOME TOUR「僕たちはM!LKです！」』の開...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "8c6c9b4020446ba1",
@@ -189,20 +266,6 @@
       "summary": "クリスマスの後処理に、実家への帰省準備、親戚を迎える準備…。家族がのんびり過ごす年末年始の裏にある“名もなき家事”を、M!LKの5人はどこまでこなせるのか――。1月3日に放送される日本テレビのバラエティ特番『ザッツ M!LK』(22:45～24:15)に、2児の母である北川景子が登場し、メンバーの家事力をガチ審査する。",
       "groups": [
         "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "9ab4ab0dec1909b9",
-      "title": "「息子命!」「何よりも息子を最優先に考えている母親」磯野貴理子、超特急・小笠原海演じる南陽平の母親役でドラマ『60点の夫婦でいいのに』出演決定",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261225-5595581/",
-      "publishedAt": "2026-12-24T22:00:00.000Z",
-      "summary": "テレ東のドラマ『60点の夫婦でいいのに』(2027年1月4日スタート 毎週月曜23:06〜23:55)の新キャストが25日に発表された。",
-      "groups": [
-        "超特急"
       ],
       "statuses": [],
       "memberMatches": []
