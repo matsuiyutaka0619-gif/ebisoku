@@ -1,14 +1,37 @@
 {
-  "updatedAt": "2026-12-28T22:27:03.319Z",
+  "updatedAt": "2026-12-29T07:04:34.425Z",
   "articles": [
     {
-      "id": "149a2099075acee8",
-      "title": "M!LK塩﨑太智＆曽野舜太が冬のオーバーオール“双子コーデ”披露！「スカーフの位置までお揃いだ」「わんぱく衣装かわいい」「太智くんの髪型好き」",
+      "id": "54fa6265c6dc8e3a",
+      "title": "M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『滅！』を打ち上げたい」",
+      "sourceName": "WWSチャンネル",
+      "sourceUrl": "https://www.wws-channel.com/feed",
+      "articleUrl": "https://www.wws-channel.com/music2/706983.html",
+      "publishedAt": "2026-12-29T04:00:13.000Z",
+      "summary": "5人組ダンスボーカルグループ・M!LKが12月27日、『第68回 輝く！日本レコード大賞』の本番に向けてコメントを寄せた。「好きすぎて滅！」で優秀作品賞を受賞した5人は、特別賞に輝いたEBiDANの一員としても出演する。吉田仁人は、M!LKとEBiDANの両方で晴れの舞 ... The post M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『",
+      "groups": [
+        "EBiDAN",
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "6bdec445c9166b61",
+      "title": "M!LK吉田仁人がくるくるふわふわの“新ヘア”を披露！「パーマかけたの？」「この髪型ダントツで好き」メンバーの前にちんまりしゃがむおちゃめな姿も。5人お揃いのファー付き衣装に「エルサみたいでかわいい」",
       "sourceName": "THE FIRST TIMES",
       "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000948213/",
-      "publishedAt": "2026-12-28T12:13:19.000Z",
-      "summary": "M!LKの公式Xにて、メンバーの塩崎太智（「崎」はたつさきが正式名称）と曽野舜太が2027年1月3...",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000948427/",
+      "publishedAt": "2026-12-29T02:38:52.000Z",
+      "summary": "M!LKが12月28日放送の日本テレビ系『発表！今年イチバン聴いた歌～年間ミュージックアワード20...",
       "groups": [
         "M!LK"
       ],
@@ -17,12 +40,29 @@
       ],
       "memberMatches": [
         {
-          "name": "塩﨑太智",
+          "name": "吉田仁人",
           "group": "M!LK",
           "status": "active"
-        },
+        }
+      ]
+    },
+    {
+      "id": "dba3b6c425b276a8",
+      "title": "M!LK5人の大粒パールが輝く『レコ大』ステージ衣装！山中柔太朗がこだわりを明かした昨年の豪華な衣装から今年の晴れ姿にも期待",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000946322/",
+      "publishedAt": "2026-12-29T00:05:12.000Z",
+      "summary": "12月30日に放送されるTBS系『第68回 輝く！日本レコード大賞』で、「好きすぎて滅！」が優秀作...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
         {
-          "name": "曽野舜太",
+          "name": "山中柔太朗",
           "group": "M!LK",
           "status": "active"
         }

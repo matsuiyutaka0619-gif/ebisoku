@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:27:03.320Z",
+  "updatedAt": "2026-12-29T07:04:34.427Z",
   "sources": [
     {
       "source": "日刊スポーツ 芸能",
@@ -100,9 +100,8 @@
     },
     {
       "source": "Edge Line",
-      "count": 0,
-      "ok": false,
-      "error": "HTTP 500"
+      "count": 10,
+      "ok": true
     },
     {
       "source": "超特急 公式NEWS",
