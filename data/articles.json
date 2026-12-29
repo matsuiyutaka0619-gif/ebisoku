@@ -1,6 +1,231 @@
 {
-  "updatedAt": "2026-12-29T07:04:34.425Z",
+  "updatedAt": "2026-12-29T19:57:05.484Z",
   "articles": [
+    {
+      "id": "77cdcb2038ba165a",
+      "title": "『紅白歌合戦』2日目会見：EBiDAN総勢67人が集結、Aぇ! groupは大トリへの第一歩 ミセスの変わらぬ初心、King & Princeが再確認した絆",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2632177.html",
+      "publishedAt": "2026-12-29T15:04:20.000Z",
+      "summary": "12月31日に放送される『第77回NHK紅白歌合戦』（NHK総合）に向けて、出場歌手たちがリハーサルおよび報道陣の取材に臨んでいる。本記事では、本番を間近に控えたアーティストたちの会見の模様をお届けする。 きゃりーぱみ",
+      "groups": [
+        "EBiDAN"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "a790c4da3a0accad",
+      "title": "SUPER★DRAGON、10周年ツアーのライブ映像を期間限定で全編無料公開",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000948780/",
+      "publishedAt": "2026-12-29T14:00:36.000Z",
+      "summary": "EBiDAN所属9人組ミクスチャーユニット・SUPER★DRAGON（通称：スパドラ）が、10th Anniversary ...",
+      "groups": [
+        "EBiDAN",
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "e818246755f49176",
+      "title": "SUPER★DRAGON、10周年ツアー＜SUPER X＞ライブ映像を期間限定で全編無料公開",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1113019",
+      "publishedAt": "2026-12-29T14:00:32.000Z",
+      "summary": "SUPER★DRAGONが、10th Anniversary Tour＜SUPER★DRAGON LIVE TOUR 2025「SUPER X」＞パシフィコ横浜 国立大ホール公演のライブ映像を、YouTubeにて期間限定で全編無料公開した。 本ライブはSUPER★DRAGONの結成10周年当日に行われた公演だ。2026年はSUPER★DRAGONが所属するE",
+      "groups": [
+        "EBiDAN",
+        "SUPER★DRAGON"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "533bb8028a46cf8c",
+      "title": "『NHK紅白歌合戦』Mrs. GREEN APPLE、EBiDAN、King & Prince、きゃりーぱみゅぱみゅ……リハーサル＆会見フォトレポート",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2632178.html",
+      "publishedAt": "2026-12-29T13:00:30.000Z",
+      "summary": "12月31日に放送される『第77回NHK紅白歌合戦』に向けて、出場歌手たちがリハーサルおよび報道陣の取材に臨んでいる。本記事では、本番を間近に控えたアーティストたちの姿を、リハーサルや会見の写真とともに随時お届けする。",
+      "groups": [
+        "EBiDAN"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "c8483b8eea831ccc",
+      "title": "超特急・タクヤ、4年前の「EBiDAN売れるぞ!」から紅白初出場も「“売れたな”とはまだ思っておりません」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261229-5622809/",
+      "publishedAt": "2026-12-29T10:27:41.000Z",
+      "summary": "「EBiDAN売れるぞ!」――4年前にそう宣言した超特急のタクヤ(草川拓弥)が29日、大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに参加。ミリオンヒット、紅白初出場を実現してもなお、満足していない胸の内を明かした。",
+      "groups": [
+        "EBiDAN",
+        "超特急"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "タクヤ",
+          "group": "超特急",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "bb893577c4e3f784",
+      "title": "M!LK、「今年の顔」と称され...→5人の反応に個性がでる瞬間も 飛躍の1年も変わらない信念を明かす",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261229-5622648/",
+      "publishedAt": "2026-12-29T10:18:04.000Z",
+      "summary": "大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルが29日、東京・渋谷のNHKホールで行われ、M!LKが報道陣の取材に応じた。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "ca4d8ac1e5be4f9d",
+      "title": "EBiDAN、紅白リハに圧巻の67人集結! 写真撮影だけでも大騒ぎ、中腰の3列目には試練の囲み取材",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261229-5622766/",
+      "publishedAt": "2026-12-29T10:15:55.000Z",
+      "summary": "写真撮影のポジションを決めるだけでも一苦労。さらに、中腰のまま囲み取材に突入するメンバーも――大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに29日、初出場のEBiDANが総勢67人で登場した。",
+      "groups": [
+        "EBiDAN"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "d1ca7f9bef9936d3",
+      "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1113017",
+      "publishedAt": "2026-12-29T10:00:55.000Z",
+      "summary": "原因は自分にある。（通称：ゲンジブ）が、これまでのライブから厳選したパフォーマンスを収めた「LIVE SELECTION」映像を公開した。 本映像には、2023年の＜ARENA LIVE 2023 因果律の逆転＞から、2026年の＜ラブリーズンリリース記念フリーライブ＞まで、数々のライブで披露してきた楽曲を収録。アリーナ公演やツアーなど、それぞれのステージで",
+      "groups": [
+        "原因は自分にある。"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "386feba920c548d7",
+      "title": "原因は自分にある。2023年から2026年までの7公演から選んだ厳選ライブ映像「LIVE SELECTION」公開",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000948738/",
+      "publishedAt": "2026-12-29T10:00:04.000Z",
+      "summary": "7人組ダンスヴォーカルグループ・原因は自分にある。（通称：ゲンジブ）が、これまでのライブ...",
+      "groups": [
+        "原因は自分にある。"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "9a1b8a37b5ae23ec",
+      "title": "「なんて愛に溢れた人なんだろう」「いつも私たちの…」M!LK曽野舜太が1st写真集を発売した“もう一つの理由”にファンから感動の声 グループの活躍が広がるなかで感じていたこと",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261229-5589994/",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "summary": "M!LKの曽野舜太が22日、自身のYouTubeチャンネル『I'm 曽野舜太』を更新。12月18日に発売された1st写真集『曽野まんま』について、自身の夢をかなえること以外にも、発売を決めた理由があったことを明かした。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "1c130d9351451600",
+      "title": "原因は自分にある。2023年以降の熱演を振り返る「LIVE SELECTION」YouTubeで公開開始",
+      "sourceName": "Bezzy",
+      "sourceUrl": "https://bezzy.jp/feed/",
+      "articleUrl": "https://bezzy.jp/2026/12/98024/",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "summary": "7人組ダンスヴォーカルグループ・原因は自分にある。（通称ゲンジブ）が、これまでのライブから厳選したパフォーマンス映像をまとめた「LIVE SELECTION」をYouTubeで公開した。 本映像には、2023年の「ARENA LIVE 2023 因果律の逆転」から2026年の「ラブリーズン リリース記念フリーライブ」までの7公演から全13曲のパフォーマンスを",
+      "groups": [
+        "原因は自分にある。"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "6b33ae292bfe9e7a",
+      "title": "M!LK、写真撮影でも笑い誘う!? 「滅」ポーズのリクエストに塩崎太智がまさかの「爆裂～!」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261229-5622573/",
+      "publishedAt": "2026-12-29T09:47:43.000Z",
+      "summary": "大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルが29日、東京・渋谷のNHKホールで行われ、M!LKが報道陣の取材に応じた。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "塩﨑太智",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "f0fbc6346f856da2",
+      "title": "EBiDAN、15周年記念動画「1人1分でわかるEBiDAN」公開！ナレーションを津田健次郎ほか7名の豪華声優陣が担当",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000948694/",
+      "publishedAt": "2026-12-29T07:30:05.000Z",
+      "summary": "超特急やM!LKらが所属し、新グループも加わって全10グループ総勢67名となった、スターダストプ...",
+      "groups": [
+        "EBiDAN",
+        "超特急",
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "fc8693122961cab5",
+      "title": "坂本冬美、M!LKとの紅白共演で実感した変化「私を知らない世代の方々が…」11回目の「夜桜お七」に込める思い",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261229-5621972/",
+      "publishedAt": "2026-12-29T07:04:43.000Z",
+      "summary": "「私を知らない世代の方々が、M!LKさんのおかげで知ってくださったり、『夜桜お七』を知ってくださったり」――歌手の坂本冬美が29日、大みそかに放送される『第77回NHK紅白歌合戦』のリハーサルに参加。紅白で11回目となる「夜桜お七」を歌い続ける意義を語った。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
     {
       "id": "54fa6265c6dc8e3a",
       "title": "M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『滅！』を打ち上げたい」",
@@ -47,28 +272,6 @@
       ]
     },
     {
-      "id": "dba3b6c425b276a8",
-      "title": "M!LK5人の大粒パールが輝く『レコ大』ステージ衣装！山中柔太朗がこだわりを明かした昨年の豪華な衣装から今年の晴れ姿にも期待",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000946322/",
-      "publishedAt": "2026-12-29T00:05:12.000Z",
-      "summary": "12月30日に放送されるTBS系『第68回 輝く！日本レコード大賞』で、「好きすぎて滅！」が優秀作...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "山中柔太朗",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "eee7aa7f60d807b8",
       "title": "M!LK・吉田仁人主演『溺愛 ～実は、最強ヒーロー～』Blu-ray発売決定！桃月なしこ、池田彪馬との撮り下ろしトークも",
       "sourceName": "WWSチャンネル",
@@ -97,28 +300,6 @@
       ]
     },
     {
-      "id": "160854ba7e84fd9a",
-      "title": "「焦りと絶望を抱えています」6年間片思いしている男子の好きな人が自分だと判明 しかし、相手は「諦める」と言っていて… リスナーからのメールにM!LK吉田仁人も思わずヒートアップ「えええ!? そのパターンあんの!?」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261228-5580918/",
-      "publishedAt": "2026-12-28T10:00:00.000Z",
-      "summary": "「彼の好きな人が自分だとわかりました」――アイドルグループ・M!LKの吉田仁人が17日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。片思い中のリスナーにエールを送った。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "66192392ac2d2038",
       "title": "M!LK、悲願の5大ドームツアー決定！全国11公演で50万人動員へ、佐野勇斗「今までで一番楽しませます」",
       "sourceName": "WWSチャンネル",
@@ -136,70 +317,6 @@
         {
           "name": "佐野勇斗",
           "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "f3380a5a32d0eeb0",
-      "title": "モナキ、SWEET STEADY、STARGLOW、Lienel…『レコ大』最優秀新人賞を争う4組が、そろって口にした言葉 リハーサル後の取材で見えた共通点",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261227-5612341/",
-      "publishedAt": "2026-12-27T13:00:00.000Z",
-      "summary": "新人賞の発表から1カ月以上が経過し、表彰式も終えている。それでも、実際にステージに立って初めて、受賞の実感が湧いてきたという――。27日に行われた『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～)のリハーサル。最優秀新人賞を争うモナキ、SWEET STEADY、STARGLOW、Lienelの4組への取材から、憧れの舞台に懸ける思いをひも解",
-      "groups": [
-        "Lienel"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "eda7f46feadc5d5c",
-      "title": "【レコ大リハ】Lienel、『愛のダバダ』を披露！近藤駿太「お茶の間に僕の顔の良さを」＜第68回 輝く！日本レコード大賞＞",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/music2/706495.html",
-      "publishedAt": "2026-12-27T08:30:29.000Z",
-      "summary": "12月27日、6人組メインボーカル＆ダンスグループ・Lienel（リエネル）が、東京・新国立劇場 中劇場で行われた『第68回 輝く！日本レコード大賞』（TBS系）の新人賞リハーサルに登場した。1959年に始まった『日本レコード大賞』は、その年を代表する楽曲やアーティスト ... The post 【レコ大リハ】Lienel、『愛のダバダ』を披露！近藤駿太「お",
-      "groups": [
-        "Lienel"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "近藤駿太",
-          "group": "Lienel",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "b98f3a10420171ef",
-      "title": "Lienel近藤駿太、『レコ大』表彰式でM!LK佐野勇斗から“お祝いの肘ドン”「マジでびっくりしました」",
-      "sourceName": "マイナビニュース テレビ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-      "articleUrl": "https://news.mynavi.jp/article/20261227-5611295/",
-      "publishedAt": "2026-12-27T07:29:30.000Z",
-      "summary": "「佐野くんからお祝いの肘ドンを頂いて、マジでびっくりしました」――6人組メインボーカル＆ダンスグループ・Lienelの近藤駿太が27日、東京・新国立劇場で行われた『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～22:00)のリハーサル後に取材に応じ、事務所の先輩・M!LKの佐野勇斗から受けたユニークな祝福を明かした。",
-      "groups": [
-        "M!LK",
-        "Lienel"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "近藤駿太",
-          "group": "Lienel",
           "status": "active"
         }
       ]

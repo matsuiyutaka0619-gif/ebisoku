@@ -1,47 +1,51 @@
 {
-  "updatedAt": "2026-12-29T07:04:34.428Z",
+  "updatedAt": "2026-12-29T19:57:05.487Z",
   "totals": {
-    "all": 123,
-    "today": 3,
-    "week": 12
+    "all": 132,
+    "today": 1,
+    "week": 21
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 9
-    },
-    {
-      "name": "Lienel",
-      "count": 3
-    },
-    {
-      "name": "SUPER★DRAGON",
-      "count": 2
+      "count": 11
     },
     {
       "name": "EBiDAN",
-      "count": 1
+      "count": 8
+    },
+    {
+      "name": "SUPER★DRAGON",
+      "count": 4
+    },
+    {
+      "name": "原因は自分にある。",
+      "count": 3
+    },
+    {
+      "name": "超特急",
+      "count": 2
     }
   ],
   "memberRanking": [
     {
       "name": "吉田仁人",
-      "count": 4
-    },
-    {
-      "name": "近藤駿太",
-      "count": 2
-    },
-    {
-      "name": "佐野勇斗",
-      "count": 2
-    },
-    {
-      "name": "山中柔太朗",
-      "count": 1
+      "count": 3
     },
     {
       "name": "曽野舜太",
+      "count": 2
+    },
+    {
+      "name": "タクヤ",
+      "count": 1
+    },
+    {
+      "name": "塩﨑太智",
+      "count": 1
+    },
+    {
+      "name": "佐野勇斗",
       "count": 1
     },
     {
@@ -51,27 +55,31 @@
   ],
   "sourceRanking": [
     {
-      "name": "WWSチャンネル",
-      "count": 4
+      "name": "マイナビニュース エンタメ",
+      "count": 6
     },
     {
       "name": "THE FIRST TIMES",
-      "count": 2
+      "count": 4
     },
     {
-      "name": "マイナビニュース テレビ",
+      "name": "WWSチャンネル",
+      "count": 3
+    },
+    {
+      "name": "BARKS",
       "count": 2
     },
     {
       "name": "Bezzy",
-      "count": 1
+      "count": 2
+    },
+    {
+      "name": "リアルサウンド 音楽",
+      "count": 2
     },
     {
       "name": "SUPER★DRAGON 公式NEWS",
-      "count": 1
-    },
-    {
-      "name": "マイナビニュース エンタメ",
       "count": 1
     },
     {
@@ -83,209 +91,118 @@
   "recentByGroup": {
     "EBiDAN": [
       {
-        "id": "54fa6265c6dc8e3a",
-        "title": "M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『滅！』を打ち上げたい」",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/706983.html",
-        "publishedAt": "2026-12-29T04:00:13.000Z",
-        "summary": "5人組ダンスボーカルグループ・M!LKが12月27日、『第68回 輝く！日本レコード大賞』の本番に向けてコメントを寄せた。「好きすぎて滅！」で優秀作品賞を受賞した5人は、特別賞に輝いたEBiDANの一員としても出演する。吉田仁人は、M!LKとEBiDANの両方で晴れの舞 ... The post M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『",
+        "id": "77cdcb2038ba165a",
+        "title": "『紅白歌合戦』2日目会見：EBiDAN総勢67人が集結、Aぇ! groupは大トリへの第一歩 ミセスの変わらぬ初心、King & Princeが再確認した絆",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2632177.html",
+        "publishedAt": "2026-12-29T15:04:20.000Z",
+        "summary": "12月31日に放送される『第77回NHK紅白歌合戦』（NHK総合）に向けて、出場歌手たちがリハーサルおよび報道陣の取材に臨んでいる。本記事では、本番を間近に控えたアーティストたちの会見の模様をお届けする。 きゃりーぱみ",
         "groups": [
-          "EBiDAN",
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "1435a68b28c395c7",
-        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news11875/",
-        "publishedAt": "2026-12-18T08:30:39.000Z",
-        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
+          "EBiDAN"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "00a3daa2b8a08aca",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より予約受付開始！封入特典/店舗別購入者特典の絵柄を発表！［12/16(水)更新］",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12182/",
-        "publishedAt": "2026-12-14T07:00:07.000Z",
-        "summary": "【12/16(水)更新】 TOWER RECORDS [EBiDAN盤／初回限定 iiONDO盤] セット購入特典に関する訂正とお詫び 先日ご案内いたしましたTOWER RECORDS [EBiDAN盤／初 […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』EBiDAN盤・iiONDO盤・アナログ盤が本日より",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "2a6ed2dc59347eac",
-        "title": "【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12158/",
-        "publishedAt": "2026-12-10T08:30:48.000Z",
-        "summary": "全国のHMV店舗、HMV&BOOKS onlineで「ニューイヤーEBiDAN 2027」キャンペーンの実施が決定！ ■キャンペーン概要 HMV presents “ニューイヤーEBiDAN 2027”開催期間： […] The post 【EBiDAN】HMV presents ニューイヤーEBiDAN 2027 キャンペーン 実施決定！ first ap",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "f9365d74947e21b2",
-        "title": "EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナログ盤が 来年2月10日に発売！ iiONDOも含めたEBiDANメンバー総勢67名の新キービジュアルを公開！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12026/",
-        "publishedAt": "2026-11-20T07:00:05.000Z",
-        "summary": "EBiDAN (恵比寿学園男子部)の15周年を記念したシングル『Yes! 東京』が新たに3形態、来年2027年2月10日に発売。新形態として、カップリングにiiONDOのメンバーも加わった「Yes! 東京 [EBiDAN […] The post EBiDAN (恵比寿学園男子部) 15周年記念シングル『Yes! 東京』のEBiDAN盤・iiONDO盤・アナ",
-        "groups": [
-          "EBiDAN",
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "M!LK": [
-      {
-        "id": "54fa6265c6dc8e3a",
-        "title": "M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『滅！』を打ち上げたい」",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/706983.html",
-        "publishedAt": "2026-12-29T04:00:13.000Z",
-        "summary": "5人組ダンスボーカルグループ・M!LKが12月27日、『第68回 輝く！日本レコード大賞』の本番に向けてコメントを寄せた。「好きすぎて滅！」で優秀作品賞を受賞した5人は、特別賞に輝いたEBiDANの一員としても出演する。吉田仁人は、M!LKとEBiDANの両方で晴れの舞 ... The post M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『",
-        "groups": [
-          "EBiDAN",
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "6bdec445c9166b61",
-        "title": "M!LK吉田仁人がくるくるふわふわの“新ヘア”を披露！「パーマかけたの？」「この髪型ダントツで好き」メンバーの前にちんまりしゃがむおちゃめな姿も。5人お揃いのファー付き衣装に「エルサみたいでかわいい」",
+        "id": "a790c4da3a0accad",
+        "title": "SUPER★DRAGON、10周年ツアーのライブ映像を期間限定で全編無料公開",
         "sourceName": "THE FIRST TIMES",
         "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000948427/",
-        "publishedAt": "2026-12-29T02:38:52.000Z",
-        "summary": "M!LKが12月28日放送の日本テレビ系『発表！今年イチバン聴いた歌～年間ミュージックアワード20...",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000948780/",
+        "publishedAt": "2026-12-29T14:00:36.000Z",
+        "summary": "EBiDAN所属9人組ミクスチャーユニット・SUPER★DRAGON（通称：スパドラ）が、10th Anniversary ...",
         "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "dba3b6c425b276a8",
-        "title": "M!LK5人の大粒パールが輝く『レコ大』ステージ衣装！山中柔太朗がこだわりを明かした昨年の豪華な衣装から今年の晴れ姿にも期待",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000946322/",
-        "publishedAt": "2026-12-29T00:05:12.000Z",
-        "summary": "12月30日に放送されるTBS系『第68回 輝く！日本レコード大賞』で、「好きすぎて滅！」が優秀作...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "eee7aa7f60d807b8",
-        "title": "M!LK・吉田仁人主演『溺愛 ～実は、最強ヒーロー～』Blu-ray発売決定！桃月なしこ、池田彪馬との撮り下ろしトークも",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/tv/706394.html",
-        "publishedAt": "2026-12-28T11:00:10.000Z",
-        "summary": "M!LKの吉田仁人が主演を務め、12月25日にTOKYO MXで最終話を迎えたドラマ『溺愛 ～実は、最強ヒーロー～』のBlu-rayが、2027年3月24日に発売される。原作はシリーズ累計3,500万ダウンロードを突破した一城れもん・海咲ねむるのコミック。相川樹（池田彪 ... The post M!LK・吉田仁人主演『溺愛 ～実は、最強ヒーロー～』Blu-",
-        "groups": [
-          "M!LK",
+          "EBiDAN",
           "SUPER★DRAGON"
         ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "池田彪馬",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
       },
       {
-        "id": "160854ba7e84fd9a",
-        "title": "「焦りと絶望を抱えています」6年間片思いしている男子の好きな人が自分だと判明 しかし、相手は「諦める」と言っていて… リスナーからのメールにM!LK吉田仁人も思わずヒートアップ「えええ!? そのパターンあんの!?」",
+        "id": "e818246755f49176",
+        "title": "SUPER★DRAGON、10周年ツアー＜SUPER X＞ライブ映像を期間限定で全編無料公開",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1113019",
+        "publishedAt": "2026-12-29T14:00:32.000Z",
+        "summary": "SUPER★DRAGONが、10th Anniversary Tour＜SUPER★DRAGON LIVE TOUR 2025「SUPER X」＞パシフィコ横浜 国立大ホール公演のライブ映像を、YouTubeにて期間限定で全編無料公開した。 本ライブはSUPER★DRAGONの結成10周年当日に行われた公演だ。2026年はSUPER★DRAGONが所属するE",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "533bb8028a46cf8c",
+        "title": "『NHK紅白歌合戦』Mrs. GREEN APPLE、EBiDAN、King & Prince、きゃりーぱみゅぱみゅ……リハーサル＆会見フォトレポート",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2632178.html",
+        "publishedAt": "2026-12-29T13:00:30.000Z",
+        "summary": "12月31日に放送される『第77回NHK紅白歌合戦』に向けて、出場歌手たちがリハーサルおよび報道陣の取材に臨んでいる。本記事では、本番を間近に控えたアーティストたちの姿を、リハーサルや会見の写真とともに随時お届けする。",
+        "groups": [
+          "EBiDAN"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "c8483b8eea831ccc",
+        "title": "超特急・タクヤ、4年前の「EBiDAN売れるぞ!」から紅白初出場も「“売れたな”とはまだ思っておりません」",
         "sourceName": "マイナビニュース エンタメ",
         "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261228-5580918/",
-        "publishedAt": "2026-12-28T10:00:00.000Z",
-        "summary": "「彼の好きな人が自分だとわかりました」――アイドルグループ・M!LKの吉田仁人が17日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。片思い中のリスナーにエールを送った。",
+        "articleUrl": "https://news.mynavi.jp/article/20261229-5622809/",
+        "publishedAt": "2026-12-29T10:27:41.000Z",
+        "summary": "「EBiDAN売れるぞ!」――4年前にそう宣言した超特急のタクヤ(草川拓弥)が29日、大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに参加。ミリオンヒット、紅白初出場を実現してもなお、満足していない胸の内を明かした。",
         "groups": [
-          "M!LK"
+          "EBiDAN",
+          "超特急"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "吉田仁人",
-            "group": "M!LK",
+            "name": "タクヤ",
+            "group": "超特急",
             "status": "active"
           }
         ]
       }
     ],
     "SUPER★DRAGON": [
+      {
+        "id": "a790c4da3a0accad",
+        "title": "SUPER★DRAGON、10周年ツアーのライブ映像を期間限定で全編無料公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000948780/",
+        "publishedAt": "2026-12-29T14:00:36.000Z",
+        "summary": "EBiDAN所属9人組ミクスチャーユニット・SUPER★DRAGON（通称：スパドラ）が、10th Anniversary ...",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "e818246755f49176",
+        "title": "SUPER★DRAGON、10周年ツアー＜SUPER X＞ライブ映像を期間限定で全編無料公開",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1113019",
+        "publishedAt": "2026-12-29T14:00:32.000Z",
+        "summary": "SUPER★DRAGONが、10th Anniversary Tour＜SUPER★DRAGON LIVE TOUR 2025「SUPER X」＞パシフィコ横浜 国立大ホール公演のライブ映像を、YouTubeにて期間限定で全編無料公開した。 本ライブはSUPER★DRAGONの結成10周年当日に行われた公演だ。2026年はSUPER★DRAGONが所属するE",
+        "groups": [
+          "EBiDAN",
+          "SUPER★DRAGON"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "eee7aa7f60d807b8",
         "title": "M!LK・吉田仁人主演『溺愛 ～実は、最強ヒーロー～』Blu-ray発売決定！桃月なしこ、池田彪馬との撮り下ろしトークも",
@@ -341,111 +258,48 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "7a4b19fd264e3cd7",
-        "title": "SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12220/",
-        "publishedAt": "2026-12-19T12:30:22.000Z",
-        "summary": "SUPER★DRAGON LIVE TOUR 2027「house」の追加公演が決定しました！ 本日12月19日(土)21:30よりオフィシャルファンクラブ『AREA SD』会員先行が受付開始。 会場で皆さんとお会いでき […] The post SUPER★DRAGON LIVE TOUR 2027「house」追加公演 開催決定！ first appea",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "84bb85db7ee251cd",
-        "title": "SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ",
-        "sourceName": "SUPER★DRAGON 公式NEWS",
-        "sourceUrl": "https://super-dragon.jp/news/feed/",
-        "articleUrl": "https://super-dragon.jp/news/news12217/",
-        "publishedAt": "2026-12-19T00:00:29.000Z",
-        "summary": "いつもSUPER★DRAGONを応援していただき、誠にありがとうございます。 メンバーのジャン海渡ですが、腰の負傷の為、本日開催の「SUPER★DRAGON DRA FES 2026 追加公演」(東京都：豊洲PIT)に関 […] The post SUPER★DRAGONジャン海渡 パフォーマンス制限についてのお知らせ first appeared on ",
-        "groups": [
-          "SUPER★DRAGON"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "ジャン海渡",
-            "group": "SUPER★DRAGON",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "Lienel": [
-      {
-        "id": "f3380a5a32d0eeb0",
-        "title": "モナキ、SWEET STEADY、STARGLOW、Lienel…『レコ大』最優秀新人賞を争う4組が、そろって口にした言葉 リハーサル後の取材で見えた共通点",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261227-5612341/",
-        "publishedAt": "2026-12-27T13:00:00.000Z",
-        "summary": "新人賞の発表から1カ月以上が経過し、表彰式も終えている。それでも、実際にステージに立って初めて、受賞の実感が湧いてきたという――。27日に行われた『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～)のリハーサル。最優秀新人賞を争うモナキ、SWEET STEADY、STARGLOW、Lienelの4組への取材から、憧れの舞台に懸ける思いをひも解",
-        "groups": [
-          "Lienel"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "eda7f46feadc5d5c",
-        "title": "【レコ大リハ】Lienel、『愛のダバダ』を披露！近藤駿太「お茶の間に僕の顔の良さを」＜第68回 輝く！日本レコード大賞＞",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/706495.html",
-        "publishedAt": "2026-12-27T08:30:29.000Z",
-        "summary": "12月27日、6人組メインボーカル＆ダンスグループ・Lienel（リエネル）が、東京・新国立劇場 中劇場で行われた『第68回 輝く！日本レコード大賞』（TBS系）の新人賞リハーサルに登場した。1959年に始まった『日本レコード大賞』は、その年を代表する楽曲やアーティスト ... The post 【レコ大リハ】Lienel、『愛のダバダ』を披露！近藤駿太「お",
-        "groups": [
-          "Lienel"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "近藤駿太",
-            "group": "Lienel",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "b98f3a10420171ef",
-        "title": "Lienel近藤駿太、『レコ大』表彰式でM!LK佐野勇斗から“お祝いの肘ドン”「マジでびっくりしました」",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261227-5611295/",
-        "publishedAt": "2026-12-27T07:29:30.000Z",
-        "summary": "「佐野くんからお祝いの肘ドンを頂いて、マジでびっくりしました」――6人組メインボーカル＆ダンスグループ・Lienelの近藤駿太が27日、東京・新国立劇場で行われた『第68回 輝く!日本レコード大賞』(TBS系、30日17:30～22:00)のリハーサル後に取材に応じ、事務所の先輩・M!LKの佐野勇斗から受けたユニークな祝福を明かした。",
-        "groups": [
-          "M!LK",
-          "Lienel"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "近藤駿太",
-            "group": "Lienel",
-            "status": "active"
-          }
-        ]
       }
     ],
     "超特急": [
+      {
+        "id": "c8483b8eea831ccc",
+        "title": "超特急・タクヤ、4年前の「EBiDAN売れるぞ!」から紅白初出場も「“売れたな”とはまだ思っておりません」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261229-5622809/",
+        "publishedAt": "2026-12-29T10:27:41.000Z",
+        "summary": "「EBiDAN売れるぞ!」――4年前にそう宣言した超特急のタクヤ(草川拓弥)が29日、大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに参加。ミリオンヒット、紅白初出場を実現してもなお、満足していない胸の内を明かした。",
+        "groups": [
+          "EBiDAN",
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "f0fbc6346f856da2",
+        "title": "EBiDAN、15周年記念動画「1人1分でわかるEBiDAN」公開！ナレーションを津田健次郎ほか7名の豪華声優陣が担当",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000948694/",
+        "publishedAt": "2026-12-29T07:30:05.000Z",
+        "summary": "超特急やM!LKらが所属し、新グループも加わって全10グループ総勢67名となった、スターダストプ...",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "eca139ad46d2dd81",
         "title": "小関裕太×太宰治、藤原樹×芥川龍之介、草川拓弥×夏目漱石 中川龍太郎監督の3作品が劇場へ",
@@ -495,39 +349,137 @@
         ],
         "statuses": [],
         "memberMatches": []
+      }
+    ],
+    "M!LK": [
+      {
+        "id": "bb893577c4e3f784",
+        "title": "M!LK、「今年の顔」と称され...→5人の反応に個性がでる瞬間も 飛躍の1年も変わらない信念を明かす",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261229-5622648/",
+        "publishedAt": "2026-12-29T10:18:04.000Z",
+        "summary": "大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルが29日、東京・渋谷のNHKホールで行われ、M!LKが報道陣の取材に応じた。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
       },
       {
-        "id": "c9f5c5a6ee0ff870",
-        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/94062/",
-        "publishedAt": "2026-10-26T03:00:00.000Z",
-        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
+        "id": "9a1b8a37b5ae23ec",
+        "title": "「なんて愛に溢れた人なんだろう」「いつも私たちの…」M!LK曽野舜太が1st写真集を発売した“もう一つの理由”にファンから感動の声 グループの活躍が広がるなかで感じていたこと",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261229-5589994/",
+        "publishedAt": "2026-12-29T10:00:00.000Z",
+        "summary": "M!LKの曽野舜太が22日、自身のYouTubeチャンネル『I'm 曽野舜太』を更新。12月18日に発売された1st写真集『曽野まんま』について、自身の夢をかなえること以外にも、発売を決めた理由があったことを明かした。",
         "groups": [
-          "超特急"
+          "M!LK"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "アロハ",
-            "group": "超特急",
+            "name": "曽野舜太",
+            "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "6865cd3cb597efa2",
-        "title": "危うく強い鈴木伸之に柏木悠が宿す意思とは、映画『羊の皮を着たケモノ』緊張感漂う場面写真解禁",
+        "id": "6b33ae292bfe9e7a",
+        "title": "M!LK、写真撮影でも笑い誘う!? 「滅」ポーズのリクエストに塩崎太智がまさかの「爆裂～!」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261229-5622573/",
+        "publishedAt": "2026-12-29T09:47:43.000Z",
+        "summary": "大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルが29日、東京・渋谷のNHKホールで行われ、M!LKが報道陣の取材に応じた。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "f0fbc6346f856da2",
+        "title": "EBiDAN、15周年記念動画「1人1分でわかるEBiDAN」公開！ナレーションを津田健次郎ほか7名の豪華声優陣が担当",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000948694/",
+        "publishedAt": "2026-12-29T07:30:05.000Z",
+        "summary": "超特急やM!LKらが所属し、新グループも加わって全10グループ総勢67名となった、スターダストプ...",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "fc8693122961cab5",
+        "title": "坂本冬美、M!LKとの紅白共演で実感した変化「私を知らない世代の方々が…」11回目の「夜桜お七」に込める思い",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261229-5621972/",
+        "publishedAt": "2026-12-29T07:04:43.000Z",
+        "summary": "「私を知らない世代の方々が、M!LKさんのおかげで知ってくださったり、『夜桜お七』を知ってくださったり」――歌手の坂本冬美が29日、大みそかに放送される『第77回NHK紅白歌合戦』のリハーサルに参加。紅白で11回目となる「夜桜お七」を歌い続ける意義を語った。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      }
+    ],
+    "原因は自分にある。": [
+      {
+        "id": "d1ca7f9bef9936d3",
+        "title": "原因は自分にある。、厳選ライブ映像「LIVE SELECTION」公開",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1113017",
+        "publishedAt": "2026-12-29T10:00:55.000Z",
+        "summary": "原因は自分にある。（通称：ゲンジブ）が、これまでのライブから厳選したパフォーマンスを収めた「LIVE SELECTION」映像を公開した。 本映像には、2023年の＜ARENA LIVE 2023 因果律の逆転＞から、2026年の＜ラブリーズンリリース記念フリーライブ＞まで、数々のライブで披露してきた楽曲を収録。アリーナ公演やツアーなど、それぞれのステージで",
+        "groups": [
+          "原因は自分にある。"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "386feba920c548d7",
+        "title": "原因は自分にある。2023年から2026年までの7公演から選んだ厳選ライブ映像「LIVE SELECTION」公開",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000948738/",
+        "publishedAt": "2026-12-29T10:00:04.000Z",
+        "summary": "7人組ダンスヴォーカルグループ・原因は自分にある。（通称：ゲンジブ）が、これまでのライブ...",
+        "groups": [
+          "原因は自分にある。"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1c130d9351451600",
+        "title": "原因は自分にある。2023年以降の熱演を振り返る「LIVE SELECTION」YouTubeで公開開始",
         "sourceName": "Bezzy",
         "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/93934/",
-        "publishedAt": "2026-10-23T03:00:00.000Z",
-        "summary": "鈴木伸之と柏木悠（超特急）がW主演を務め、12月11日(金)に公開される映画『羊の皮を着たケモノ』の場面写真5点が解禁された。 本作は、九號（きゅうごう）による同名BL漫画を実写化した、骨太で新感覚のボーイズ・ラブ。原作は「BLアワード2022 ディープ部門」で第13位、「BLアワード2024 ディープ部門」で第3位を獲得した人気作で、物語は前半の明るく甘い",
+        "articleUrl": "https://bezzy.jp/2026/12/98024/",
+        "publishedAt": "2026-12-29T10:00:00.000Z",
+        "summary": "7人組ダンスヴォーカルグループ・原因は自分にある。（通称ゲンジブ）が、これまでのライブから厳選したパフォーマンス映像をまとめた「LIVE SELECTION」をYouTubeで公開した。 本映像には、2023年の「ARENA LIVE 2023 因果律の逆転」から2026年の「ラブリーズン リリース記念フリーライブ」までの7公演から全13曲のパフォーマンスを",
         "groups": [
-          "超特急"
+          "原因は自分にある。"
         ],
         "statuses": [],
         "memberMatches": []
