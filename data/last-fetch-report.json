@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:30:51.348Z",
+  "updatedAt": "2026-12-31T06:19:30.411Z",
   "sources": [
     {
       "source": "日刊スポーツ 芸能",
@@ -80,8 +80,9 @@
     },
     {
       "source": "otocoto",
-      "count": 10,
-      "ok": true
+      "count": 0,
+      "ok": false,
+      "error": "This operation was aborted"
     },
     {
       "source": "Sirabee",
@@ -118,7 +119,7 @@
       "source": "タワーレコード ニュース",
       "count": 0,
       "ok": false,
-      "error": "HTTP 503"
+      "error": "HTTP 403"
     },
     {
       "source": "THE FIRST TIMES",

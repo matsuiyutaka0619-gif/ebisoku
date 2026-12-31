@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-30T19:30:51.349Z",
+  "updatedAt": "2026-12-31T06:19:30.414Z",
   "totals": {
-    "all": 128,
-    "today": 0,
-    "week": 17
+    "all": 132,
+    "today": 7,
+    "week": 21
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 11
+      "count": 13
     },
     {
       "name": "EBiDAN",
-      "count": 6
-    },
-    {
-      "name": "原因は自分にある。",
-      "count": 2
+      "count": 8
     },
     {
       "name": "超特急",
+      "count": 3
+    },
+    {
+      "name": "原因は自分にある。",
       "count": 2
     },
     {
@@ -33,15 +33,7 @@
   ],
   "memberRanking": [
     {
-      "name": "塩﨑太智",
-      "count": 2
-    },
-    {
       "name": "吉田仁人",
-      "count": 2
-    },
-    {
-      "name": "曽野舜太",
       "count": 2
     },
     {
@@ -53,11 +45,15 @@
       "count": 1
     },
     {
-      "name": "佐野勇斗",
+      "name": "塩﨑太智",
       "count": 1
     },
     {
       "name": "山中柔太朗",
+      "count": 1
+    },
+    {
+      "name": "曽野舜太",
       "count": 1
     },
     {
@@ -67,15 +63,15 @@
   ],
   "sourceRanking": [
     {
-      "name": "マイナビニュース エンタメ",
-      "count": 4
-    },
-    {
       "name": "マイナビニュース テレビ",
+      "count": 6
+    },
+    {
+      "name": "THE FIRST TIMES",
       "count": 4
     },
     {
-      "name": "WWSチャンネル",
+      "name": "マイナビニュース エンタメ",
       "count": 3
     },
     {
@@ -83,8 +79,12 @@
       "count": 2
     },
     {
-      "name": "日刊スポーツ 芸能",
+      "name": "WWSチャンネル",
       "count": 2
+    },
+    {
+      "name": "BARKS",
+      "count": 1
     },
     {
       "name": "SUPER★DRAGON 公式NEWS",
@@ -93,11 +93,59 @@
     {
       "name": "マイナビニュース 芸能",
       "count": 1
+    },
+    {
+      "name": "リアルサウンド 音楽",
+      "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "EBiDAN": [
+      {
+        "id": "621d72c4c7a205ee",
+        "title": "ONE N’ ONLY、テレビ初披露となる「Drip Drop」ダンスパフォーマンスビデオをサプライズ公開",
+        "sourceName": "BARKS",
+        "sourceUrl": "https://www.barks.jp/feed/",
+        "articleUrl": "https://barks.jp/news/1113189",
+        "publishedAt": "2026-12-31T05:29:04.000Z",
+        "summary": "EBiDAN所属のONE N’ ONLYが、2026年12月2日に発売されたメジャー2ndアルバム『MEGA GOLDEN』の収録楽曲「Drip Drop」のダンスパフォーマンスビデオを公開した。 「Drip Drop」はONE N’ ONLYの代名詞であるラテンや亜熱帯グルーヴを軸に、太陽を崇める儀式をモチーフにした“ぶち上がり”アンセム。2026年12月",
+        "groups": [
+          "EBiDAN"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "df6796eadec667d7",
+        "title": "超特急、M!LKらEBiDAN 9組59人が『レコ大』に集結！華やかな衣装で見せる仲良しショット＆クールな決めポーズ。グループの垣根を越えた交流も【オフショットまとめ】",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000949749/",
+        "publishedAt": "2026-12-31T03:16:06.000Z",
+        "summary": "12月30日に放送されたTBS系『第68回 輝く！日本レコード大賞』に、「特別賞」を受賞したEBiDAN...",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8554146912e53a05",
+        "title": "EBiDAN、『レコ大』9グループで圧巻の迫力 今夜『紅白』は全10グループで後半戦トップバッター",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20261231-5630037/",
+        "publishedAt": "2026-12-30T20:00:00.000Z",
+        "summary": "スターダストプロモーション所属の男性アーティスト集団・EBiDANが30日、東京・初台の新国立劇場から生放送されたTBS系音楽特番『第68回 輝く!日本レコード大賞』で特別賞を受賞。9グループ総勢59人によるパフォーマンスを披露した。今夜の『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)には、全10グループが集結する。",
+        "groups": [
+          "EBiDAN"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "aff60267a6e15ebb",
         "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
@@ -142,60 +190,107 @@
             "status": "active"
           }
         ]
-      },
+      }
+    ],
+    "M!LK": [
       {
-        "id": "83e632d8567c967a",
-        "title": "『レコ大』開幕、史上最多257人が出演! ミセス史上初4連覇なるか EBiDAN59人＆ハロプロ全7組集結【歌唱曲一覧】",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261230-5627943/",
-        "publishedAt": "2026-12-30T08:58:40.000Z",
-        "summary": "TBS系音楽特番『第68回 輝く!日本レコード大賞』(17:30～22:00)が30日、東京・初台の新国立劇場から生放送をスタート。司会の安住紳一郎アナウンサーが、史上最多となる総勢257人のアーティストがステージに登壇することを明かした。",
+        "id": "3896e3d1a5b7d154",
+        "title": "『レコ大』オフショット続々！ ミセス、M!LK、スピッツ、櫻坂46、Ayumu Imazu、HANA、CUTIE STREET……喜びの声に溢れる舞台裏",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2026/12/post-2633158.html",
+        "publishedAt": "2026-12-31T04:45:57.000Z",
+        "summary": "Mrs. GREEN APPLEの大森元貴（Vo/Gt）、若井滉斗（Gt）、藤澤涼架（Key）が、『第68回 輝く！日本レコード大賞』で史上初の4連覇を達成した喜びを、それぞれのInstagramで報告した。 12月",
         "groups": [
-          "EBiDAN"
+          "M!LK"
         ],
         "statuses": [],
         "memberMatches": []
       },
       {
-        "id": "c8483b8eea831ccc",
-        "title": "超特急・タクヤ、4年前の「EBiDAN売れるぞ!」から紅白初出場も「“売れたな”とはまだ思っておりません」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261229-5622809/",
-        "publishedAt": "2026-12-29T10:27:41.000Z",
-        "summary": "「EBiDAN売れるぞ!」――4年前にそう宣言した超特急のタクヤ(草川拓弥)が29日、大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに参加。ミリオンヒット、紅白初出場を実現してもなお、満足していない胸の内を明かした。",
+        "id": "df6796eadec667d7",
+        "title": "超特急、M!LKらEBiDAN 9組59人が『レコ大』に集結！華やかな衣装で見せる仲良しショット＆クールな決めポーズ。グループの垣根を越えた交流も【オフショットまとめ】",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000949749/",
+        "publishedAt": "2026-12-31T03:16:06.000Z",
+        "summary": "12月30日に放送されたTBS系『第68回 輝く！日本レコード大賞』に、「特別賞」を受賞したEBiDAN...",
         "groups": [
           "EBiDAN",
-          "超特急"
+          "超特急",
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "61d6a97383f8003c",
+        "title": "M!LK吉田仁人が“滅”ポーズを熱血指導！5人で息ぴったりのポーズを披露したりいじられてタジタジな姿に「タジタジ真白くんかわいい」「仲良し総務部最高」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000949763/",
+        "publishedAt": "2026-12-31T02:58:57.000Z",
+        "summary": "M!LKの吉田仁人が主演を務めたドラマ『溺愛 ～ 実は、最強ヒーロー ～』（TOKYO MX）の公式SNS...",
+        "groups": [
+          "M!LK"
         ],
         "statuses": [
           "active"
         ],
         "memberMatches": [
           {
-            "name": "タクヤ",
-            "group": "超特急",
+            "name": "吉田仁人",
+            "group": "M!LK",
             "status": "active"
           }
         ]
       },
       {
-        "id": "ca4d8ac1e5be4f9d",
-        "title": "EBiDAN、紅白リハに圧巻の67人集結! 写真撮影だけでも大騒ぎ、中腰の3列目には試練の囲み取材",
-        "sourceName": "マイナビニュース テレビ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
-        "articleUrl": "https://news.mynavi.jp/article/20261229-5622766/",
-        "publishedAt": "2026-12-29T10:15:55.000Z",
-        "summary": "写真撮影のポジションを決めるだけでも一苦労。さらに、中腰のまま囲み取材に突入するメンバーも――大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに29日、初出場のEBiDANが総勢67人で登場した。",
+        "id": "1337dbc6d13f3ee4",
+        "title": "M!LK5人が豪華絢爛な“新衣装”をお披露目！ショートジャケットにメンバーカラーの花＆羽根飾り。ぎゅっと顔を寄せ合う笑顔ショットに「輝きすぎてて眩しい」「宝塚っぽい」「かなり景気が良いぞ」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000949685/",
+        "publishedAt": "2026-12-31T01:27:06.000Z",
+        "summary": "M!LKが12月30日放送のTBS系『第68回 輝く！日本レコード大賞』に出演し、優秀作品賞を受賞した...",
         "groups": [
-          "EBiDAN"
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "8b142ec726d75fc4",
+        "title": "M!LK5人の2026年の年始ショットをプレイバック！紅白初出場の喜びや新年の挨拶、プライベートでのお正月のひとコマも",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000942721/",
+        "publishedAt": "2026-12-31T01:03:56.000Z",
+        "summary": "2025年の大みそかに『NHK紅白歌合戦』への初出場を果たし、その勢いのまま2026年も快進撃を続...",
+        "groups": [
+          "M!LK"
         ],
         "statuses": [],
         "memberMatches": []
       }
     ],
     "超特急": [
+      {
+        "id": "df6796eadec667d7",
+        "title": "超特急、M!LKらEBiDAN 9組59人が『レコ大』に集結！華やかな衣装で見せる仲良しショット＆クールな決めポーズ。グループの垣根を越えた交流も【オフショットまとめ】",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000949749/",
+        "publishedAt": "2026-12-31T03:16:06.000Z",
+        "summary": "12月30日に放送されたTBS系『第68回 輝く！日本レコード大賞』に、「特別賞」を受賞したEBiDAN...",
+        "groups": [
+          "EBiDAN",
+          "超特急",
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "aff60267a6e15ebb",
         "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
@@ -215,8 +310,8 @@
       {
         "id": "c8483b8eea831ccc",
         "title": "超特急・タクヤ、4年前の「EBiDAN売れるぞ!」から紅白初出場も「“売れたな”とはまだ思っておりません」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
         "articleUrl": "https://news.mynavi.jp/article/20261229-5622809/",
         "publishedAt": "2026-12-29T10:27:41.000Z",
         "summary": "「EBiDAN売れるぞ!」――4年前にそう宣言した超特急のタクヤ(草川拓弥)が29日、大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに参加。ミリオンヒット、紅白初出場を実現してもなお、満足していない胸の内を明かした。",
@@ -270,128 +365,6 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "69da96bf9d421a41",
-        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
-        "sourceName": "マイナビニュース 映画",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
-        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
-        "publishedAt": "2026-10-27T12:00:00.000Z",
-        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      }
-    ],
-    "M!LK": [
-      {
-        "id": "aff60267a6e15ebb",
-        "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/707579.html",
-        "publishedAt": "2026-12-30T14:43:02.000Z",
-        "summary": "12月30日、年末恒例の音楽賞『第68回 輝く！日本レコード大賞』（TBS系／17時30分～22時）の最終審査会が東京・新国立劇場で行われ、EBiDANが特別賞を受賞。超特急、M!LKをはじめとするEBiDANのアーティストたちがスペシャルパフォーマンスを披露した。最初 ... The post 【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "dcc4fe074dfd5fca",
-        "title": "【レコ大】ミセスV4 M!LK曽野舜太と佐野勇斗は大森元貴と抱き合う 終了後も塩﨑太智が",
-        "sourceName": "日刊スポーツ 芸能",
-        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612300001636.html",
-        "publishedAt": "2026-12-30T13:59:18.000Z",
-        "summary": "Mrs．GREEN APPLEの「Brand New」が、レコード大賞を獲得し、史上初の4連覇を果たした。 大賞が発表されると、座ったまま5秒ほど深々と頭を下げた。3人はゆっくり立ち上がり、壇上に立った。 大森元貴（30）は「あまりにも…",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "塩﨑太智",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "be4bcf8179af7690",
-        "title": "【レコ大】ミセスが史上初４連覇「大きすぎる称号」藤澤涼架は声震わせ「本当にうれしい」",
-        "sourceName": "日刊スポーツ 芸能",
-        "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-        "articleUrl": "https://www.nikkansports.com/entertainment/news/202612300001463.html",
-        "publishedAt": "2026-12-30T12:59:00.000Z",
-        "summary": "Mrs．GREEN APPLEの「Brand New」が、レコード大賞を獲得し、史上初の4連覇を果たした。 大賞が発表されると、座ったまま5秒ほど深々と頭を下げた。3人はゆっくり立ち上がり、M!LKら優秀作品賞の受賞者らから祝福を受けな…",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "5bad026ddf0a2cc5",
-        "title": "「梨農家の実家から…」新浜レオンが“M!LKファン”に感謝した理由とは ファンの行動に吉田仁人も誇らしげ「やっぱうちのファン」「さすが」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261230-5611076/",
-        "publishedAt": "2026-12-30T10:00:00.000Z",
-        "summary": "「M!LKのファンのみなさんが……」――。歌手・新浜レオンが24日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)にゲスト出演。M!LKファンへの感謝を語った。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "吉田仁人",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "0d9b704491731666",
-        "title": "M!LK、紅白前夜に“特殊すぎる衣装”で団体芸 山中柔太朗「本当に使えるのではないかと1mmだけ思いました!」",
-        "sourceName": "マイナビニュース エンタメ",
-        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-        "articleUrl": "https://news.mynavi.jp/article/20261230-5622329/",
-        "publishedAt": "2026-12-29T21:00:00.000Z",
-        "summary": "「これは本当に使えるのではないかと1mmだけ思いました!」――5人組ダンスボーカルグループ・M!LKが、きょう30日(23:00～)に放送されるフジテレビ系冠バラエティ特番『M!LKしようぜ!』で、テレビ初の本格コントに挑戦。紅白出場を翌日に控えた5人が、特殊すぎる衣装で団体芸を繰り広げる。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "山中柔太朗",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
       }
     ],
     "ONE N' ONLY": [

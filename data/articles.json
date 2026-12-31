@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-12-30T19:30:51.346Z",
+  "updatedAt": "2026-12-31T06:19:30.407Z",
   "articles": [
+    {
+      "id": "621d72c4c7a205ee",
+      "title": "ONE N’ ONLY、テレビ初披露となる「Drip Drop」ダンスパフォーマンスビデオをサプライズ公開",
+      "sourceName": "BARKS",
+      "sourceUrl": "https://www.barks.jp/feed/",
+      "articleUrl": "https://barks.jp/news/1113189",
+      "publishedAt": "2026-12-31T05:29:04.000Z",
+      "summary": "EBiDAN所属のONE N’ ONLYが、2026年12月2日に発売されたメジャー2ndアルバム『MEGA GOLDEN』の収録楽曲「Drip Drop」のダンスパフォーマンスビデオを公開した。 「Drip Drop」はONE N’ ONLYの代名詞であるラテンや亜熱帯グルーヴを軸に、太陽を崇める儀式をモチーフにした“ぶち上がり”アンセム。2026年12月",
+      "groups": [
+        "EBiDAN"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "3896e3d1a5b7d154",
+      "title": "『レコ大』オフショット続々！ ミセス、M!LK、スピッツ、櫻坂46、Ayumu Imazu、HANA、CUTIE STREET……喜びの声に溢れる舞台裏",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2633158.html",
+      "publishedAt": "2026-12-31T04:45:57.000Z",
+      "summary": "Mrs. GREEN APPLEの大森元貴（Vo/Gt）、若井滉斗（Gt）、藤澤涼架（Key）が、『第68回 輝く！日本レコード大賞』で史上初の4連覇を達成した喜びを、それぞれのInstagramで報告した。 12月",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "df6796eadec667d7",
+      "title": "超特急、M!LKらEBiDAN 9組59人が『レコ大』に集結！華やかな衣装で見せる仲良しショット＆クールな決めポーズ。グループの垣根を越えた交流も【オフショットまとめ】",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000949749/",
+      "publishedAt": "2026-12-31T03:16:06.000Z",
+      "summary": "12月30日に放送されたTBS系『第68回 輝く！日本レコード大賞』に、「特別賞」を受賞したEBiDAN...",
+      "groups": [
+        "EBiDAN",
+        "超特急",
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "61d6a97383f8003c",
+      "title": "M!LK吉田仁人が“滅”ポーズを熱血指導！5人で息ぴったりのポーズを披露したりいじられてタジタジな姿に「タジタジ真白くんかわいい」「仲良し総務部最高」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000949763/",
+      "publishedAt": "2026-12-31T02:58:57.000Z",
+      "summary": "M!LKの吉田仁人が主演を務めたドラマ『溺愛 ～ 実は、最強ヒーロー ～』（TOKYO MX）の公式SNS...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "1337dbc6d13f3ee4",
+      "title": "M!LK5人が豪華絢爛な“新衣装”をお披露目！ショートジャケットにメンバーカラーの花＆羽根飾り。ぎゅっと顔を寄せ合う笑顔ショットに「輝きすぎてて眩しい」「宝塚っぽい」「かなり景気が良いぞ」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000949685/",
+      "publishedAt": "2026-12-31T01:27:06.000Z",
+      "summary": "M!LKが12月30日放送のTBS系『第68回 輝く！日本レコード大賞』に出演し、優秀作品賞を受賞した...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "8b142ec726d75fc4",
+      "title": "M!LK5人の2026年の年始ショットをプレイバック！紅白初出場の喜びや新年の挨拶、プライベートでのお正月のひとコマも",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000942721/",
+      "publishedAt": "2026-12-31T01:03:56.000Z",
+      "summary": "2025年の大みそかに『NHK紅白歌合戦』への初出場を果たし、その勢いのまま2026年も快進撃を続...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "8554146912e53a05",
+      "title": "EBiDAN、『レコ大』9グループで圧巻の迫力 今夜『紅白』は全10グループで後半戦トップバッター",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261231-5630037/",
+      "publishedAt": "2026-12-30T20:00:00.000Z",
+      "summary": "スターダストプロモーション所属の男性アーティスト集団・EBiDANが30日、東京・初台の新国立劇場から生放送されたTBS系音楽特番『第68回 輝く!日本レコード大賞』で特別賞を受賞。9グループ総勢59人によるパフォーマンスを披露した。今夜の『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)には、全10グループが集結する。",
+      "groups": [
+        "EBiDAN"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
     {
       "id": "aff60267a6e15ebb",
       "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
@@ -47,52 +155,6 @@
       ]
     },
     {
-      "id": "dcc4fe074dfd5fca",
-      "title": "【レコ大】ミセスV4 M!LK曽野舜太と佐野勇斗は大森元貴と抱き合う 終了後も塩﨑太智が",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612300001636.html",
-      "publishedAt": "2026-12-30T13:59:18.000Z",
-      "summary": "Mrs．GREEN APPLEの「Brand New」が、レコード大賞を獲得し、史上初の4連覇を果たした。 大賞が発表されると、座ったまま5秒ほど深々と頭を下げた。3人はゆっくり立ち上がり、壇上に立った。 大森元貴（30）は「あまりにも…",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "佐野勇斗",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "塩﨑太智",
-          "group": "M!LK",
-          "status": "active"
-        },
-        {
-          "name": "曽野舜太",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "be4bcf8179af7690",
-      "title": "【レコ大】ミセスが史上初４連覇「大きすぎる称号」藤澤涼架は声震わせ「本当にうれしい」",
-      "sourceName": "日刊スポーツ 芸能",
-      "sourceUrl": "https://www.nikkansports.com/entertainment/atom.xml",
-      "articleUrl": "https://www.nikkansports.com/entertainment/news/202612300001463.html",
-      "publishedAt": "2026-12-30T12:59:00.000Z",
-      "summary": "Mrs．GREEN APPLEの「Brand New」が、レコード大賞を獲得し、史上初の4連覇を果たした。 大賞が発表されると、座ったまま5秒ほど深々と頭を下げた。3人はゆっくり立ち上がり、M!LKら優秀作品賞の受賞者らから祝福を受けな…",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
       "id": "5bad026ddf0a2cc5",
       "title": "「梨農家の実家から…」新浜レオンが“M!LKファン”に感謝した理由とは ファンの行動に吉田仁人も誇らしげ「やっぱうちのファン」「さすが」",
       "sourceName": "マイナビニュース エンタメ",
@@ -131,8 +193,8 @@
     {
       "id": "0d9b704491731666",
       "title": "M!LK、紅白前夜に“特殊すぎる衣装”で団体芸 山中柔太朗「本当に使えるのではないかと1mmだけ思いました!」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261230-5622329/",
       "publishedAt": "2026-12-29T21:00:00.000Z",
       "summary": "「これは本当に使えるのではないかと1mmだけ思いました!」――5人組ダンスボーカルグループ・M!LKが、きょう30日(23:00～)に放送されるフジテレビ系冠バラエティ特番『M!LKしようぜ!』で、テレビ初の本格コントに挑戦。紅白出場を翌日に控えた5人が、特殊すぎる衣装で団体芸を繰り広げる。",
@@ -153,8 +215,8 @@
     {
       "id": "c8483b8eea831ccc",
       "title": "超特急・タクヤ、4年前の「EBiDAN売れるぞ!」から紅白初出場も「“売れたな”とはまだ思っておりません」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261229-5622809/",
       "publishedAt": "2026-12-29T10:27:41.000Z",
       "summary": "「EBiDAN売れるぞ!」――4年前にそう宣言した超特急のタクヤ(草川拓弥)が29日、大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに参加。ミリオンヒット、紅白初出場を実現してもなお、満足していない胸の内を明かした。",
@@ -250,29 +312,6 @@
       ],
       "statuses": [],
       "memberMatches": []
-    },
-    {
-      "id": "54fa6265c6dc8e3a",
-      "title": "M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『滅！』を打ち上げたい」",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/music2/706983.html",
-      "publishedAt": "2026-12-29T04:00:13.000Z",
-      "summary": "5人組ダンスボーカルグループ・M!LKが12月27日、『第68回 輝く！日本レコード大賞』の本番に向けてコメントを寄せた。「好きすぎて滅！」で優秀作品賞を受賞した5人は、特別賞に輝いたEBiDANの一員としても出演する。吉田仁人は、M!LKとEBiDANの両方で晴れの舞 ... The post M!LK、レコ大本番へ意気込み！吉田仁人「年末に一番どでかい『",
-      "groups": [
-        "EBiDAN",
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
     },
     {
       "id": "8c6c9b4020446ba1",
