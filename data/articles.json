@@ -1,19 +1,126 @@
 {
-  "updatedAt": "2026-12-31T06:19:30.407Z",
+  "updatedAt": "2026-12-31T19:49:53.009Z",
   "articles": [
     {
-      "id": "621d72c4c7a205ee",
-      "title": "ONE N’ ONLY、テレビ初披露となる「Drip Drop」ダンスパフォーマンスビデオをサプライズ公開",
-      "sourceName": "BARKS",
-      "sourceUrl": "https://www.barks.jp/feed/",
-      "articleUrl": "https://barks.jp/news/1113189",
-      "publishedAt": "2026-12-31T05:29:04.000Z",
-      "summary": "EBiDAN所属のONE N’ ONLYが、2026年12月2日に発売されたメジャー2ndアルバム『MEGA GOLDEN』の収録楽曲「Drip Drop」のダンスパフォーマンスビデオを公開した。 「Drip Drop」はONE N’ ONLYの代名詞であるラテンや亜熱帯グルーヴを軸に、太陽を崇める儀式をモチーフにした“ぶち上がり”アンセム。2026年12月",
+      "id": "c66cdce9084e995e",
+      "title": "「大事な時間」「すごくありがたいんですけど…」吉田仁人が語ったM!LK5人でのYouTubeへの思い 企画会議は「完全に深夜テンション」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20261231-5611206/",
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "summary": "「なるべく5人でなんか楽しいことやろうよ! って」――。アイドルグループ・M!LKの吉田仁人が24日、文化放送『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。公式YouTubeチャンネルへの思いを語った。",
       "groups": [
-        "EBiDAN"
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "2064681fea447a79",
+      "title": "M!LK佐野勇斗が曽野舜太に肩車されてはっちゃけ笑顔！佐野に“お姫様抱っこ”される曽野や5人が肩を組んでぎゅっとなる様子に「M!LKの好きな所が詰まってる」「兄弟すぎる」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000949994/",
+      "publishedAt": "2026-12-31T09:29:16.000Z",
+      "summary": "『第77回NHK紅白歌合戦』の公式SNSが更新され、M!LKの5人がスペシャルフォトボックスで撮影し...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        },
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "dd6dd08057b792ed",
+      "title": "M!LK『紅白』舞台裏でお揃いパーカー姿でわちゃわちゃ！帰省したら必ずやることも明かす「ご先祖なむなむかわいい」「太智くんもちもちしてる」「5人のやりとりにほっこり」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000949947/",
+      "publishedAt": "2026-12-31T08:10:08.000Z",
+      "summary": "M!LKが、大みそかに放送される『第77回NHK紅白歌合戦』のリハーサルに参加し、番組公式Xにて公...",
+      "groups": [
+        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []
+    },
+    {
+      "id": "bfe710fb8aff3002",
+      "title": "M!LK、サカナクション、ILLIT、Ayumu Imazuらに見る2026年のバイラルシーン総括 さまざまな境界線がシームレス化した1年",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2026/12/post-2630289.html",
+      "publishedAt": "2026-12-31T08:00:12.000Z",
+      "summary": "話題のバイラルヒット曲を毎週収録するSpotifyによる日本向けエディトリアルプレイリスト「Viral Hits Japan」。本記事では、今年、連載「Viral Hits Focus」で取り上げた楽曲を中心に、2026年のバイラルシーンを振り返る。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
+    {
+      "id": "020394fd786a4ca7",
+      "title": "M!LKが長身の曽野舜太を4人がかりで抱える仲良しショットも！曽野が2026年を振り返り、メンバーの飾らない素顔など公開。あふれるメンバー愛に「感動で泣いた」「みんな笑顔で幸せそう」",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000949938/",
+      "publishedAt": "2026-12-31T07:35:40.000Z",
+      "summary": "M!LKの曽野舜太が自身のInstagramを更新。「2026年ありがとう！」とつづり、2026年の思い出を...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "曽野舜太",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "db9ed7c9c347b4f4",
+      "title": "M!LK5人が子役の泉谷星奈ちゃんを囲んでにっこり！色違いのスーツ＆白手袋姿に「執事みたいでかっこいい」の声。佐野勇斗が身をかがめて頭にそっと手を添える姿にも「メロすぎ」と反響",
+      "sourceName": "THE FIRST TIMES",
+      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+      "articleUrl": "https://www.thefirsttimes.jp/news/0000949888/",
+      "publishedAt": "2026-12-31T06:22:33.000Z",
+      "summary": "12月30日に放送されたM!LKのフジテレビ初の冠総合バラエティー特番『M!LKしようぜ！』のオフシ...",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "佐野勇斗",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
     },
     {
       "id": "3896e3d1a5b7d154",
@@ -66,34 +173,6 @@
           "status": "active"
         }
       ]
-    },
-    {
-      "id": "1337dbc6d13f3ee4",
-      "title": "M!LK5人が豪華絢爛な“新衣装”をお披露目！ショートジャケットにメンバーカラーの花＆羽根飾り。ぎゅっと顔を寄せ合う笑顔ショットに「輝きすぎてて眩しい」「宝塚っぽい」「かなり景気が良いぞ」",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000949685/",
-      "publishedAt": "2026-12-31T01:27:06.000Z",
-      "summary": "M!LKが12月30日放送のTBS系『第68回 輝く！日本レコード大賞』に出演し、優秀作品賞を受賞した...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "8b142ec726d75fc4",
-      "title": "M!LK5人の2026年の年始ショットをプレイバック！紅白初出場の喜びや新年の挨拶、プライベートでのお正月のひとコマも",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000942721/",
-      "publishedAt": "2026-12-31T01:03:56.000Z",
-      "summary": "2025年の大みそかに『NHK紅白歌合戦』への初出場を果たし、その勢いのまま2026年も快進撃を続...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
     },
     {
       "id": "8554146912e53a05",
@@ -155,32 +234,10 @@
       ]
     },
     {
-      "id": "5bad026ddf0a2cc5",
-      "title": "「梨農家の実家から…」新浜レオンが“M!LKファン”に感謝した理由とは ファンの行動に吉田仁人も誇らしげ「やっぱうちのファン」「さすが」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261230-5611076/",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "summary": "「M!LKのファンのみなさんが……」――。歌手・新浜レオンが24日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)にゲスト出演。M!LKファンへの感謝を語った。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
       "id": "83e632d8567c967a",
       "title": "『レコ大』開幕、史上最多257人が出演! ミセス史上初4連覇なるか EBiDAN59人＆ハロプロ全7組集結【歌唱曲一覧】",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "sourceName": "マイナビニュース テレビ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
       "articleUrl": "https://news.mynavi.jp/article/20261230-5627943/",
       "publishedAt": "2026-12-30T08:58:40.000Z",
       "summary": "TBS系音楽特番『第68回 輝く!日本レコード大賞』(17:30～22:00)が30日、東京・初台の新国立劇場から生放送をスタート。司会の安住紳一郎アナウンサーが、史上最多となる総勢257人のアーティストがステージに登壇することを明かした。",

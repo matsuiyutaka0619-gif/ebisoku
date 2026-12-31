@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:19:30.411Z",
+  "updatedAt": "2026-12-31T19:49:53.011Z",
   "sources": [
     {
       "source": "日刊スポーツ 芸能",
@@ -80,9 +80,8 @@
     },
     {
       "source": "otocoto",
-      "count": 0,
-      "ok": false,
-      "error": "This operation was aborted"
+      "count": 10,
+      "ok": true
     },
     {
       "source": "Sirabee",
