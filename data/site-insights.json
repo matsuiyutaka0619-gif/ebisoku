@@ -1,55 +1,43 @@
 {
-  "updatedAt": "2026-12-31T19:49:53.012Z",
+  "updatedAt": "2027-01-01T06:52:33.488Z",
   "totals": {
-    "all": 134,
-    "today": 0,
-    "week": 22
+    "all": 127,
+    "today": 3,
+    "week": 15
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 16
+      "count": 10
     },
     {
       "name": "EBiDAN",
-      "count": 7
+      "count": 5
     },
     {
       "name": "超特急",
-      "count": 3
-    },
-    {
-      "name": "原因は自分にある。",
       "count": 2
     },
     {
-      "name": "ONE N' ONLY",
+      "name": "原因は自分にある。",
       "count": 1
     }
   ],
   "memberRanking": [
     {
-      "name": "曽野舜太",
-      "count": 3
-    },
-    {
-      "name": "吉田仁人",
+      "name": "塩﨑太智",
       "count": 2
-    },
-    {
-      "name": "佐野勇斗",
-      "count": 2
-    },
-    {
-      "name": "EIKU",
-      "count": 1
     },
     {
       "name": "タクヤ",
       "count": 1
     },
     {
-      "name": "塩﨑太智",
+      "name": "吉田仁人",
+      "count": 1
+    },
+    {
+      "name": "佐野勇斗",
       "count": 1
     },
     {
@@ -57,25 +45,21 @@
       "count": 1
     },
     {
-      "name": "杢代和人",
+      "name": "曽野舜太",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "マイナビニュース テレビ",
-      "count": 7
-    },
-    {
-      "name": "THE FIRST TIMES",
       "count": 6
     },
     {
-      "name": "Bezzy",
-      "count": 2
+      "name": "THE FIRST TIMES",
+      "count": 3
     },
     {
-      "name": "WWSチャンネル",
+      "name": "Bezzy",
       "count": 2
     },
     {
@@ -83,8 +67,8 @@
       "count": 2
     },
     {
-      "name": "リアルサウンド 音楽",
-      "count": 2
+      "name": "WWSチャンネル",
+      "count": 1
     },
     {
       "name": "マイナビニュース 芸能",
@@ -94,6 +78,64 @@
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "23e7c4acf78f2e46",
+        "title": "M!LKが年末年始のオフショットを大放出！メンバー全員がそれぞれ投稿。王子様風の衣装やスタイル際立つ全身ショット、車内でぎゅっと身を寄せ合う姿も。「みんないい表情してる」「この笑顔をずっと守りたい」と反響",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000950328/",
+        "publishedAt": "2027-01-01T06:34:25.000Z",
+        "summary": "2026年12月31日に放送された『第77回NHK紅白歌合戦』やTBS系『CDTVライブ！ライブ！年越しカウ...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
+      {
+        "id": "1142e0656321888c",
+        "title": "B’z稲葉浩志とM!LK佐野勇斗の2ショットに大反響！笑顔で“滅ポーズ”を決めるふたりに「え、すごい！」「これはレア」「稲葉さんキュートすぎる」「家宝もの」",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000950208/",
+        "publishedAt": "2027-01-01T03:27:38.000Z",
+        "summary": "2026年12月31日に放送された『第77回NHK紅白歌合戦』の公式Xが更新され、舞台裏で撮影された稲...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "佐野勇斗",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "5740ae6d478aa586",
+        "title": "福山雅治がM!LK塩﨑太智と揃って“滅ポーズ”！塩﨑の母親へ温かなメッセージも「ましゃの滅は永久保存版すぎる」「だいちゃん嬉しそう」「最高の親孝行」「福山さんほんとうに愛に溢れた人だ」と大反響",
+        "sourceName": "THE FIRST TIMES",
+        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
+        "articleUrl": "https://www.thefirsttimes.jp/news/0000950153/",
+        "publishedAt": "2027-01-01T01:09:08.000Z",
+        "summary": "福山雅治が自身のXを更新。2026年12月31日に放送された『第77回NHK紅白歌合戦』の舞台裏で撮影...",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "塩﨑太智",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "c66cdce9084e995e",
         "title": "「大事な時間」「すごくありがたいんですけど…」吉田仁人が語ったM!LK5人でのYouTubeへの思い 企画会議は「完全に深夜テンション」",
@@ -117,92 +159,13 @@
         ]
       },
       {
-        "id": "2064681fea447a79",
-        "title": "M!LK佐野勇斗が曽野舜太に肩車されてはっちゃけ笑顔！佐野に“お姫様抱っこ”される曽野や5人が肩を組んでぎゅっとなる様子に「M!LKの好きな所が詰まってる」「兄弟すぎる」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000949994/",
-        "publishedAt": "2026-12-31T09:29:16.000Z",
-        "summary": "『第77回NHK紅白歌合戦』の公式SNSが更新され、M!LKの5人がスペシャルフォトボックスで撮影し...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "佐野勇斗",
-            "group": "M!LK",
-            "status": "active"
-          },
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      },
-      {
-        "id": "dd6dd08057b792ed",
-        "title": "M!LK『紅白』舞台裏でお揃いパーカー姿でわちゃわちゃ！帰省したら必ずやることも明かす「ご先祖なむなむかわいい」「太智くんもちもちしてる」「5人のやりとりにほっこり」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000949947/",
-        "publishedAt": "2026-12-31T08:10:08.000Z",
-        "summary": "M!LKが、大みそかに放送される『第77回NHK紅白歌合戦』のリハーサルに参加し、番組公式Xにて公...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "bfe710fb8aff3002",
-        "title": "M!LK、サカナクション、ILLIT、Ayumu Imazuらに見る2026年のバイラルシーン総括 さまざまな境界線がシームレス化した1年",
-        "sourceName": "リアルサウンド 音楽",
-        "sourceUrl": "https://realsound.jp/music/feed",
-        "articleUrl": "https://realsound.jp/2026/12/post-2630289.html",
-        "publishedAt": "2026-12-31T08:00:12.000Z",
-        "summary": "話題のバイラルヒット曲を毎週収録するSpotifyによる日本向けエディトリアルプレイリスト「Viral Hits Japan」。本記事では、今年、連載「Viral Hits Focus」で取り上げた楽曲を中心に、2026年のバイラルシーンを振り返る。",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "020394fd786a4ca7",
-        "title": "M!LKが長身の曽野舜太を4人がかりで抱える仲良しショットも！曽野が2026年を振り返り、メンバーの飾らない素顔など公開。あふれるメンバー愛に「感動で泣いた」「みんな笑顔で幸せそう」",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000949938/",
-        "publishedAt": "2026-12-31T07:35:40.000Z",
-        "summary": "M!LKの曽野舜太が自身のInstagramを更新。「2026年ありがとう！」とつづり、2026年の思い出を...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "曽野舜太",
-            "group": "M!LK",
-            "status": "active"
-          }
-        ]
-      }
-    ],
-    "EBiDAN": [
-      {
-        "id": "df6796eadec667d7",
-        "title": "超特急、M!LKらEBiDAN 9組59人が『レコ大』に集結！華やかな衣装で見せる仲良しショット＆クールな決めポーズ。グループの垣根を越えた交流も【オフショットまとめ】",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000949749/",
-        "publishedAt": "2026-12-31T03:16:06.000Z",
-        "summary": "12月30日に放送されたTBS系『第68回 輝く！日本レコード大賞』に、「特別賞」を受賞したEBiDAN...",
+        "id": "aff60267a6e15ebb",
+        "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
+        "sourceName": "WWSチャンネル",
+        "sourceUrl": "https://www.wws-channel.com/feed",
+        "articleUrl": "https://www.wws-channel.com/music2/707579.html",
+        "publishedAt": "2026-12-30T14:43:02.000Z",
+        "summary": "12月30日、年末恒例の音楽賞『第68回 輝く！日本レコード大賞』（TBS系／17時30分～22時）の最終審査会が東京・新国立劇場で行われ、EBiDANが特別賞を受賞。超特急、M!LKをはじめとするEBiDANのアーティストたちがスペシャルパフォーマンスを披露した。最初 ... The post 【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「",
         "groups": [
           "EBiDAN",
           "超特急",
@@ -210,7 +173,9 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
+      }
+    ],
+    "EBiDAN": [
       {
         "id": "8554146912e53a05",
         "title": "EBiDAN、『レコ大』9グループで圧巻の迫力 今夜『紅白』は全10グループで後半戦トップバッター",
@@ -242,35 +207,6 @@
         "memberMatches": []
       },
       {
-        "id": "10834eeb5ae06883",
-        "title": "新浜レオン、紅白でEIKU＆杢代和人と炎の競演！演出は雷光炎舞かぐづち",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/707506.html",
-        "publishedAt": "2026-12-30T14:00:42.000Z",
-        "summary": "12月31日に放送される『第77回NHK紅白歌合戦』で、新浜レオンが「愛のFIRE ～紅白ファイヤーチャレンジ～」を披露する。ステージにはEBiDANからEIKU（ONE N' ONLY）と杢代和人（原因は自分にある。）が加わり、3人で炎を使ったパフォーマンスに挑む。演 ... The post 新浜レオン、紅白でEIKU＆杢代和人と炎の競演！演出は雷光炎舞",
-        "groups": [
-          "EBiDAN",
-          "ONE N' ONLY",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "EIKU",
-            "group": "ONE N' ONLY",
-            "status": "active"
-          },
-          {
-            "name": "杢代和人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      },
-      {
         "id": "83e632d8567c967a",
         "title": "『レコ大』開幕、史上最多257人が出演! ミセス史上初4連覇なるか EBiDAN59人＆ハロプロ全7組集結【歌唱曲一覧】",
         "sourceName": "マイナビニュース テレビ",
@@ -283,25 +219,46 @@
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "超特急": [
+      },
       {
-        "id": "df6796eadec667d7",
-        "title": "超特急、M!LKらEBiDAN 9組59人が『レコ大』に集結！華やかな衣装で見せる仲良しショット＆クールな決めポーズ。グループの垣根を越えた交流も【オフショットまとめ】",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000949749/",
-        "publishedAt": "2026-12-31T03:16:06.000Z",
-        "summary": "12月30日に放送されたTBS系『第68回 輝く！日本レコード大賞』に、「特別賞」を受賞したEBiDAN...",
+        "id": "c8483b8eea831ccc",
+        "title": "超特急・タクヤ、4年前の「EBiDAN売れるぞ!」から紅白初出場も「“売れたな”とはまだ思っておりません」",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261229-5622809/",
+        "publishedAt": "2026-12-29T10:27:41.000Z",
+        "summary": "「EBiDAN売れるぞ!」――4年前にそう宣言した超特急のタクヤ(草川拓弥)が29日、大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに参加。ミリオンヒット、紅白初出場を実現してもなお、満足していない胸の内を明かした。",
         "groups": [
           "EBiDAN",
-          "超特急",
-          "M!LK"
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "タクヤ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
+      },
+      {
+        "id": "ca4d8ac1e5be4f9d",
+        "title": "EBiDAN、紅白リハに圧巻の67人集結! 写真撮影だけでも大騒ぎ、中腰の3列目には試練の囲み取材",
+        "sourceName": "マイナビニュース テレビ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/television",
+        "articleUrl": "https://news.mynavi.jp/article/20261229-5622766/",
+        "publishedAt": "2026-12-29T10:15:55.000Z",
+        "summary": "写真撮影のポジションを決めるだけでも一苦労。さらに、中腰のまま囲み取材に突入するメンバーも――大みそかの『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)のリハーサルに29日、初出場のEBiDANが総勢67人で登場した。",
+        "groups": [
+          "EBiDAN"
         ],
         "statuses": [],
         "memberMatches": []
-      },
+      }
+    ],
+    "超特急": [
       {
         "id": "aff60267a6e15ebb",
         "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
@@ -376,69 +333,23 @@
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "ONE N' ONLY": [
+      },
       {
-        "id": "10834eeb5ae06883",
-        "title": "新浜レオン、紅白でEIKU＆杢代和人と炎の競演！演出は雷光炎舞かぐづち",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/707506.html",
-        "publishedAt": "2026-12-30T14:00:42.000Z",
-        "summary": "12月31日に放送される『第77回NHK紅白歌合戦』で、新浜レオンが「愛のFIRE ～紅白ファイヤーチャレンジ～」を披露する。ステージにはEBiDANからEIKU（ONE N' ONLY）と杢代和人（原因は自分にある。）が加わり、3人で炎を使ったパフォーマンスに挑む。演 ... The post 新浜レオン、紅白でEIKU＆杢代和人と炎の競演！演出は雷光炎舞",
+        "id": "69da96bf9d421a41",
+        "title": "「すごい好きだった」「毎日先生と…」超特急・柏木悠が学生に戻ってやりたいことを告白",
+        "sourceName": "マイナビニュース 映画",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment/movie",
+        "articleUrl": "https://news.mynavi.jp/article/20261027-5205202/",
+        "publishedAt": "2026-10-27T12:00:00.000Z",
+        "summary": "映画『羊の皮を着たケモノ』(12月11日公開)に出演する、鈴木伸之と柏木悠が26日、東京・日比谷で行われた「第39回東京国際映画祭」(TIFF)のレッドカーペットに、楊礼平監督とともに登場した。",
         "groups": [
-          "EBiDAN",
-          "ONE N' ONLY",
-          "原因は自分にある。"
+          "超特急"
         ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "EIKU",
-            "group": "ONE N' ONLY",
-            "status": "active"
-          },
-          {
-            "name": "杢代和人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
+        "statuses": [],
+        "memberMatches": []
       }
     ],
     "原因は自分にある。": [
-      {
-        "id": "10834eeb5ae06883",
-        "title": "新浜レオン、紅白でEIKU＆杢代和人と炎の競演！演出は雷光炎舞かぐづち",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/707506.html",
-        "publishedAt": "2026-12-30T14:00:42.000Z",
-        "summary": "12月31日に放送される『第77回NHK紅白歌合戦』で、新浜レオンが「愛のFIRE ～紅白ファイヤーチャレンジ～」を披露する。ステージにはEBiDANからEIKU（ONE N' ONLY）と杢代和人（原因は自分にある。）が加わり、3人で炎を使ったパフォーマンスに挑む。演 ... The post 新浜レオン、紅白でEIKU＆杢代和人と炎の競演！演出は雷光炎舞",
-        "groups": [
-          "EBiDAN",
-          "ONE N' ONLY",
-          "原因は自分にある。"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "EIKU",
-            "group": "ONE N' ONLY",
-            "status": "active"
-          },
-          {
-            "name": "杢代和人",
-            "group": "原因は自分にある。",
-            "status": "active"
-          }
-        ]
-      },
       {
         "id": "1c130d9351451600",
         "title": "原因は自分にある。2023年以降の熱演を振り返る「LIVE SELECTION」YouTubeで公開開始",
