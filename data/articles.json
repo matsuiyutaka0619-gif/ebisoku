@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2027-01-01T06:52:33.486Z",
+  "updatedAt": "2027-01-01T19:51:20.884Z",
   "articles": [
+    {
+      "id": "69d14fd89b782b77",
+      "title": "「二十歳超えるまではコーチだった」「厳しかった」M!LK吉田仁人が明かす“母”との関係性 “ほめられた”出来事も明かす",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20270101-5611258/",
+      "publishedAt": "2027-01-01T10:00:00.000Z",
+      "summary": "「ほめるときは、ほぼほぼなかったね」――。アイドルグループ・M!LKの吉田仁人が12月24日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。中学時代の母親とのエピソードを明かした。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
     {
       "id": "23e7c4acf78f2e46",
       "title": "M!LKが年末年始のオフショットを大放出！メンバー全員がそれぞれ投稿。王子様風の衣装やスタイル際立つ全身ショット、車内でぎゅっと身を寄せ合う姿も。「みんないい表情してる」「この笑顔をずっと守りたい」と反響",
@@ -91,22 +113,6 @@
       "summary": "スターダストプロモーション所属の男性アーティスト集団・EBiDANが30日、東京・初台の新国立劇場から生放送されたTBS系音楽特番『第68回 輝く!日本レコード大賞』で特別賞を受賞。9グループ総勢59人によるパフォーマンスを披露した。今夜の『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)には、全10グループが集結する。",
       "groups": [
         "EBiDAN"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
-      "id": "aff60267a6e15ebb",
-      "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
-      "sourceName": "WWSチャンネル",
-      "sourceUrl": "https://www.wws-channel.com/feed",
-      "articleUrl": "https://www.wws-channel.com/music2/707579.html",
-      "publishedAt": "2026-12-30T14:43:02.000Z",
-      "summary": "12月30日、年末恒例の音楽賞『第68回 輝く！日本レコード大賞』（TBS系／17時30分～22時）の最終審査会が東京・新国立劇場で行われ、EBiDANが特別賞を受賞。超特急、M!LKをはじめとするEBiDANのアーティストたちがスペシャルパフォーマンスを披露した。最初 ... The post 【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「",
-      "groups": [
-        "EBiDAN",
-        "超特急",
-        "M!LK"
       ],
       "statuses": [],
       "memberMatches": []

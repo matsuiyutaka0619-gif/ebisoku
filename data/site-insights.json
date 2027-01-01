@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T06:52:33.488Z",
+  "updatedAt": "2027-01-01T19:51:20.887Z",
   "totals": {
     "all": 127,
-    "today": 3,
+    "today": 0,
     "week": 15
   },
   "groupRanking": [
@@ -12,14 +12,14 @@
     },
     {
       "name": "EBiDAN",
-      "count": 5
-    },
-    {
-      "name": "超特急",
-      "count": 2
+      "count": 4
     },
     {
       "name": "原因は自分にある。",
+      "count": 1
+    },
+    {
+      "name": "超特急",
       "count": 1
     }
   ],
@@ -29,11 +29,11 @@
       "count": 2
     },
     {
-      "name": "タクヤ",
-      "count": 1
+      "name": "吉田仁人",
+      "count": 2
     },
     {
-      "name": "吉田仁人",
+      "name": "タクヤ",
       "count": 1
     },
     {
@@ -59,16 +59,12 @@
       "count": 3
     },
     {
+      "name": "マイナビニュース エンタメ",
+      "count": 3
+    },
+    {
       "name": "Bezzy",
       "count": 2
-    },
-    {
-      "name": "マイナビニュース エンタメ",
-      "count": 2
-    },
-    {
-      "name": "WWSチャンネル",
-      "count": 1
     },
     {
       "name": "マイナビニュース 芸能",
@@ -78,6 +74,28 @@
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "69d14fd89b782b77",
+        "title": "「二十歳超えるまではコーチだった」「厳しかった」M!LK吉田仁人が明かす“母”との関係性 “ほめられた”出来事も明かす",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20270101-5611258/",
+        "publishedAt": "2027-01-01T10:00:00.000Z",
+        "summary": "「ほめるときは、ほぼほぼなかったね」――。アイドルグループ・M!LKの吉田仁人が12月24日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。中学時代の母親とのエピソードを明かした。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "23e7c4acf78f2e46",
         "title": "M!LKが年末年始のオフショットを大放出！メンバー全員がそれぞれ投稿。王子様風の衣装やスタイル際立つ全身ショット、車内でぎゅっと身を寄せ合う姿も。「みんないい表情してる」「この笑顔をずっと守りたい」と反響",
@@ -157,22 +175,6 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "aff60267a6e15ebb",
-        "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/707579.html",
-        "publishedAt": "2026-12-30T14:43:02.000Z",
-        "summary": "12月30日、年末恒例の音楽賞『第68回 輝く！日本レコード大賞』（TBS系／17時30分～22時）の最終審査会が東京・新国立劇場で行われ、EBiDANが特別賞を受賞。超特急、M!LKをはじめとするEBiDANのアーティストたちがスペシャルパフォーマンスを披露した。最初 ... The post 【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "EBiDAN": [
@@ -186,22 +188,6 @@
         "summary": "スターダストプロモーション所属の男性アーティスト集団・EBiDANが30日、東京・初台の新国立劇場から生放送されたTBS系音楽特番『第68回 輝く!日本レコード大賞』で特別賞を受賞。9グループ総勢59人によるパフォーマンスを披露した。今夜の『第77回NHK紅白歌合戦』(31日19:20～23:45 ※中断ニュースあり)には、全10グループが集結する。",
         "groups": [
           "EBiDAN"
-        ],
-        "statuses": [],
-        "memberMatches": []
-      },
-      {
-        "id": "aff60267a6e15ebb",
-        "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/707579.html",
-        "publishedAt": "2026-12-30T14:43:02.000Z",
-        "summary": "12月30日、年末恒例の音楽賞『第68回 輝く！日本レコード大賞』（TBS系／17時30分～22時）の最終審査会が東京・新国立劇場で行われ、EBiDANが特別賞を受賞。超特急、M!LKをはじめとするEBiDANのアーティストたちがスペシャルパフォーマンスを披露した。最初 ... The post 【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「",
-        "groups": [
-          "EBiDAN",
-          "超特急",
-          "M!LK"
         ],
         "statuses": [],
         "memberMatches": []
@@ -256,25 +242,24 @@
         ],
         "statuses": [],
         "memberMatches": []
-      }
-    ],
-    "超特急": [
+      },
       {
-        "id": "aff60267a6e15ebb",
-        "title": "【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「Yes! 東京」〈第68回 輝く！日本レコード大賞〉",
-        "sourceName": "WWSチャンネル",
-        "sourceUrl": "https://www.wws-channel.com/feed",
-        "articleUrl": "https://www.wws-channel.com/music2/707579.html",
-        "publishedAt": "2026-12-30T14:43:02.000Z",
-        "summary": "12月30日、年末恒例の音楽賞『第68回 輝く！日本レコード大賞』（TBS系／17時30分～22時）の最終審査会が東京・新国立劇場で行われ、EBiDANが特別賞を受賞。超特急、M!LKをはじめとするEBiDANのアーティストたちがスペシャルパフォーマンスを披露した。最初 ... The post 【レコ大】EBiDAN、総勢59人が集結！感謝を込めた圧巻の「",
+        "id": "1435a68b28c395c7",
+        "title": "【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』2027年2月10日(水)発売決定！さらにEBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionary 2027～15th Anniversary Edition～』も同時発売！本日より予約受付開始！",
+        "sourceName": "SUPER★DRAGON 公式NEWS",
+        "sourceUrl": "https://super-dragon.jp/news/feed/",
+        "articleUrl": "https://super-dragon.jp/news/news11875/",
+        "publishedAt": "2026-12-18T08:30:39.000Z",
+        "summary": "＠Loppi・HMV限定盤 Blu-ray『EBiDAN THE LIVE 2026 15th Anniversary』と、EBiDAN15周年アニバーサリーエディション版『EBiDAN Visual Dictionar […] The post 【＠Loppi・HMV限定盤】Blu-ray『EBiDAN THE LIVE 2026 15th Anniver",
         "groups": [
           "EBiDAN",
-          "超特急",
-          "M!LK"
+          "SUPER★DRAGON"
         ],
         "statuses": [],
         "memberMatches": []
-      },
+      }
+    ],
+    "超特急": [
       {
         "id": "c8483b8eea831ccc",
         "title": "超特急・タクヤ、4年前の「EBiDAN売れるぞ!」から紅白初出場も「“売れたな”とはまだ思っておりません」",
@@ -347,6 +332,28 @@
         ],
         "statuses": [],
         "memberMatches": []
+      },
+      {
+        "id": "c9f5c5a6ee0ff870",
+        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
+        "sourceName": "Bezzy",
+        "sourceUrl": "https://bezzy.jp/feed/",
+        "articleUrl": "https://bezzy.jp/2026/10/94062/",
+        "publishedAt": "2026-10-26T03:00:00.000Z",
+        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "アロハ",
+            "group": "超特急",
+            "status": "active"
+          }
+        ]
       }
     ],
     "原因は自分にある。": [
