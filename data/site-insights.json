@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2027-01-02T06:10:26.852Z",
+  "updatedAt": "2027-01-02T13:42:28.876Z",
   "totals": {
     "all": 127,
-    "today": 7,
-    "week": 15
+    "today": 8,
+    "week": 13
   },
   "groupRanking": [
     {
       "name": "M!LK",
-      "count": 11
+      "count": 8
     },
     {
       "name": "EBiDAN",
       "count": 2
     },
     {
-      "name": "原因は自分にある。",
-      "count": 1
+      "name": "超特急",
+      "count": 2
     },
     {
-      "name": "超特急",
+      "name": "原因は自分にある。",
       "count": 1
     }
   ],
@@ -33,43 +33,61 @@
       "count": 3
     },
     {
-      "name": "曽野舜太",
-      "count": 2
+      "name": "佐野勇斗",
+      "count": 1
     },
     {
-      "name": "佐野勇斗",
+      "name": "曽野舜太",
       "count": 1
     }
   ],
   "sourceRanking": [
     {
       "name": "THE FIRST TIMES",
-      "count": 6
+      "count": 5
     },
     {
       "name": "マイナビニュース テレビ",
       "count": 3
     },
     {
-      "name": "Bezzy",
-      "count": 2
-    },
-    {
       "name": "マイナビニュース エンタメ",
       "count": 2
     },
     {
-      "name": "マイナビニュース 芸能",
-      "count": 1
+      "name": "リアルサウンド 音楽",
+      "count": 2
     },
     {
-      "name": "リアルサウンド 音楽",
+      "name": "Bezzy",
       "count": 1
     }
   ],
   "topics": [],
   "recentByGroup": {
     "M!LK": [
+      {
+        "id": "04b246df882cb728",
+        "title": "地方から遊びに来た友人のトランクが新宿で行方不明に――そのまま帰路についた友人に代わって終電まで2時間捜索したリスナーに吉田仁人も感心「なんていい人なの!?」",
+        "sourceName": "マイナビニュース エンタメ",
+        "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+        "articleUrl": "https://news.mynavi.jp/article/20270102-5611296/",
+        "publishedAt": "2027-01-02T10:00:00.000Z",
+        "summary": "「キャリーケースをどこのロッカーに預けたのかわからなくなってしまった」――。アイドルグループ・M!LKの吉田仁人が12月24日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。友人思いのリスナーに感嘆の声を上げた。",
+        "groups": [
+          "M!LK"
+        ],
+        "statuses": [
+          "active"
+        ],
+        "memberMatches": [
+          {
+            "name": "吉田仁人",
+            "group": "M!LK",
+            "status": "active"
+          }
+        ]
+      },
       {
         "id": "1f709fcea51abe4c",
         "title": "『ニノなのに』新春3時間SPに堂本剛、山田孝之、M!LK、ACEesら豪華顔ぶれが集結！二宮和也もゲストたちの頑張りにニッコリ",
@@ -159,23 +177,23 @@
             "status": "active"
           }
         ]
-      },
-      {
-        "id": "b5ae5488fbc98cca",
-        "title": "M!LK5人の無防備な“寝顔”にファン悶絶！お揃いのパーカー姿でぬいぐるみを抱いてすやすや…頭を寄せ合う仲良しショットに「かわいすぎる」「寝顔が綺麗」「さのじん寝相が左右対称」と反響",
-        "sourceName": "THE FIRST TIMES",
-        "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-        "articleUrl": "https://www.thefirsttimes.jp/news/0000950491/",
-        "publishedAt": "2027-01-02T02:12:30.000Z",
-        "summary": "M!LKの公式Xが更新され、1月1日に行われたYouTube生配信『M!LKとみんなで寝正月2027』のオフシ...",
-        "groups": [
-          "M!LK"
-        ],
-        "statuses": [],
-        "memberMatches": []
       }
     ],
     "超特急": [
+      {
+        "id": "4a7516ee9ce836f4",
+        "title": "超特急＆DISH//、あの頃の無知の上へ！ “夢を叶えた者”としての再会、5年ぶりの『皿特急』交わす新たな約束",
+        "sourceName": "リアルサウンド 音楽",
+        "sourceUrl": "https://realsound.jp/music/feed",
+        "articleUrl": "https://realsound.jp/2027/01/post-2632030.html",
+        "publishedAt": "2027-01-02T09:00:57.000Z",
+        "summary": "超特急とDISH//による合同イベント『15th Anniversary Special Event「超特急×DISH//」』が2026年12月25日に東京・国立代々木競技場 第一体育館にて開催。ともに2011年12月25日に結成された2組の5年ぶりの最下位となった同公演を振り返る。",
+        "groups": [
+          "超特急"
+        ],
+        "statuses": [],
+        "memberMatches": []
+      },
       {
         "id": "dc54fa1a98a71983",
         "title": "『生放送！紅白歌合戦お正月スペシャル』放送 CUTIE STREET、超特急らが『紅白』を振り返る",
@@ -239,28 +257,6 @@
         ],
         "statuses": [],
         "memberMatches": []
-      },
-      {
-        "id": "c9f5c5a6ee0ff870",
-        "title": "本日26歳誕生日、超特急・髙松アロハが挑発的なスタイルで魅せる『ワンダンス』場面写真3点解禁",
-        "sourceName": "Bezzy",
-        "sourceUrl": "https://bezzy.jp/feed/",
-        "articleUrl": "https://bezzy.jp/2026/10/94062/",
-        "publishedAt": "2026-10-26T03:00:00.000Z",
-        "summary": "11月27日(金)に公開されるJO（&TEAM）の初主演映画『ワンダンス』から超特急・髙松アロハ演じるウセンの場面写真3点が解禁された。 本作は、単行本の累計発行部数が130万部を突破した珈琲による同名漫画の実写化。自分の気持ちを抑えて生活するカボこと小谷花木〈こたに・かぼく〉が、人目を気にせずダンスに没頭するワンダこと湾田光莉〈わんだ・ひかり〉に惹かれ、一",
-        "groups": [
-          "超特急"
-        ],
-        "statuses": [
-          "active"
-        ],
-        "memberMatches": [
-          {
-            "name": "アロハ",
-            "group": "超特急",
-            "status": "active"
-          }
-        ]
       }
     ],
     "EBiDAN": [

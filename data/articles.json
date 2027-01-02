@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2027-01-02T06:10:26.851Z",
+  "updatedAt": "2027-01-02T13:42:28.874Z",
   "articles": [
+    {
+      "id": "04b246df882cb728",
+      "title": "地方から遊びに来た友人のトランクが新宿で行方不明に――そのまま帰路についた友人に代わって終電まで2時間捜索したリスナーに吉田仁人も感心「なんていい人なの!?」",
+      "sourceName": "マイナビニュース エンタメ",
+      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
+      "articleUrl": "https://news.mynavi.jp/article/20270102-5611296/",
+      "publishedAt": "2027-01-02T10:00:00.000Z",
+      "summary": "「キャリーケースをどこのロッカーに預けたのかわからなくなってしまった」――。アイドルグループ・M!LKの吉田仁人が12月24日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。友人思いのリスナーに感嘆の声を上げた。",
+      "groups": [
+        "M!LK"
+      ],
+      "statuses": [
+        "active"
+      ],
+      "memberMatches": [
+        {
+          "name": "吉田仁人",
+          "group": "M!LK",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "4a7516ee9ce836f4",
+      "title": "超特急＆DISH//、あの頃の無知の上へ！ “夢を叶えた者”としての再会、5年ぶりの『皿特急』交わす新たな約束",
+      "sourceName": "リアルサウンド 音楽",
+      "sourceUrl": "https://realsound.jp/music/feed",
+      "articleUrl": "https://realsound.jp/2027/01/post-2632030.html",
+      "publishedAt": "2027-01-02T09:00:57.000Z",
+      "summary": "超特急とDISH//による合同イベント『15th Anniversary Special Event「超特急×DISH//」』が2026年12月25日に東京・国立代々木競技場 第一体育館にて開催。ともに2011年12月25日に結成された2組の5年ぶりの最下位となった同公演を振り返る。",
+      "groups": [
+        "超特急"
+      ],
+      "statuses": [],
+      "memberMatches": []
+    },
     {
       "id": "1f709fcea51abe4c",
       "title": "『ニノなのに』新春3時間SPに堂本剛、山田孝之、M!LK、ACEesら豪華顔ぶれが集結！二宮和也もゲストたちの頑張りにニッコリ",
@@ -120,20 +156,6 @@
       "memberMatches": []
     },
     {
-      "id": "a39a1d79e98d2216",
-      "title": "M!LK5人の“車ショット”がたまらない！ハンドルを握る姿や助手席目線のドライブ動画にドキッ",
-      "sourceName": "THE FIRST TIMES",
-      "sourceUrl": "https://www.thefirsttimes.jp/feed/",
-      "articleUrl": "https://www.thefirsttimes.jp/news/0000947627/",
-      "publishedAt": "2027-01-02T00:00:04.000Z",
-      "summary": "メンバーのSNSや公式YouTubeなどで、車とともにさまざまな表情を見せてくれるM!LK。本稿では、...",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [],
-      "memberMatches": []
-    },
-    {
       "id": "69d14fd89b782b77",
       "title": "「二十歳超えるまではコーチだった」「厳しかった」M!LK吉田仁人が明かす“母”との関係性 “ほめられた”出来事も明かす",
       "sourceName": "マイナビニュース エンタメ",
@@ -141,28 +163,6 @@
       "articleUrl": "https://news.mynavi.jp/article/20270101-5611258/",
       "publishedAt": "2027-01-01T10:00:00.000Z",
       "summary": "「ほめるときは、ほぼほぼなかったね」――。アイドルグループ・M!LKの吉田仁人が12月24日、文化放送のラジオ番組『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。中学時代の母親とのエピソードを明かした。",
-      "groups": [
-        "M!LK"
-      ],
-      "statuses": [
-        "active"
-      ],
-      "memberMatches": [
-        {
-          "name": "吉田仁人",
-          "group": "M!LK",
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "id": "c66cdce9084e995e",
-      "title": "「大事な時間」「すごくありがたいんですけど…」吉田仁人が語ったM!LK5人でのYouTubeへの思い 企画会議は「完全に深夜テンション」",
-      "sourceName": "マイナビニュース エンタメ",
-      "sourceUrl": "https://news.mynavi.jp/rss/entertainment/entertainment",
-      "articleUrl": "https://news.mynavi.jp/article/20261231-5611206/",
-      "publishedAt": "2026-12-31T10:00:00.000Z",
-      "summary": "「なるべく5人でなんか楽しいことやろうよ! って」――。アイドルグループ・M!LKの吉田仁人が24日、文化放送『M!LK 吉田仁人のレコメン!』(毎週木曜22:00～25:00)に出演。公式YouTubeチャンネルへの思いを語った。",
       "groups": [
         "M!LK"
       ],
